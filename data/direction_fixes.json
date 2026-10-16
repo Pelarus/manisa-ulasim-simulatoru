@@ -1,0 +1,1048 @@
+{
+ "date": "2026-10-16",
+ "sequence_fixes": {
+  "15-C": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "15-D": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "16": [
+   {
+    "kind": "spike_stop_removed",
+    "index": 55,
+    "stop_id": "M_38.609085_27.469781",
+    "stop": "TURGUT ÖZAL 2",
+    "reason": "neighbours 17.5 km / 17.2 km away, 0.2 km apart",
+    "status": "assumption"
+   },
+   {
+    "kind": "spike_stop_removed",
+    "index": 56,
+    "stop_id": "M_38.625081_27.403913",
+    "stop": "TMO KARŞISI",
+    "reason": "neighbours 11.3 km / 11.9 km away, 0.5 km apart",
+    "status": "assumption"
+   }
+  ],
+  "17": [
+   {
+    "kind": "spike_stop_removed",
+    "index": 37,
+    "stop_id": "M_38.609085_27.469781",
+    "stop": "TURGUT ÖZAL 2",
+    "reason": "neighbours 17.5 km / 17.2 km away, 0.2 km apart",
+    "status": "assumption"
+   },
+   {
+    "kind": "spike_stop_removed",
+    "index": 38,
+    "stop_id": "M_38.625081_27.403913",
+    "stop": "TMO KARŞISI",
+    "reason": "neighbours 11.3 km / 11.9 km away, 0.5 km apart",
+    "status": "assumption"
+   }
+  ],
+  "25": [
+   {
+    "kind": "spike_stop_removed",
+    "index": 8,
+    "stop_id": "M_38.617251_27.414480",
+    "stop": "ŞÖFÖRLER CEMİYETİ DURAĞI",
+    "reason": "neighbours 65.4 km / 64.9 km away, 0.9 km apart",
+    "status": "assumption"
+   }
+  ],
+  "26": [
+   {
+    "kind": "spike_stop_removed",
+    "index": 5,
+    "stop_id": "M_38.617251_27.414480",
+    "stop": "ŞÖFÖRLER CEMİYETİ DURAĞI",
+    "reason": "neighbours 64.9 km / 65.5 km away, 1.1 km apart",
+    "status": "assumption"
+   }
+  ],
+  "54": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "68": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "75": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "101": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "118": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "119": [
+   {
+    "kind": "spike_stop_removed",
+    "index": 32,
+    "stop_id": "M_38.927852_28.288205",
+    "stop": "ÜNİVERSİTE ÖNÜ DURAĞI",
+    "reason": "neighbours 35.3 km / 34.9 km away, 0.5 km apart",
+    "status": "assumption"
+   }
+  ],
+  "123": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 3,
+    "status": "fix"
+   }
+  ],
+  "143": [
+   {
+    "kind": "spike_stop_removed",
+    "index": 13,
+    "stop_id": "M_38.617251_27.414480",
+    "stop": "ŞÖFÖRLER CEMİYETİ DURAĞI",
+    "reason": "neighbours 65.4 km / 65.4 km away, 0.3 km apart",
+    "status": "assumption"
+   }
+  ],
+  "152": [
+   {
+    "kind": "spike_stop_removed",
+    "index": 1,
+    "stop_id": "M_39.395965_27.462943",
+    "stop": "TÜRKALİ MAHALLESİ DURAĞI",
+    "reason": "neighbours 93.7 km / 93.7 km away, 0.0 km apart",
+    "status": "assumption"
+   },
+   {
+    "kind": "spike_stop_removed",
+    "index": 0,
+    "stop_id": "M_38.704800_28.083800",
+    "stop": "TÜRKALİ MAHALLESİ DURAĞI",
+    "reason": "terminal 93.7 km from next stop; same-name stop M_39.395965_27.462943 lies by the route",
+    "status": "assumption"
+   }
+  ],
+  "178": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "183": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "188": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "201": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "240": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "267": [
+   {
+    "kind": "consecutive_duplicate_collapsed",
+    "removed": 1,
+    "status": "fix"
+   }
+  ],
+  "286": [
+   {
+    "kind": "spike_stop_removed",
+    "index": 2,
+    "stop_id": "M_38.574159_28.474059",
+    "stop": "BOYACIK MH.",
+    "reason": "neighbours 48.1 km / 48.1 km away, 0.0 km apart",
+    "status": "assumption"
+   }
+  ],
+  "300": [
+   {
+    "kind": "spike_stop_removed",
+    "index": 11,
+    "stop_id": "M_38.633572_27.273710",
+    "stop": "ETAP 3  1",
+    "reason": "neighbours 11.3 km / 12.1 km away, 0.7 km apart",
+    "status": "assumption"
+   }
+  ]
+ },
+ "osm": {
+  "1": {
+   "relations": [
+    {
+     "id": "10175441",
+     "name": "Bus 1: Terminal Manisa → MOSB Camii 1",
+     "platforms": 41,
+     "missing_members": 0
+    },
+    {
+     "id": "14027269",
+     "name": "Bus 1: MOSB Camii 1 → Terminal Manisa",
+     "platforms": 43,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "14027269",
+   "G_cover": 0.977,
+   "result": "verified",
+   "D_relation": "10175441",
+   "D_stops": 41,
+   "D_snapped_to_existing": 35,
+   "D_new_stops": 6,
+   "D_geometry_points": 410,
+   "D_geometry_gaps": 0,
+   "D_endpoints_m": [
+    75,
+    1
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 0.97,
+    "kml_d": 0.39
+   }
+  },
+  "2": {
+   "relations": [
+    {
+     "id": "18398603",
+     "name": "Bus 2: Terminal Manisa → Karaçay Depolama Alanı",
+     "platforms": 49,
+     "missing_members": 0
+    },
+    {
+     "id": "18398619",
+     "name": "Bus 2: Karaçay Depolama Alanı → Terminal Manisa",
+     "platforms": 39,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "18398603",
+   "G_cover": 0.939,
+   "result": "verified",
+   "D_relation": "18398619",
+   "D_stops": 39,
+   "D_snapped_to_existing": 34,
+   "D_new_stops": 5,
+   "D_geometry_points": 0,
+   "D_geometry_gaps": 1,
+   "D_endpoints_m": [
+    10,
+    75
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 0.91,
+    "kml_d": 0.54
+   }
+  },
+  "3": {
+   "relations": [
+    {
+     "id": "19269918",
+     "name": "Bus 3: Spil Mahallesi 4 → C.B.Ü Hastanesi",
+     "platforms": 45,
+     "missing_members": 0
+    },
+    {
+     "id": "19269919",
+     "name": "Bus 3: C.B.Ü Hastanesi → Spil Mahallesi 4",
+     "platforms": 42,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "19269919",
+   "G_cover": 0.976,
+   "result": "verified",
+   "D_relation": "19269918",
+   "D_stops": 45,
+   "D_snapped_to_existing": 38,
+   "D_new_stops": 7,
+   "D_geometry_points": 420,
+   "D_geometry_gaps": 0,
+   "D_endpoints_m": [
+    3,
+    11
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 0.91,
+    "kml_d": 0.83
+   }
+  },
+  "4": {
+   "relations": [
+    {
+     "id": "18420914",
+     "name": "Bus 4: Hayvan Pazarı Depolama Alanı → Barbaros Mahallesi 2",
+     "platforms": 42,
+     "missing_members": 0
+    },
+    {
+     "id": "18420927",
+     "name": "Bus 4: Barbaros Mahallesi 2 → Hayvan Pazarı Depolama Alanı",
+     "platforms": 34,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "18420927",
+   "G_cover": 1.0,
+   "result": "verified",
+   "D_relation": "18420914",
+   "D_stops": 42,
+   "D_snapped_to_existing": 33,
+   "D_new_stops": 9,
+   "D_geometry_points": 0,
+   "D_geometry_gaps": 1,
+   "D_endpoints_m": [
+    14,
+    19
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 0.92,
+    "kml_d": 0.6
+   }
+  },
+  "5": {
+   "relations": [
+    {
+     "id": "19277771",
+     "name": "Bus 5: Shell Benzin İstasyonu → Şehir Hast. Acil",
+     "platforms": 48,
+     "missing_members": 0
+    },
+    {
+     "id": "19277772",
+     "name": "Bus 5: Şehir Hast. Acili → Shell Benzin İstasyonu",
+     "platforms": 34,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "19277772",
+   "G_cover": 0.941,
+   "result": "verified",
+   "D_relation": "19277771",
+   "D_stops": 48,
+   "D_snapped_to_existing": 34,
+   "D_new_stops": 14,
+   "D_geometry_points": 0,
+   "D_geometry_gaps": 2,
+   "D_endpoints_m": [
+    42,
+    18
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 0.89,
+    "kml_d": 1.0
+   }
+  },
+  "6": {
+   "relations": [
+    {
+     "id": "19277874",
+     "name": "Bus 6: Terminal Manisa → Uncubozköy Camii",
+     "platforms": 44,
+     "missing_members": 0
+    },
+    {
+     "id": "19277875",
+     "name": "Bus 6: Uncubozköy Camii → Terminal Manisa",
+     "platforms": 46,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "19277875",
+   "G_cover": 0.957,
+   "result": "verified",
+   "D_relation": "19277874",
+   "D_stops": 44,
+   "D_snapped_to_existing": 36,
+   "D_new_stops": 8,
+   "D_geometry_points": 433,
+   "D_geometry_gaps": 0,
+   "D_endpoints_m": [
+    75,
+    2
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 0.94,
+    "kml_d": 0.73
+   }
+  },
+  "7": {
+   "relations": [
+    {
+     "id": "19280790",
+     "name": "Bus 7: Karaçay Depolama Alanı → Şehir Hastanesi Poliklinik",
+     "platforms": 56,
+     "missing_members": 0
+    },
+    {
+     "id": "19280816",
+     "name": "Bus 7: Şehir Hastanesi Poliklinik → Karaçay Depolama Alanı",
+     "platforms": 60,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "19280816",
+   "G_cover": 0.9,
+   "result": "verified",
+   "D_relation": "19280790",
+   "D_stops": 56,
+   "D_snapped_to_existing": 48,
+   "D_new_stops": 8,
+   "D_geometry_points": 458,
+   "D_geometry_gaps": 0,
+   "D_endpoints_m": [
+    10,
+    8
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 1.0,
+    "kml_d": 0.68
+   }
+  },
+  "8": {
+   "relations": [
+    {
+     "id": "18379649",
+     "name": "Bus 8: Hayvan Pazarı Depolama Alanı → Karaçay Depolama Alanı",
+     "platforms": 63,
+     "missing_members": 0
+    },
+    {
+     "id": "18387581",
+     "name": "Bus 8: Karaçay Depolama Alanı → Hayvan Pazarı Depolama Alanı",
+     "platforms": 60,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "18387581",
+   "G_cover": 0.967,
+   "result": "verified",
+   "D_relation": "18379649",
+   "D_stops": 63,
+   "D_snapped_to_existing": 59,
+   "D_new_stops": 4,
+   "D_geometry_points": 0,
+   "D_geometry_gaps": 2,
+   "D_endpoints_m": [
+    14,
+    10
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 1.0,
+    "kml_d": 0.36
+   }
+  },
+  "9": {
+   "relations": [
+    {
+     "id": "19282118",
+     "name": "Bus 9: Hayvan Pazarı Depolama Alanı → Doğan küme Evleri Sokak 2",
+     "platforms": 54,
+     "missing_members": 3
+    },
+    {
+     "id": "19285264",
+     "name": "Bus 9: Doğan küme Evleri Sokak 2 → Hayvan Pazarı Depolama Alanı",
+     "platforms": 57,
+     "missing_members": 3
+    }
+   ],
+   "result": "rejected: relation members missing from extracts or no platforms"
+  },
+  "10": {
+   "relations": [
+    {
+     "id": "18379182",
+     "name": "Bus 10: Terminal Manisa → Huzurevi Karşısı",
+     "platforms": 34,
+     "missing_members": 0
+    },
+    {
+     "id": "18379233",
+     "name": "Bus 10: Huzurevi Karşısı → Terminal Manisa",
+     "platforms": 37,
+     "missing_members": 0
+    }
+   ],
+   "result": "rejected: no single relation matches MANULAŞ G (0 candidates)"
+  },
+  "11": {
+   "relations": [
+    {
+     "id": "18398327",
+     "name": "Bus 11: Terminal Manisa → TOKİ 2 Konutları - Fen Lisesi",
+     "platforms": 33,
+     "missing_members": 0
+    },
+    {
+     "id": "18398359",
+     "name": "Bus 11: TOKİ 2 Konutları - Fen Lisesi → Terminal Manisa",
+     "platforms": 32,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "18398359",
+   "G_cover": 0.969,
+   "result": "verified",
+   "D_relation": "18398327",
+   "D_stops": 33,
+   "D_snapped_to_existing": 24,
+   "D_new_stops": 9,
+   "D_geometry_points": 382,
+   "D_geometry_gaps": 0,
+   "D_endpoints_m": [
+    75,
+    20
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 0.6,
+    "kml_d": 1.0
+   }
+  },
+  "12": {
+   "relations": [
+    {
+     "id": "19289929",
+     "name": "Bus 12: Karaçay Depolama Alanı → Şehir Hast. Acil",
+     "platforms": 40,
+     "missing_members": 0
+    },
+    {
+     "id": "19289930",
+     "name": "Bus 12: Şehir Hast. Acil → Karaçay Depolama Alanı",
+     "platforms": 45,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "19289930",
+   "G_cover": 0.889,
+   "result": "verified",
+   "D_relation": "19289929",
+   "D_stops": 40,
+   "D_snapped_to_existing": 37,
+   "D_new_stops": 3,
+   "D_geometry_points": 0,
+   "D_geometry_gaps": 1,
+   "D_endpoints_m": [
+    10,
+    18
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 0.83,
+    "kml_d": 0.5
+   }
+  },
+  "13": {
+   "relations": [
+    {
+     "id": "19290351",
+     "name": "Bus 13: Elginkan Vakfı Karşısı → MOSB Meslek Lisesi",
+     "platforms": 18,
+     "missing_members": 4
+    }
+   ],
+   "result": "rejected: relation members missing from extracts or no platforms"
+  },
+  "14": {
+   "relations": [
+    {
+     "id": "20441794",
+     "name": "Bus 14: Hayvan Pazarı Depolama Alanı → 2000 Market",
+     "platforms": 43,
+     "missing_members": 0
+    },
+    {
+     "id": "20441795",
+     "name": "Bus 14: 2000 Market → Hayvan Pazarı Depolama Alanı",
+     "platforms": 46,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "20441795",
+   "G_cover": 1.0,
+   "result": "verified",
+   "D_relation": "20441794",
+   "D_stops": 43,
+   "D_snapped_to_existing": 41,
+   "D_new_stops": 2,
+   "D_geometry_points": 356,
+   "D_geometry_gaps": 0,
+   "D_endpoints_m": [
+    14,
+    15
+   ],
+   "kml_points_within_60m_of_D": {
+    "kml_g": 0.12,
+    "kml_d": 0.08
+   }
+  },
+  "16": {
+   "relations": [
+    {
+     "id": "19291279",
+     "name": "Bus 16: Akgedik 2. Etap TOKİ Konutları Başlangıç → Hayvan Pazarı Depolama Alanı",
+     "platforms": 63,
+     "missing_members": 0
+    },
+    {
+     "id": "19312234",
+     "name": "Bus 16: Hayvan Pazarı Depolama Alanı → Akgedik 2. Etap TOKİ Konutları Başlangıç",
+     "platforms": 60,
+     "missing_members": 0
+    }
+   ],
+   "result": "rejected: no single relation matches MANULAŞ G (0 candidates)"
+  },
+  "17": {
+   "relations": [
+    {
+     "id": "20453443",
+     "name": "Bus 17: Terminal Manisa → Akgedik 2. Etap TOKİ Konutları Başlangıç",
+     "platforms": 43,
+     "missing_members": 0
+    },
+    {
+     "id": "20462777",
+     "name": "Bus 17: Akgedik 2. Etap TOKİ Konutları Başlangıç → Terminal Manisa",
+     "platforms": 47,
+     "missing_members": 0
+    }
+   ],
+   "result": "rejected: no single relation matches MANULAŞ G (0 candidates)"
+  },
+  "18": {
+   "relations": [
+    {
+     "id": "16787489",
+     "name": "Kampüs-Bülent Koşmaz Lisesi-Akgedik",
+     "platforms": 0,
+     "missing_members": 0
+    }
+   ],
+   "result": "rejected: relation members missing from extracts or no platforms"
+  },
+  "20": {
+   "relations": [
+    {
+     "id": "20574564",
+     "name": "Bus 20: Evrenos 1 → Şehir Hastanesi Acil",
+     "platforms": 0,
+     "missing_members": 0
+    },
+    {
+     "id": "20574614",
+     "name": "Bus 20:  Şehir Hastanesi Acil → Evrenos 1",
+     "platforms": 0,
+     "missing_members": 0
+    }
+   ],
+   "result": "rejected: relation members missing from extracts or no platforms"
+  },
+  "21": {
+   "relations": [
+    {
+     "id": "15757217",
+     "name": "Bus 21: Terminal Manisa → CBÜ Muradiye Kampüsü",
+     "platforms": 47,
+     "missing_members": 0
+    },
+    {
+     "id": "18387030",
+     "name": "Bus 21: CBÜ Muradiye Kampüsü → Terminal",
+     "platforms": 47,
+     "missing_members": 0
+    }
+   ],
+   "G_relation": "15757217",
+   "G_cover": 0.894,
+   "result": "verified",
+   "D_relation": "18387030",
+   "D_stops": 47,
+   "D_snapped_to_existing": 43,
+   "D_new_stops": 4,
+   "D_geometry_points": 631,
+   "D_geometry_gaps": 0,
+   "D_endpoints_m": [
+    280,
+    75
+   ]
+  },
+  "22": {
+   "relations": [
+    {
+     "id": "16782093",
+     "name": "22 Muradiye-Yarhasanlar-Garaj",
+     "platforms": 9,
+     "missing_members": 1
+    }
+   ],
+   "result": "rejected: relation members missing from extracts or no platforms"
+  },
+  "81": {
+   "relations": [
+    {
+     "id": "20148778",
+     "name": "Saruhanlı - Manisa",
+     "platforms": 2,
+     "missing_members": 11
+    }
+   ],
+   "result": "rejected: relation members missing from extracts or no platforms"
+  },
+  "106": {
+   "relations": [
+    {
+     "id": "20148894",
+     "name": "Akhisar - Saruhanlı - Manisa",
+     "platforms": 2,
+     "missing_members": 35
+    }
+   ],
+   "result": "rejected: relation members missing from extracts or no platforms"
+  },
+  "306": {
+   "relations": [
+    {
+     "id": "15591200",
+     "name": "306 Kampüs-Şehir Hastanesi",
+     "platforms": 0,
+     "missing_members": 0
+    }
+   ],
+   "result": "rejected: relation members missing from extracts or no platforms"
+  }
+ },
+ "twins": [
+  {
+   "lines": [
+    "7",
+    "301"
+   ],
+   "end_m": [
+    404,
+    745
+   ],
+   "cover": [
+    0.3,
+    0.39
+   ],
+   "rho": -1.0,
+   "length_ratio": 0.83,
+   "mergeable": false,
+   "names": [
+    "GÜZELYURT-KARAKÖY-ŞEHİR HAST.",
+    "SEHiR H.-8 EYLUL C.-CBU-TOKi2"
+   ],
+   "name_reversed": false,
+   "reason": "durak örtüşmesi < 60%"
+  },
+  {
+   "lines": [
+    "12",
+    "301"
+   ],
+   "end_m": [
+    14,
+    745
+   ],
+   "cover": [
+    0.39,
+    0.39
+   ],
+   "rho": -1.0,
+   "length_ratio": 1.0,
+   "mergeable": false,
+   "names": [
+    "GÜZELYURT - ŞEHİR HASTANESİ",
+    "SEHiR H.-8 EYLUL C.-CBU-TOKi2"
+   ],
+   "name_reversed": false,
+   "reason": "durak örtüşmesi < 60%"
+  },
+  {
+   "lines": [
+    "17-B",
+    "305-B"
+   ],
+   "end_m": [
+    0,
+    137
+   ],
+   "cover": [
+    0.55,
+    0.31
+   ],
+   "rho": -0.99,
+   "length_ratio": 1.08,
+   "mergeable": false,
+   "names": [
+    "MOSTEM - TERMİNAL",
+    "TERMİNAL - MALTA - MOSTEM"
+   ],
+   "name_reversed": false,
+   "reason": "durak örtüşmesi < 60%"
+  },
+  {
+   "lines": [
+    "23",
+    "24"
+   ],
+   "end_m": [
+    25,
+    362
+   ],
+   "cover": [
+    0.5,
+    0.52
+   ],
+   "rho": -0.99,
+   "length_ratio": 1.09,
+   "mergeable": false,
+   "names": [
+    "D.HASTANESİ - İSTASYON",
+    "D.HASTANESİ - ÇALTILIK"
+   ],
+   "name_reversed": false,
+   "reason": "durak örtüşmesi < 60%"
+  },
+  {
+   "lines": [
+    "23",
+    "272"
+   ],
+   "end_m": [
+    988,
+    959
+   ],
+   "cover": [
+    0.0,
+    0.0
+   ],
+   "rho": 0,
+   "length_ratio": 0.14,
+   "mergeable": false,
+   "names": [
+    "D.HASTANESİ - İSTASYON",
+    "SOMA-SARIKAYA"
+   ],
+   "name_reversed": false,
+   "reason": "durak örtüşmesi < 60%; sıra ters değil (rho 0); uzunluk oranı aralık dışı"
+  },
+  {
+   "lines": [
+    "163",
+    "165"
+   ],
+   "end_m": [
+    0,
+    0
+   ],
+   "cover": [
+    0.5,
+    0.29
+   ],
+   "rho": -1.0,
+   "length_ratio": 0.97,
+   "mergeable": false,
+   "names": [
+    "SALİHLİ-KEMALİYE-ALAŞEHİR",
+    "ALAŞEHİR-KAVAKLIDERE-SALİHLİ"
+   ],
+   "name_reversed": false,
+   "reason": "durak örtüşmesi < 60%"
+  },
+  {
+   "lines": [
+    "163",
+    "176"
+   ],
+   "end_m": [
+    0,
+    0
+   ],
+   "cover": [
+    0.64,
+    0.9
+   ],
+   "rho": -1.0,
+   "length_ratio": 0.94,
+   "mergeable": true,
+   "names": [
+    "SALİHLİ-KEMALİYE-ALAŞEHİR",
+    "ALAŞEHİR-SALİHLİ (Denizli-Salihli Karayolu Üzeri)"
+   ],
+   "name_reversed": false
+  },
+  {
+   "lines": [
+    "195",
+    "197"
+   ],
+   "end_m": [
+    69,
+    446
+   ],
+   "cover": [
+    0.88,
+    1.0
+   ],
+   "rho": -1.0,
+   "length_ratio": 0.99,
+   "mergeable": true,
+   "names": [
+    "GÖRDES - KÖPRÜBAŞI",
+    "KÖPRÜBAŞI - GÖRDES"
+   ],
+   "name_reversed": true
+  },
+  {
+   "lines": [
+    "207",
+    "273"
+   ],
+   "end_m": [
+    0,
+    0
+   ],
+   "cover": [
+    0.27,
+    0.29
+   ],
+   "rho": -1.0,
+   "length_ratio": 0.91,
+   "mergeable": false,
+   "names": [
+    "GÖLMARMARA-MANİSA2",
+    "GÖLMARMARA-MANİSA3"
+   ],
+   "name_reversed": false,
+   "reason": "durak örtüşmesi < 60%"
+  },
+  {
+   "lines": [
+    "283",
+    "294"
+   ],
+   "end_m": [
+    265,
+    265
+   ],
+   "cover": [
+    1.0,
+    1.0
+   ],
+   "rho": 0,
+   "length_ratio": 1.0,
+   "mergeable": false,
+   "names": [
+    "GÖRDES-ŞEHİRİÇİ",
+    "GÖRDES - AKHİSAR RESMİ"
+   ],
+   "name_reversed": false,
+   "reason": "sıra ters değil (rho 0)"
+  },
+  {
+   "lines": [
+    "305-B",
+    "305-C"
+   ],
+   "end_m": [
+    137,
+    0
+   ],
+   "cover": [
+    0.5,
+    0.63
+   ],
+   "rho": -1.0,
+   "length_ratio": 0.93,
+   "mergeable": false,
+   "names": [
+    "TERMİNAL - MALTA - MOSTEM",
+    "TERMİNAL - CEMİYET - MOSTEM"
+   ],
+   "name_reversed": false,
+   "reason": "durak örtüşmesi < 60%"
+  }
+ ],
+ "counts": {
+  "osm_new_stops": 62,
+  "active_lines": 299,
+  "D_verified": 12,
+  "D_not_applicable_loop": 14,
+  "D_unverified": 273,
+  "inferred_twin": 4,
+  "inferred_reverse": 240,
+  "lines_with_sequence_fixes": 23,
+  "spike_stops_removed": 12,
+  "twin_pairs_mergeable": 2,
+  "twin_pairs_rejected": 9
+ },
+ "thresholds": {
+  "jump_km": 8.0,
+  "osm_g_end_m": 300,
+  "osm_g_cover": 0.8,
+  "match_m": 60,
+  "osm_d_end_m": 1000,
+  "snap_m": 40,
+  "gap_m": 50,
+  "twin_end_m": 1000,
+  "twin_match_m": 100,
+  "twin_cover": 0.6,
+  "twin_rho": -0.8,
+  "twin_ratio": [
+   0.67,
+   1.5
+  ],
+  "loop_ratio": 0.2,
+  "roundtrip_ratio": 0.5
+ },
+ "note": "directions_inferred simülasyonda kullanılmaz; yalnızca directions.D motor tarafından okunur. Hangi çıkarımların etkinleştirileceği kullanıcı kararıdır."
+}

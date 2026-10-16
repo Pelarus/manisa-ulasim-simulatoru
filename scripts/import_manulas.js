@@ -111,6 +111,7 @@ async function main() {
   report.manulas = importReport;
   fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n');
   console.log(`Saved ${finalLines.length} routes, ${finalStops.length} stops`);
+  console.log('Next: python scripts/fix_directions.py && python scripts/check_directions.py (return directions and stop-sequence fixes)');
 }
 
 main().catch(e => { console.error(e); process.exitCode = 1; });

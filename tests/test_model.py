@@ -87,12 +87,24 @@ class ApiTests(unittest.TestCase):
 
     def test_references_and_source_preservation(self):
         stops=server.get_stops()
-        self.assertEqual(len(stops),2357)
         self.assertEqual(len(self.lines),309)
         validation.validate(self.lines,stops,{})
         backup=next(Path('backups').glob('before-model-v2-*/data'))
-        for name in ('stops.json','lines.json','manulas_import.json','data_report.json'):
-            self.assertEqual((backup/name).read_bytes(),(Path('data')/name).read_bytes())
+        self.assertEqual((backup/'manulas_import.json').read_bytes(),(Path('data')/'manulas_import.json').read_bytes())
+        # MANULAŞ stops stay as imported; scripts/fix_directions.py may only flag them or add OSM stops.
+        old_stops={s['id']:s for s in json.loads((backup/'stops.json').read_text(encoding='utf-8'))}
+        self.assertEqual(len(old_stops),2357)
+        for sid,stop in old_stops.items():
+            self.assertEqual({k:v for k,v in stops[sid].items() if k!='quality_flags'},stop)
+        for sid in set(stops)-set(old_stops):
+            self.assertEqual((stops[sid]['source'],stops[sid]['added_by']),('osm','fix_directions'))
+        # Every MANULAŞ stop list stays recoverable, and D is filled only from a verified source.
+        old_lines=json.loads((backup/'lines.json').read_text(encoding='utf-8'))
+        for line,old in zip(self.lines,old_lines):
+            self.assertEqual(line['id'],old['id'])
+            self.assertEqual(line.get('directions_original',line['directions']),old['directions'])
+            if line['directions'].get('D'):
+                self.assertEqual(line['directions_source']['D'],'verified')
 
     def test_bad_input_is_400(self):
         for params in ({"daily_trips":-1},{"speeds_kph":[0]*5},{"seed":float('nan')},{"demand_level":"bad"},{"sample_min":0}):

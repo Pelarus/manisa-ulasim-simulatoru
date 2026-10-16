@@ -49,6 +49,14 @@ Kaynak listesi Manisa Büyükşehir Belediyesi açık veri setlerine ve yerel ha
 
 Veri raporundaki bazı montaj sayımları aritmetik olarak tam uyuşmuyor: Şehzadeler için 106 eşleşme + 28 yeni kayıt, 135 ayrıştırılmış satırdan bir eksik; Yunusemre için 140 + 49, 190 satırdan bir fazla. Kaynakta tekrar satır veya sayım tanımı farkı olabilir; uygulamada kullanılan eşleştirme sonuçları ham dosyadan yeniden doğrulanmalı. Ayrıca `master_in_scope` sayısı ile `stops.json` içindeki `master` kaynaklı kayıt sayısı aynı olduğundan, kapsam dışında kalan 2.167 ana liste durağı uygulama veri setinde yok.
 
+### Yön verisi düzeltmesi (2026-10-16)
+
+Not: Yukarıdaki sayımlar KML tabanlı eski veri setine aittir. Güncel ağ MANULAŞ'tan alınan 309 hattır (299 aktif). MANULAŞ her hat için tek durak listesi yayımlıyor ve dönüş yönü vermiyor. `scripts/fix_directions.py` şunları yaptı (sayılar `data/direction_fixes.json` dosyasından):
+
+- 12 hatta (1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 14, 21) dönüş yönü OSM `route=bus` ilişkilerinden doğrulandı ve `directions.D` alanına yazıldı; 62 OSM durağı eklendi. Hat 1–12'de `merkez_2025.kml` noktaları bu D'yi bağımsız olarak destekliyor (KML'nin g/d etiketi ters kullanılıyor).
+- 23 hatta durak dizisi temizlendi: 14 hatta ardışık tekrar eden durak birleştirildi, 9 hatta güzergâhtan 8 km+ sapan 12 "spike" durak çıkarıldı (kural tabanlı varsayım; özgün liste korunuyor).
+- 2 ters ikiz çift (163↔176, 195↔197) ve 240 hattın G'sinin ters sırası yalnızca `directions_inferred` alanında aday olarak tutuluyor; simülasyona girmiyor.
+
 ## Simülasyon yaklaşımı ve varsayımlar
 
 Varsayılan senaryoda günlük talep 40.000 yolculuk, yürüme/aktarma yarıçapları 400 m, en uzun bekleme 60 dk, rastgelelik tohumu 42 ve örnekleme aralığı 5 dk. Yolculuk üretimi 06:00–23:30 saatlik dağılımına, durak üretim/çekim ağırlıklarına ve mesafeyle azalan bir varış çekim modeline dayanıyor. Hat seyahat süreleri kuş uçuşu durak mesafesinden, dönemsel sabit hız ve 1,35 çarpanından türetiliyor; canlı trafik, gerçek yol ağı, kavşak gecikmesi veya gerçek zamanlı araç konumu kullanılmıyor.

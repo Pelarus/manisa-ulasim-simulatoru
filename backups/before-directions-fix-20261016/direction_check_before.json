@@ -1,0 +1,8111 @@
+{
+ "summary": {
+  "active_lines": 299,
+  "status": {
+   "warn": 276,
+   "error": 23
+  },
+  "with_D": 0,
+  "D_source": {
+   "none": 299
+  },
+  "shape": {
+   "linear": 248,
+   "roundtrip_suspect": 31,
+   "loop": 20
+  },
+  "a_endpoint_mismatch": 0,
+  "b_length_ratio_out_of_range": 0,
+  "c_jump_lines": 94,
+  "c_jump_lines_within_80km": 75,
+  "c_spike_lines": 9,
+  "d_empty_geometry_G": 141,
+  "d_empty_geometry_D": 0,
+  "e_under_two_stops": 0,
+  "f_consecutive_duplicate_id": 14,
+  "f_consecutive_same_name": 6,
+  "no_D_non_loop": 279,
+  "inferred_D_available": 0,
+  "thresholds": {
+   "endpoint_m": 1000,
+   "ratio_range": [
+    0.67,
+    1.5
+   ],
+   "jump_km": 8.0,
+   "dup_name_m": 30,
+   "loop_ratio": 0.2,
+   "roundtrip_ratio": 0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "1",
+   "name": "TERMİNAL - OSB",
+   "directions_source": {},
+   "stops_G": 45,
+   "stops_D": 0,
+   "center_km": 0.1,
+   "length_G_km": 12.76,
+   "end_to_end_G_km": 7.24,
+   "end_ratio_G": 0.567,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "2",
+   "name": "KÜÇÜK SANAYİ - TERMİNAL",
+   "directions_source": {},
+   "stops_G": 49,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 12.58,
+   "end_to_end_G_km": 7.24,
+   "end_ratio_G": 0.576,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "3",
+   "name": "KUŞLUBAHÇE - CBÜ HASTANESİ",
+   "directions_source": {},
+   "stops_G": 42,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 12.08,
+   "end_to_end_G_km": 4.89,
+   "end_ratio_G": 0.405,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "4",
+   "name": "HAYVAN PAZARI-ŞEHİR HAST.-BARBAROS",
+   "directions_source": {},
+   "stops_G": 34,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 9.93,
+   "end_to_end_G_km": 5.93,
+   "end_ratio_G": 0.597,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "5",
+   "name": "HOROZKÖY - ŞEHİR HAST.",
+   "directions_source": {},
+   "stops_G": 33,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 8.85,
+   "end_to_end_G_km": 7.46,
+   "end_ratio_G": 0.842,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "6",
+   "name": "TERMİNAL - UNCUBOZKÖY",
+   "directions_source": {},
+   "stops_G": 48,
+   "stops_D": 0,
+   "center_km": 0.1,
+   "length_G_km": 11.72,
+   "end_to_end_G_km": 6.11,
+   "end_ratio_G": 0.521,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "7",
+   "name": "GÜZELYURT-KARAKÖY-ŞEHİR HAST.",
+   "directions_source": {},
+   "stops_G": 57,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 13.81,
+   "end_to_end_G_km": 8.5,
+   "end_ratio_G": 0.615,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "8",
+   "name": "ŞEHİR HAST.-C.B.Ü.-GÜZELYURT",
+   "directions_source": {},
+   "stops_G": 60,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 18.29,
+   "end_to_end_G_km": 10.44,
+   "end_ratio_G": 0.571,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "9",
+   "name": "ŞEHİR HAST.-TERMİNAL- HOROZKÖY",
+   "directions_source": {},
+   "stops_G": 56,
+   "stops_D": 0,
+   "center_km": 0.5,
+   "length_G_km": 15.85,
+   "end_to_end_G_km": 8.6,
+   "end_ratio_G": 0.543,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "10",
+   "name": "OTOGAR - CBÜ HAST.-BÖLGE TRAFİK",
+   "directions_source": {},
+   "stops_G": 33,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 10.32,
+   "end_to_end_G_km": 7.74,
+   "end_ratio_G": 0.75,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "11",
+   "name": "OTOGAR-C.B.Ü. HAST.- GÜZELYURT",
+   "directions_source": {},
+   "stops_G": 33,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 10.91,
+   "end_to_end_G_km": 6.02,
+   "end_ratio_G": 0.552,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "12",
+   "name": "GÜZELYURT - ŞEHİR HASTANESİ",
+   "directions_source": {},
+   "stops_G": 44,
+   "stops_D": 0,
+   "center_km": 0.6,
+   "length_G_km": 11.5,
+   "end_to_end_G_km": 8.84,
+   "end_ratio_G": 0.769,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "13",
+   "name": "ORGANİZE SANAYİ BÖLGESİ RİNG HATTI",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 5.0,
+   "length_G_km": 5.1,
+   "end_to_end_G_km": 3.88,
+   "end_ratio_G": 0.761,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "14",
+   "name": "KARAÇAY - ŞEHİR HAST.",
+   "directions_source": {},
+   "stops_G": 46,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 13.55,
+   "end_to_end_G_km": 9.91,
+   "end_ratio_G": 0.732,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "15-A",
+   "name": "EVRENOS-MOSTEM",
+   "directions_source": {},
+   "stops_G": 11,
+   "stops_D": 0,
+   "center_km": 8.7,
+   "length_G_km": 4.36,
+   "end_to_end_G_km": 3.38,
+   "end_ratio_G": 0.774,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "15-B",
+   "name": "TERMİNAL - EVRENOS",
+   "directions_source": {},
+   "stops_G": 17,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 12.64,
+   "end_to_end_G_km": 10.18,
+   "end_ratio_G": 0.805,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 8,
+     "from": "ÖĞRETMENLER EVİ KARŞISI",
+     "to": "EVRENOS DURAGI",
+     "from_id": "M_38.621152_27.431607",
+     "to_id": "M_38.652491_27.348455",
+     "km": 8.0,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "15-C",
+   "name": "ŞEHİR HASTANESİ - EVRENOS",
+   "directions_source": {},
+   "stops_G": 28,
+   "stops_D": 0,
+   "center_km": 0.5,
+   "length_G_km": 15.93,
+   "end_to_end_G_km": 12.83,
+   "end_ratio_G": 0.805,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "MURADİYE TARIM KREDİ KOOPARETİF KARŞISI",
+     "to": "MERKEZ EFENDİ HASTANESİ",
+     "from_id": "M_38.651904_27.328759",
+     "to_id": "M_38.613295_27.407055",
+     "km": 8.0,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 25,
+     "kind": "same_id",
+     "stop": "ŞEHİR HASTANESİ 2"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "15-D",
+   "name": "Ş.HASTANESİ-KENTPARK-B.KOŞMAZ",
+   "directions_source": {},
+   "stops_G": 28,
+   "stops_D": 0,
+   "center_km": 0.5,
+   "length_G_km": 15.93,
+   "end_to_end_G_km": 12.83,
+   "end_ratio_G": 0.805,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "MURADİYE TARIM KREDİ KOOPARETİF KARŞISI",
+     "to": "MERKEZ EFENDİ HASTANESİ",
+     "from_id": "M_38.651904_27.328759",
+     "to_id": "M_38.613295_27.407055",
+     "km": 8.0,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 25,
+     "kind": "same_id",
+     "stop": "ŞEHİR HASTANESİ 2"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "16",
+   "name": "AKGEDİK - ŞEHİR HASTANESİ",
+   "directions_source": {},
+   "stops_G": 65,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 81.4,
+   "end_to_end_G_km": 17.74,
+   "end_ratio_G": 0.218,
+   "shape": "roundtrip_suspect",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 54,
+     "from": "ETAP3 -2",
+     "to": "TURGUT ÖZAL 2",
+     "from_id": "M_38.633725_27.271038",
+     "to_id": "M_38.609085_27.469781",
+     "km": 17.5,
+     "spike_stop": "M_38.609085_27.469781"
+    },
+    {
+     "dir": "G",
+     "index": 55,
+     "from": "TURGUT ÖZAL 2",
+     "to": "ETAP 3  1",
+     "from_id": "M_38.609085_27.469781",
+     "to_id": "M_38.633572_27.273710",
+     "km": 17.2,
+     "spike_stop": "M_38.633572_27.273710"
+    },
+    {
+     "dir": "G",
+     "index": 56,
+     "from": "ETAP 3  1",
+     "to": "TMO KARŞISI",
+     "from_id": "M_38.633572_27.273710",
+     "to_id": "M_38.625081_27.403913",
+     "km": 11.3,
+     "spike_stop": "M_38.625081_27.403913"
+    },
+    {
+     "dir": "G",
+     "index": 57,
+     "from": "TMO KARŞISI",
+     "to": "AKGEDİK 2.ETAP TOKİ KONUTLARI SON DURAK",
+     "from_id": "M_38.625081_27.403913",
+     "to_id": "M_38.633010_27.267618",
+     "km": 11.9,
+     "spike_stop": "M_38.625081_27.403913"
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [
+    "c: 4 atlama uç değer duraktan (spike) kaynaklanıyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "17",
+   "name": "AKGEDİK - ORG.SANAYİ - TERMİNAL",
+   "directions_source": {},
+   "stops_G": 47,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 77.83,
+   "end_to_end_G_km": 14.51,
+   "end_ratio_G": 0.186,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 36,
+     "from": "ETAP3 -2",
+     "to": "TURGUT ÖZAL 2",
+     "from_id": "M_38.633725_27.271038",
+     "to_id": "M_38.609085_27.469781",
+     "km": 17.5,
+     "spike_stop": "M_38.609085_27.469781"
+    },
+    {
+     "dir": "G",
+     "index": 37,
+     "from": "TURGUT ÖZAL 2",
+     "to": "ETAP 3  1",
+     "from_id": "M_38.609085_27.469781",
+     "to_id": "M_38.633572_27.273710",
+     "km": 17.2,
+     "spike_stop": "M_38.633572_27.273710"
+    },
+    {
+     "dir": "G",
+     "index": 38,
+     "from": "ETAP 3  1",
+     "to": "TMO KARŞISI",
+     "from_id": "M_38.633572_27.273710",
+     "to_id": "M_38.625081_27.403913",
+     "km": 11.3,
+     "spike_stop": "M_38.625081_27.403913"
+    },
+    {
+     "dir": "G",
+     "index": 39,
+     "from": "TMO KARŞISI",
+     "to": "AKGEDİK 2.ETAP TOKİ KONUTLARI SON DURAK",
+     "from_id": "M_38.625081_27.403913",
+     "to_id": "M_38.633010_27.267618",
+     "km": 11.9,
+     "spike_stop": "M_38.625081_27.403913"
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [
+    "c: 4 atlama uç değer duraktan (spike) kaynaklanıyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "17-B",
+   "name": "MOSTEM - TERMİNAL",
+   "directions_source": {},
+   "stops_G": 22,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 11.51,
+   "end_to_end_G_km": 10.04,
+   "end_ratio_G": 0.872,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "18",
+   "name": "AKGEDİK - C.B.Ü.",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 12.3,
+   "length_G_km": 6.71,
+   "end_to_end_G_km": 5.78,
+   "end_ratio_G": 0.861,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "19",
+   "name": "AKGEDİK-CBÜ - ŞEHİR HAST.",
+   "directions_source": {},
+   "stops_G": 51,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 23.34,
+   "end_to_end_G_km": 16.15,
+   "end_ratio_G": 0.692,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "20",
+   "name": "EVRENOS-MALTA-ŞEHİR HAST.",
+   "directions_source": {},
+   "stops_G": 52,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 17.76,
+   "end_to_end_G_km": 11.34,
+   "end_ratio_G": 0.638,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "21",
+   "name": "CBÜ MURADİYE KAMPÜSÜ - TERMİNAL",
+   "directions_source": {},
+   "stops_G": 47,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 20.68,
+   "end_to_end_G_km": 13.01,
+   "end_ratio_G": 0.629,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "22",
+   "name": "KAMPÜS-MURADİYE-HOROZKÖY-TERMİNAL",
+   "directions_source": {},
+   "stops_G": 62,
+   "stops_D": 0,
+   "center_km": 0.6,
+   "length_G_km": 23.9,
+   "end_to_end_G_km": 13.81,
+   "end_ratio_G": 0.578,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "23",
+   "name": "D.HASTANESİ - İSTASYON",
+   "directions_source": {},
+   "stops_G": 22,
+   "stops_D": 0,
+   "center_km": 65.0,
+   "length_G_km": 5.77,
+   "end_to_end_G_km": 2.3,
+   "end_ratio_G": 0.398,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "24",
+   "name": "D.HASTANESİ - ÇALTILIK",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 65.0,
+   "length_G_km": 6.27,
+   "end_to_end_G_km": 2.41,
+   "end_ratio_G": 0.385,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "25",
+   "name": "E.L.İ - D.HASTANESİ",
+   "directions_source": {},
+   "stops_G": 28,
+   "stops_D": 0,
+   "center_km": 1.3,
+   "length_G_km": 135.0,
+   "end_to_end_G_km": 4.11,
+   "end_ratio_G": 0.03,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "5 YOL DURAĞI",
+     "to": "ŞÖFÖRLER CEMİYETİ DURAĞI",
+     "from_id": "M_39.185836_27.607791",
+     "to_id": "M_38.617251_27.414480",
+     "km": 65.4,
+     "spike_stop": "M_38.617251_27.414480"
+    },
+    {
+     "dir": "G",
+     "index": 8,
+     "from": "ŞÖFÖRLER CEMİYETİ DURAĞI",
+     "to": "FAİK USTA DURAĞI",
+     "from_id": "M_38.617251_27.414480",
+     "to_id": "M_39.183466_27.598186",
+     "km": 64.9,
+     "spike_stop": "M_38.617251_27.414480"
+    }
+   ],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 5,
+     "kind": "same_name_near",
+     "stop": "5 YOL DURAĞI"
+    },
+    {
+     "dir": "G",
+     "index": 6,
+     "kind": "same_name_near",
+     "stop": "5 YOL DURAĞI"
+    }
+   ],
+   "errors": [
+    "c: 2 atlama uç değer duraktan (spike) kaynaklanıyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "f: aynı adlı yakın durak ardışık"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "26",
+   "name": "D.HASTANESİ - MEZBAHANE",
+   "directions_source": {},
+   "stops_G": 11,
+   "stops_D": 0,
+   "center_km": 1.3,
+   "length_G_km": 133.09,
+   "end_to_end_G_km": 2.92,
+   "end_ratio_G": 0.022,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 4,
+     "from": "ESKİ ADLİYE DURAĞI",
+     "to": "ŞÖFÖRLER CEMİYETİ DURAĞI",
+     "from_id": "M_39.182055_27.604778",
+     "to_id": "M_38.617251_27.414480",
+     "km": 64.9,
+     "spike_stop": "M_38.617251_27.414480"
+    },
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "ŞÖFÖRLER CEMİYETİ DURAĞI",
+     "to": "İNÖNÜ MAHALLESİ DURAĞI",
+     "from_id": "M_38.617251_27.414480",
+     "to_id": "M_39.189403_27.596890",
+     "km": 65.5,
+     "spike_stop": "M_38.617251_27.414480"
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [
+    "c: 2 atlama uç değer duraktan (spike) kaynaklanıyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "27",
+   "name": "KULA - SALİHLİ",
+   "directions_source": {},
+   "stops_G": 2,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 44.44,
+   "end_to_end_G_km": 44.44,
+   "end_ratio_G": 1.0,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "TERMİNAL SALİHLİ",
+     "to": "TERMİNAL KULA",
+     "from_id": "M_38.488068_28.135456",
+     "to_id": "M_38.540771_28.641747",
+     "km": 44.4,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "28",
+   "name": "KULA - MANİSA",
+   "directions_source": {},
+   "stops_G": 26,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 111.73,
+   "end_to_end_G_km": 104.56,
+   "end_ratio_G": 0.936,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "YENİ TERMİNAL",
+     "to": "KARAOĞLANLI ÇIKIŞ",
+     "from_id": "M_38.639789_27.445435",
+     "to_id": "M_38.540140_27.574962",
+     "km": 15.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "KARAOĞLANLI ÇIKIŞ",
+     "to": "GİRİŞ DURAĞI",
+     "from_id": "M_38.540140_27.574962",
+     "to_id": "M_38.491472_27.663664",
+     "km": 9.4,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 17,
+     "from": "YARAŞLI MAHALLESİ",
+     "to": "TERMİNAL SALİHLİ",
+     "from_id": "M_38.509135_27.979291",
+     "to_id": "M_38.488068_28.135456",
+     "km": 13.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 24,
+     "from": "BALCIOĞLU",
+     "to": "TERMİNAL KULA",
+     "from_id": "M_38.494900_28.181613",
+     "to_id": "M_38.540771_28.641747",
+     "km": 40.4,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 4 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "29",
+   "name": "KIRKAĞAÇ - KARAKURT",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 57.1,
+   "length_G_km": 22.16,
+   "end_to_end_G_km": 17.64,
+   "end_ratio_G": 0.796,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "30",
+   "name": "DEMİRCİ - ŞEHİRİÇİ 1",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 114.7,
+   "length_G_km": 6.19,
+   "end_to_end_G_km": 1.38,
+   "end_ratio_G": 0.223,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "31",
+   "name": "DEMİRCİ ŞEHİRİÇİ - 2",
+   "directions_source": {},
+   "stops_G": 29,
+   "stops_D": 0,
+   "center_km": 114.7,
+   "length_G_km": 8.94,
+   "end_to_end_G_km": 1.24,
+   "end_ratio_G": 0.139,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "32",
+   "name": "DEMİRCİ - HİSAR KAPLICALARI",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 115.9,
+   "length_G_km": 10.69,
+   "end_to_end_G_km": 8.36,
+   "end_ratio_G": 0.782,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "33",
+   "name": "ALAŞEHİR BARIŞ MAH.-EĞTM.ALAY KOM.",
+   "directions_source": {},
+   "stops_G": 24,
+   "stops_D": 0,
+   "center_km": 98.6,
+   "length_G_km": 8.47,
+   "end_to_end_G_km": 2.34,
+   "end_ratio_G": 0.276,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 16,
+     "kind": "same_name_near",
+     "stop": "HASTANE ÖNÜ"
+    }
+   ],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "f: aynı adlı yakın durak ardışık"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "34",
+   "name": "ALAŞEHİR YENİ DEV. HAST.-TOPTEPE ALTI",
+   "directions_source": {},
+   "stops_G": 16,
+   "stops_D": 0,
+   "center_km": 98.2,
+   "length_G_km": 3.6,
+   "end_to_end_G_km": 2.75,
+   "end_ratio_G": 0.762,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "35",
+   "name": "SALİHLİ-EMİNBEY",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 23.17,
+   "end_to_end_G_km": 22.42,
+   "end_ratio_G": 0.968,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "GİRİŞ 1",
+     "to": "TERMİNAL SALİHLİ",
+     "from_id": "M_38.572684_28.281074",
+     "to_id": "M_38.488068_28.135456",
+     "km": 15.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "36",
+   "name": "GARAJ - İSTASYON",
+   "directions_source": {},
+   "stops_G": 18,
+   "stops_D": 0,
+   "center_km": 26.7,
+   "length_G_km": 6.26,
+   "end_to_end_G_km": 3.3,
+   "end_ratio_G": 0.528,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "37",
+   "name": "KONUTLAR - E.HASTANE",
+   "directions_source": {},
+   "stops_G": 22,
+   "stops_D": 0,
+   "center_km": 26.4,
+   "length_G_km": 8.09,
+   "end_to_end_G_km": 3.28,
+   "end_ratio_G": 0.406,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "38",
+   "name": "Y.HASTANE-İSTASYON",
+   "directions_source": {},
+   "stops_G": 15,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 4.04,
+   "end_to_end_G_km": 2.39,
+   "end_ratio_G": 0.591,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "39",
+   "name": "Y.HASTANE - E.HASTANE",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 26.6,
+   "length_G_km": 9.88,
+   "end_to_end_G_km": 1.95,
+   "end_ratio_G": 0.197,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "40",
+   "name": "TURGUTLU - MANİSA",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 31.18,
+   "end_to_end_G_km": 30.13,
+   "end_ratio_G": 0.966,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "YENİ TERMİNAL",
+     "to": "KARAOĞLANLI ÇIKIŞ",
+     "from_id": "M_38.639789_27.445435",
+     "to_id": "M_38.540140_27.574962",
+     "km": 15.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "KARAOĞLANLI ÇIKIŞ",
+     "to": "FATİH SANAYİ SİTESİ GİRİŞİ",
+     "from_id": "M_38.540140_27.574962",
+     "to_id": "M_38.491719_27.709508",
+     "km": 12.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "41",
+   "name": "SANAYİ - NOVADA",
+   "directions_source": {},
+   "stops_G": 27,
+   "stops_D": 0,
+   "center_km": 47.4,
+   "length_G_km": 8.19,
+   "end_to_end_G_km": 4.38,
+   "end_ratio_G": 0.534,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "42",
+   "name": "GÜPLÜCE - OKULLAR BÖLGESİ",
+   "directions_source": {},
+   "stops_G": 24,
+   "stops_D": 0,
+   "center_km": 45.7,
+   "length_G_km": 6.06,
+   "end_to_end_G_km": 5.21,
+   "end_ratio_G": 0.861,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "43",
+   "name": "TOKİ - NOVADA",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 48.3,
+   "length_G_km": 6.61,
+   "end_to_end_G_km": 4.59,
+   "end_ratio_G": 0.696,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "44",
+   "name": "ONTAN KONUTLARI - NOVADA",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 47.0,
+   "length_G_km": 7.05,
+   "end_to_end_G_km": 4.26,
+   "end_ratio_G": 0.604,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "45",
+   "name": "ÇINARLIKUYU - GÖLET",
+   "directions_source": {},
+   "stops_G": 20,
+   "stops_D": 0,
+   "center_km": 47.4,
+   "length_G_km": 5.02,
+   "end_to_end_G_km": 3.61,
+   "end_ratio_G": 0.72,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "46",
+   "name": "ÇAĞLAK PARKI - GIDA TOPTANCILAR SİTESİ",
+   "directions_source": {},
+   "stops_G": 29,
+   "stops_D": 0,
+   "center_km": 45.3,
+   "length_G_km": 9.05,
+   "end_to_end_G_km": 5.84,
+   "end_ratio_G": 0.645,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "47",
+   "name": "MANİSA - GÖKBEL",
+   "directions_source": {},
+   "stops_G": 40,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 42.51,
+   "end_to_end_G_km": 25.92,
+   "end_ratio_G": 0.61,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "48",
+   "name": "MANİSA - SARIALAN",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 10.4,
+   "length_G_km": 11.8,
+   "end_to_end_G_km": 11.57,
+   "end_ratio_G": 0.98,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "49",
+   "name": "MANİSA - KALEKÖY",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 10.4,
+   "length_G_km": 12.12,
+   "end_to_end_G_km": 8.52,
+   "end_ratio_G": 0.703,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "50",
+   "name": "MANİSA - UZUNLAR",
+   "directions_source": {},
+   "stops_G": 16,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 42.34,
+   "end_to_end_G_km": 32.49,
+   "end_ratio_G": 0.767,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "51",
+   "name": "KURTULUŞ - ADLİYE",
+   "directions_source": {},
+   "stops_G": 41,
+   "stops_D": 0,
+   "center_km": 62.2,
+   "length_G_km": 13.61,
+   "end_to_end_G_km": 0.13,
+   "end_ratio_G": 0.01,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "52",
+   "name": "KİRVELİ - DEVLET HASTANESİ",
+   "directions_source": {},
+   "stops_G": 40,
+   "stops_D": 0,
+   "center_km": 62.2,
+   "length_G_km": 11.53,
+   "end_to_end_G_km": 0.37,
+   "end_ratio_G": 0.033,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "53",
+   "name": "BARIŞ - DEVLET HASTANESİ",
+   "directions_source": {},
+   "stops_G": 41,
+   "stops_D": 0,
+   "center_km": 60.3,
+   "length_G_km": 21.11,
+   "end_to_end_G_km": 5.12,
+   "end_ratio_G": 0.242,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "54",
+   "name": "KELİ - ÜNİVERSİTE",
+   "directions_source": {},
+   "stops_G": 42,
+   "stops_D": 0,
+   "center_km": 61.0,
+   "length_G_km": 22.17,
+   "end_to_end_G_km": 0.92,
+   "end_ratio_G": 0.041,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 19,
+     "kind": "same_id",
+     "stop": "CBÜ ÖNÜ"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "55",
+   "name": "ATATÜRK - GAFFAR OKKAN MAH.",
+   "directions_source": {},
+   "stops_G": 34,
+   "stops_D": 0,
+   "center_km": 62.2,
+   "length_G_km": 11.98,
+   "end_to_end_G_km": 2.14,
+   "end_ratio_G": 0.179,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "56",
+   "name": "KURŞUNLU - PAZARYERİ",
+   "directions_source": {},
+   "stops_G": 11,
+   "stops_D": 0,
+   "center_km": 61.2,
+   "length_G_km": 3.55,
+   "end_to_end_G_km": 2.54,
+   "end_ratio_G": 0.715,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "57",
+   "name": "ALAŞEHİR-ULUDERBENT-SARIPINAR",
+   "directions_source": {},
+   "stops_G": 17,
+   "stops_D": 0,
+   "center_km": 99.0,
+   "length_G_km": 37.29,
+   "end_to_end_G_km": 23.91,
+   "end_ratio_G": 0.641,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "ULUDERBENT MAHALLE DURAĞI",
+     "to": "GİRELLİ MAHALLE DURAĞI",
+     "from_id": "M_38.180485_28.540905",
+     "to_id": "M_38.247024_28.582145",
+     "km": 8.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "58",
+   "name": "ALAŞEHİR-MANİSA",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 104.63,
+   "end_to_end_G_km": 100.16,
+   "end_ratio_G": 0.957,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "YENİ TERMİNAL MANİSA",
+     "to": "MİMAR SİNAN PARKI ÖNÜ",
+     "from_id": "M_38.639818_27.445512",
+     "to_id": "M_38.490402_27.704360",
+     "km": 28.0,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 16,
+     "from": "YARAŞLI MAHALLESİ",
+     "to": "ÇAĞLAYAN MAHALLE DURAĞI",
+     "from_id": "M_38.509135_27.979291",
+     "to_id": "M_38.414870_28.425768",
+     "km": 40.3,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 17,
+     "from": "ÇAĞLAYAN MAHALLE DURAĞI",
+     "to": "ALAŞEHİR YENİ OTOGAR",
+     "from_id": "M_38.414870_28.425768",
+     "to_id": "M_38.358354_28.538815",
+     "km": 11.7,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 3 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "59",
+   "name": "ALAŞEHİR-PİYADELER",
+   "directions_source": {},
+   "stops_G": 16,
+   "stops_D": 0,
+   "center_km": 89.9,
+   "length_G_km": 16.16,
+   "end_to_end_G_km": 9.86,
+   "end_ratio_G": 0.61,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "60",
+   "name": "KULA(OTOGAR)-ÇAKIRCA",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 105.7,
+   "length_G_km": 21.94,
+   "end_to_end_G_km": 14.03,
+   "end_ratio_G": 0.639,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "61",
+   "name": "KULA(OTOGAR)-TATLIÇEŞME",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 105.7,
+   "length_G_km": 16.14,
+   "end_to_end_G_km": 15.77,
+   "end_ratio_G": 0.977,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "EROĞLU MAHALLE DURAĞI",
+     "to": "ESER MEVKİİ İZMİR İSTİKAMETİ",
+     "from_id": "M_38.469009_28.798128",
+     "to_id": "M_38.542634_28.655755",
+     "km": 14.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "62",
+   "name": "KULA(OTOGAR)-SARAÇLAR",
+   "directions_source": {},
+   "stops_G": 9,
+   "stops_D": 0,
+   "center_km": 89.9,
+   "length_G_km": 26.39,
+   "end_to_end_G_km": 20.61,
+   "end_ratio_G": 0.781,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "GİRİŞ",
+     "to": "TABDUK EMRE",
+     "from_id": "M_38.599576_28.566603",
+     "to_id": "M_38.543108_28.638855",
+     "km": 8.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "63",
+   "name": "GELENBE - HAMİDİYE",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 74.3,
+   "length_G_km": 10.43,
+   "end_to_end_G_km": 10.41,
+   "end_ratio_G": 0.998,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "64",
+   "name": "GELENBE - AKHİSAR",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 50.0,
+   "length_G_km": 27.4,
+   "end_to_end_G_km": 27.19,
+   "end_ratio_G": 0.992,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "BİZİM MARKET ÖNÜ",
+     "to": "GELENBE MH 2.DURAĞI",
+     "from_id": "M_38.934822_27.835100",
+     "to_id": "M_39.175418_27.850522",
+     "km": 26.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "65",
+   "name": "DEMİRCİ-SÖĞÜTÇÜK",
+   "directions_source": {},
+   "stops_G": 11,
+   "stops_D": 0,
+   "center_km": 115.9,
+   "length_G_km": 2.35,
+   "end_to_end_G_km": 2.03,
+   "end_ratio_G": 0.865,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "66",
+   "name": "AHMETLİ-KARAKÖY ve SEYDİKÖY",
+   "directions_source": {},
+   "stops_G": 7,
+   "stops_D": 0,
+   "center_km": 41.3,
+   "length_G_km": 8.2,
+   "end_to_end_G_km": 4.87,
+   "end_ratio_G": 0.593,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "67",
+   "name": "AKHİSAR-AKSELENDİ",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 43.1,
+   "length_G_km": 16.1,
+   "end_to_end_G_km": 15.82,
+   "end_ratio_G": 0.983,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "68",
+   "name": "AKHİSAR-ARABACIBOZKÖY",
+   "directions_source": {},
+   "stops_G": 20,
+   "stops_D": 0,
+   "center_km": 38.4,
+   "length_G_km": 31.68,
+   "end_to_end_G_km": 27.75,
+   "end_ratio_G": 0.876,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 11,
+     "from": "BALLICA 1 DURAĞI",
+     "to": "TRAFO YANI DURAĞI",
+     "from_id": "M_38.937197_27.703212",
+     "to_id": "M_38.928044_27.820684",
+     "km": 10.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 3,
+     "kind": "same_id",
+     "stop": "SÜLEYMANKÖY 3 DURAĞI"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "69",
+   "name": "AKHİSAR-SAZOBA-BEYOBA",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 36.4,
+   "length_G_km": 16.4,
+   "end_to_end_G_km": 13.91,
+   "end_ratio_G": 0.848,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "70",
+   "name": "AKHİSAR-ERDELLİ-SİNDELLİ",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 41.3,
+   "length_G_km": 19.41,
+   "end_to_end_G_km": 17.45,
+   "end_ratio_G": 0.899,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "71",
+   "name": "AKHİSAR-KAYALIOĞLU-KAPAKLI",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 42.1,
+   "length_G_km": 6.71,
+   "end_to_end_G_km": 6.71,
+   "end_ratio_G": 0.999,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "72",
+   "name": "AKHİSAR-MECİDİYE",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 37.3,
+   "length_G_km": 14.54,
+   "end_to_end_G_km": 13.96,
+   "end_ratio_G": 0.961,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "73",
+   "name": "AKHİSAR-SÜLEYMANLI",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 48.5,
+   "length_G_km": 10.46,
+   "end_to_end_G_km": 9.24,
+   "end_ratio_G": 0.883,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "74",
+   "name": "AKHİSAR-ZEYTİNLİOVA",
+   "directions_source": {},
+   "stops_G": 14,
+   "stops_D": 0,
+   "center_km": 45.8,
+   "length_G_km": 18.17,
+   "end_to_end_G_km": 16.57,
+   "end_ratio_G": 0.912,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "BÜNYAMİN-OSMANİYE 2",
+     "to": "TRAFO YANI DURAĞI",
+     "from_id": "M_38.962215_27.711252",
+     "to_id": "M_38.928044_27.820684",
+     "km": 10.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "75",
+   "name": "SARIGÖL - ŞEHİRİÇİ",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 115.6,
+   "length_G_km": 3.66,
+   "end_to_end_G_km": 3.65,
+   "end_ratio_G": 0.996,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 6,
+     "kind": "same_id",
+     "stop": "ŞEHİT ESİN İ.O ÖNÜ"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "76",
+   "name": "KÖPRÜBAŞI-SARAYCIK",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 85.9,
+   "length_G_km": 24.09,
+   "end_to_end_G_km": 22.08,
+   "end_ratio_G": 0.916,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "77",
+   "name": "KÖPRÜBAŞI-İCİKLER",
+   "directions_source": {},
+   "stops_G": 10,
+   "stops_D": 0,
+   "center_km": 85.9,
+   "length_G_km": 12.77,
+   "end_to_end_G_km": 11.2,
+   "end_ratio_G": 0.877,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "78",
+   "name": "KÖPRÜBAŞI-ALANYOLU",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 79.4,
+   "length_G_km": 7.86,
+   "end_to_end_G_km": 5.39,
+   "end_ratio_G": 0.685,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "79",
+   "name": "KÖPRÜBAŞI-KURTLAR",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 78.4,
+   "length_G_km": 5.5,
+   "end_to_end_G_km": 5.13,
+   "end_ratio_G": 0.932,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "80",
+   "name": "KÖPRÜBAŞI-BORLU",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 85.9,
+   "length_G_km": 5.28,
+   "end_to_end_G_km": 5.11,
+   "end_ratio_G": 0.967,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "81",
+   "name": "SARUHANLI - MANİSA",
+   "directions_source": {},
+   "stops_G": 25,
+   "stops_D": 0,
+   "center_km": 0.7,
+   "length_G_km": 22.69,
+   "end_to_end_G_km": 16.23,
+   "end_ratio_G": 0.716,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "KARAAĞAÇLI ÇIKIŞ",
+     "to": "SARUHANLI ANAYOL ALT GEÇİT ÇIKIŞ",
+     "from_id": "M_38.686937_27.494608",
+     "to_id": "M_38.729677_27.580156",
+     "km": 8.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "82",
+   "name": "BÜYÜKBELEN - MANİSA",
+   "directions_source": {},
+   "stops_G": 24,
+   "stops_D": 0,
+   "center_km": 0.7,
+   "length_G_km": 53.79,
+   "end_to_end_G_km": 34.36,
+   "end_ratio_G": 0.639,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 6,
+     "from": "KARAAĞAÇLI ÇIKIŞ",
+     "to": "SARUHANLI ANAYOL ALT GEÇİT ÇIKIŞ",
+     "from_id": "M_38.686937_27.494608",
+     "to_id": "M_38.729677_27.580156",
+     "km": 8.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 20,
+     "from": "SARUHANLI HAS SÜT FABRİKASI",
+     "to": "BÜYÜKBELEN ÇİFT ÇINAR",
+     "from_id": "M_38.730060_27.581679",
+     "to_id": "M_38.642387_27.816442",
+     "km": 22.6,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "83",
+   "name": "PAŞAKÖY - MANİSA",
+   "directions_source": {},
+   "stops_G": 11,
+   "stops_D": 0,
+   "center_km": 3.1,
+   "length_G_km": 17.44,
+   "end_to_end_G_km": 16.47,
+   "end_ratio_G": 0.945,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "84",
+   "name": "PAŞAKÖY - SARUHANLI",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 17.3,
+   "length_G_km": 10.44,
+   "end_to_end_G_km": 0.08,
+   "end_ratio_G": 0.008,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "85",
+   "name": "GÖKÇE - SARUHANLI",
+   "directions_source": {},
+   "stops_G": 18,
+   "stops_D": 0,
+   "center_km": 21.6,
+   "length_G_km": 44.72,
+   "end_to_end_G_km": 5.6,
+   "end_ratio_G": 0.125,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 10,
+     "from": "TİRKEŞ İÇİ DURAĞI 1",
+     "to": "HACIRAHMANLI MH. KAVŞAĞI",
+     "from_id": "M_38.804668_27.666459",
+     "to_id": "M_38.745608_27.612137",
+     "km": 8.1,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 11,
+     "from": "HACIRAHMANLI MH. KAVŞAĞI",
+     "to": "GÖKÇEKÖY MERKEZ DURAĞI",
+     "from_id": "M_38.745608_27.612137",
+     "to_id": "M_38.871584_27.602694",
+     "km": 14.0,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "86",
+   "name": "GELENBE - KOCAİSKAN",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 72.4,
+   "length_G_km": 11.76,
+   "end_to_end_G_km": 11.72,
+   "end_ratio_G": 0.997,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "87",
+   "name": "DİLEK - SARUHANLI",
+   "directions_source": {},
+   "stops_G": 16,
+   "stops_D": 0,
+   "center_km": 21.6,
+   "length_G_km": 35.55,
+   "end_to_end_G_km": 2.92,
+   "end_ratio_G": 0.082,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 8,
+     "from": "TİRKEŞ KAVŞAK DURAĞI",
+     "to": "HACIRAHMANLI MH. KAVŞAĞI",
+     "from_id": "M_38.794517_27.683610",
+     "to_id": "M_38.745608_27.612137",
+     "km": 8.2,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 9,
+     "from": "HACIRAHMANLI MH. KAVŞAĞI",
+     "to": "GÖKÇEKÖY MERKEZ DURAĞI",
+     "from_id": "M_38.745608_27.612137",
+     "to_id": "M_38.871584_27.602694",
+     "km": 14.0,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "88",
+   "name": "ŞATIRLAR - PAŞAKÖY",
+   "directions_source": {},
+   "stops_G": 2,
+   "stops_D": 0,
+   "center_km": 19.7,
+   "length_G_km": 0.02,
+   "end_to_end_G_km": 0.02,
+   "end_ratio_G": 1.0,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "89",
+   "name": "SEYİTOBA - SARUHANLI",
+   "directions_source": {},
+   "stops_G": 10,
+   "stops_D": 0,
+   "center_km": 17.5,
+   "length_G_km": 11.34,
+   "end_to_end_G_km": 9.61,
+   "end_ratio_G": 0.847,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "90",
+   "name": "GÖZLET - SARUHANLI",
+   "directions_source": {},
+   "stops_G": 9,
+   "stops_D": 0,
+   "center_km": 18.4,
+   "length_G_km": 12.58,
+   "end_to_end_G_km": 11.6,
+   "end_ratio_G": 0.922,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "91",
+   "name": "TAŞDİBİ - SARUHANLI",
+   "directions_source": {},
+   "stops_G": 25,
+   "stops_D": 0,
+   "center_km": 17.2,
+   "length_G_km": 12.69,
+   "end_to_end_G_km": 10.21,
+   "end_ratio_G": 0.805,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "92",
+   "name": "GÖKÇE - AKHİSAR",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 32.4,
+   "length_G_km": 23.1,
+   "end_to_end_G_km": 20.87,
+   "end_ratio_G": 0.903,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "93",
+   "name": "KARAAĞAÇLI - MANİSA",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 0.7,
+   "length_G_km": 12.51,
+   "end_to_end_G_km": 11.17,
+   "end_ratio_G": 0.892,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "94",
+   "name": "İĞDECİK - MANİSA",
+   "directions_source": {},
+   "stops_G": 54,
+   "stops_D": 0,
+   "center_km": 0.6,
+   "length_G_km": 32.57,
+   "end_to_end_G_km": 18.51,
+   "end_ratio_G": 0.568,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 30,
+     "from": "CEZAEVİ",
+     "to": "YUKARI ÇOBANİSA 2",
+     "from_id": "M_38.612806_27.475340",
+     "to_id": "M_38.563529_27.555090",
+     "km": 8.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "95",
+   "name": "AŞAĞI ÇOBANİSA- MANİSA",
+   "directions_source": {},
+   "stops_G": 37,
+   "stops_D": 0,
+   "center_km": 0.6,
+   "length_G_km": 19.95,
+   "end_to_end_G_km": 13.34,
+   "end_ratio_G": 0.669,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 26,
+     "from": "CEZAEVİ",
+     "to": "YUKARI ÇOBANİSA 2",
+     "from_id": "M_38.612806_27.475340",
+     "to_id": "M_38.563529_27.555090",
+     "km": 8.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "96",
+   "name": "YEŞİLKÖY - MANİSA",
+   "directions_source": {},
+   "stops_G": 30,
+   "stops_D": 0,
+   "center_km": 0.6,
+   "length_G_km": 20.9,
+   "end_to_end_G_km": 15.33,
+   "end_ratio_G": 0.734,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "97",
+   "name": "SALİHLİ-SİNDEL",
+   "directions_source": {},
+   "stops_G": 17,
+   "stops_D": 0,
+   "center_km": 62.2,
+   "length_G_km": 29.98,
+   "end_to_end_G_km": 15.78,
+   "end_ratio_G": 0.526,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "GİRİŞ 1",
+     "to": "BALCIOĞLU",
+     "from_id": "M_38.572684_28.281074",
+     "to_id": "M_38.494900_28.181613",
+     "km": 12.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "98",
+   "name": "SALİHLİ-HACIHIDIR",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 61.7,
+   "length_G_km": 28.36,
+   "end_to_end_G_km": 27.73,
+   "end_ratio_G": 0.978,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "99",
+   "name": "SALİHLİ-KARAOĞLANLI",
+   "directions_source": {},
+   "stops_G": 9,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 5.63,
+   "end_to_end_G_km": 5.49,
+   "end_ratio_G": 0.975,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "100",
+   "name": "SELENDİ-KULA-SALİHLİ-TURGUTLU",
+   "directions_source": {},
+   "stops_G": 31,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 146.56,
+   "end_to_end_G_km": 124.33,
+   "end_ratio_G": 0.848,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "YENİ TERMİNAL",
+     "to": "ŞİRİN MAHALLE",
+     "from_id": "M_38.639789_27.445435",
+     "to_id": "M_38.567366_27.549212",
+     "km": 12.1,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "KARAOĞLANLI ÇIKIŞ",
+     "to": "GİRİŞ DURAĞI",
+     "from_id": "M_38.540140_27.574962",
+     "to_id": "M_38.491472_27.663664",
+     "km": 9.4,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 19,
+     "from": "YARAŞLI MAHALLESİ",
+     "to": "TERMİNAL SALİHLİ",
+     "from_id": "M_38.509135_27.979291",
+     "to_id": "M_38.488068_28.135456",
+     "km": 13.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 20,
+     "from": "TERMİNAL SALİHLİ",
+     "to": "MERSİNLİ",
+     "from_id": "M_38.488068_28.135456",
+     "to_id": "M_38.519672_28.372131",
+     "km": 20.9,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 21,
+     "from": "MERSİNLİ",
+     "to": "SANDAL",
+     "from_id": "M_38.519672_28.372131",
+     "to_id": "M_38.568043_28.576950",
+     "km": 18.6,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 28,
+     "from": "GİRİŞ",
+     "to": "YURTBAŞI",
+     "from_id": "M_38.562953_28.712950",
+     "to_id": "M_38.590271_28.808581",
+     "km": 8.9,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 29,
+     "from": "YURTBAŞI",
+     "to": "ÇOCUK KÜLTÜR VE SANAT MERKEZİ KARŞISI",
+     "from_id": "M_38.590271_28.808581",
+     "to_id": "M_38.741748_28.871976",
+     "km": 17.7,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 7 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "101",
+   "name": "GÖRDES - DEMİRCİ",
+   "directions_source": {},
+   "stops_G": 26,
+   "stops_D": 0,
+   "center_km": 82.6,
+   "length_G_km": 45.47,
+   "end_to_end_G_km": 33.53,
+   "end_ratio_G": 0.737,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 1,
+     "kind": "same_id",
+     "stop": "GARAJ ÖNÜ"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "103",
+   "name": "SARIGÖL - ALAŞEHİR - SALİHLİ",
+   "directions_source": {},
+   "stops_G": 17,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 56.97,
+   "end_to_end_G_km": 55.85,
+   "end_ratio_G": 0.98,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "BALCIOĞLU",
+     "to": "KÖPRÜ GİRİŞİ",
+     "from_id": "M_38.494900_28.181613",
+     "to_id": "M_38.265956_28.632391",
+     "km": 46.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "104",
+   "name": "SOMA - KIRKAĞAÇ - AKHİSAR",
+   "directions_source": {},
+   "stops_G": 26,
+   "stops_D": 0,
+   "center_km": 50.1,
+   "length_G_km": 37.19,
+   "end_to_end_G_km": 33.85,
+   "end_ratio_G": 0.91,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "MEDAR 11 DURAĞI",
+     "to": "AVCILAR DERNEĞİ KARŞI DURAĞI",
+     "from_id": "M_38.970592_27.802835",
+     "to_id": "M_39.080416_27.704348",
+     "km": 14.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 17,
+     "kind": "same_name_near",
+     "stop": "DEVLET HASTANESİ DURAĞI"
+    }
+   ],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)",
+    "f: aynı adlı yakın durak ardışık"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "105",
+   "name": "SARIGÖL- ÇAVUŞLAR",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 115.6,
+   "length_G_km": 11.22,
+   "end_to_end_G_km": 10.23,
+   "end_ratio_G": 0.912,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "106",
+   "name": "AKHİSAR - SARUHANLI - MANİSA",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 3.1,
+   "length_G_km": 48.39,
+   "end_to_end_G_km": 47.23,
+   "end_ratio_G": 0.976,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "YENİKÖY ALT GEÇİT",
+     "to": "SARUHANLI ANAYOL ALT GEÇİT ÇIKIŞ",
+     "from_id": "M_38.684200_27.489100",
+     "to_id": "M_38.729677_27.580156",
+     "km": 9.4,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "SARUHANLI ANAYOL ALT GEÇİT ÇIKIŞ",
+     "to": "KAPAKLI GİRİŞ DURAĞI",
+     "from_id": "M_38.729677_27.580156",
+     "to_id": "M_38.866162_27.742686",
+     "km": 20.7,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "107",
+   "name": "SALİHLİ - MANİSA",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 67.33,
+   "end_to_end_G_km": 62.32,
+   "end_ratio_G": 0.926,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "YENİ TERMİNAL",
+     "to": "ŞİRİN MAHALLE",
+     "from_id": "M_38.639789_27.445435",
+     "to_id": "M_38.567366_27.549212",
+     "km": 12.1,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "KARAOĞLANLI ÇIKIŞ",
+     "to": "GİRİŞ DURAĞI",
+     "from_id": "M_38.540140_27.574962",
+     "to_id": "M_38.491472_27.663664",
+     "km": 9.4,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 19,
+     "from": "YARAŞLI MAHALLESİ",
+     "to": "TERMİNAL SALİHLİ",
+     "from_id": "M_38.509135_27.979291",
+     "to_id": "M_38.488068_28.135456",
+     "km": 13.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 3 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "108",
+   "name": "SALİHLİ-SART",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 54.7,
+   "length_G_km": 11.26,
+   "end_to_end_G_km": 7.98,
+   "end_ratio_G": 0.709,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 4,
+     "from": "KIBRIS CAD.",
+     "to": "TERMİNAL SALİHLİ",
+     "from_id": "M_38.488911_28.037457",
+     "to_id": "M_38.488068_28.135456",
+     "km": 8.5,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "109",
+   "name": "AKHİSAR-KOCAKAĞAN",
+   "directions_source": {},
+   "stops_G": 16,
+   "stops_D": 0,
+   "center_km": 48.5,
+   "length_G_km": 42.69,
+   "end_to_end_G_km": 28.12,
+   "end_ratio_G": 0.659,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "SARILAR DURAĞI",
+     "to": "YENİCE DURAĞI",
+     "from_id": "M_39.108037_28.000436",
+     "to_id": "M_39.004113_27.911452",
+     "km": 13.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "110",
+   "name": "AKHİSAR-YAYKIN",
+   "directions_source": {},
+   "stops_G": 20,
+   "stops_D": 0,
+   "center_km": 48.5,
+   "length_G_km": 36.18,
+   "end_to_end_G_km": 24.42,
+   "end_ratio_G": 0.675,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "GÖKÇE AHMET DURAĞI",
+     "to": "MAVİ HOSPİTAL ÖNÜ",
+     "from_id": "M_39.012233_27.847468",
+     "to_id": "M_38.928879_27.834403",
+     "km": 9.3,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "111",
+   "name": "AHMETLİ - CANBAZLI",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 35.9,
+   "length_G_km": 13.85,
+   "end_to_end_G_km": 10.65,
+   "end_ratio_G": 0.768,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "KAPLICA",
+     "to": "KESTELLİ MAHALLESİ",
+     "from_id": "M_38.569322_27.837731",
+     "to_id": "M_38.558741_27.939470",
+     "km": 8.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "112",
+   "name": "ŞEHİR HASTANESİ - CBÜ HASTANE",
+   "directions_source": {},
+   "stops_G": 50,
+   "stops_D": 0,
+   "center_km": 1.1,
+   "length_G_km": 14.25,
+   "end_to_end_G_km": 7.1,
+   "end_ratio_G": 0.498,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "113",
+   "name": "AKHİSAR - KEMİKLİDERE",
+   "directions_source": {},
+   "stops_G": 14,
+   "stops_D": 0,
+   "center_km": 32.2,
+   "length_G_km": 21.27,
+   "end_to_end_G_km": 18.63,
+   "end_ratio_G": 0.876,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "BEYOBA DURAĞI",
+     "to": "NURİ GİYİK SANAYİ SİTESİ",
+     "from_id": "M_38.803546_27.771714",
+     "to_id": "M_38.907387_27.837078",
+     "km": 12.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "114",
+   "name": "ÇAMÖNÜ-AKHİSAR-KARAYAĞCI",
+   "directions_source": {},
+   "stops_G": 18,
+   "stops_D": 0,
+   "center_km": 45.5,
+   "length_G_km": 33.47,
+   "end_to_end_G_km": 1.98,
+   "end_ratio_G": 0.059,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "NURİ GİYİK SANAYİ SİTESİ",
+     "to": "HARMANDALI DURAĞI",
+     "from_id": "M_38.907387_27.837078",
+     "to_id": "M_38.835745_27.870300",
+     "km": 8.5,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "115",
+   "name": "AKHİSAR - AKKOCALI",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 48.3,
+   "length_G_km": 36.48,
+   "end_to_end_G_km": 29.63,
+   "end_ratio_G": 0.812,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "MUŞTULLAR DURAĞI",
+     "to": "KARABÖRKLÜ DURAĞI",
+     "from_id": "M_39.045385_27.953164",
+     "to_id": "M_38.990656_27.872416",
+     "km": 9.3,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "116",
+   "name": "AKHİSAR - KAPAKLI",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 39.1,
+   "length_G_km": 10.23,
+   "end_to_end_G_km": 10.06,
+   "end_ratio_G": 0.984,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "117",
+   "name": "AKHİSAR-DAĞDERE",
+   "directions_source": {},
+   "stops_G": 16,
+   "stops_D": 0,
+   "center_km": 48.3,
+   "length_G_km": 36.3,
+   "end_to_end_G_km": 27.54,
+   "end_ratio_G": 0.759,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "DAĞDERE DURAĞI",
+     "to": "HACIİBRAHİMLER DURAĞI",
+     "from_id": "M_38.993311_28.142004",
+     "to_id": "M_38.978633_28.046663",
+     "km": 8.4,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "ALAN DURAĞI",
+     "to": "DİNGİLLER DURAĞI",
+     "from_id": "M_38.989980_27.988628",
+     "to_id": "M_38.998607_27.883033",
+     "km": 9.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "118",
+   "name": "ALAŞEHİR - ILGIN,YEŞİLYURT,SUBAŞI,HASTANE",
+   "directions_source": {},
+   "stops_G": 10,
+   "stops_D": 0,
+   "center_km": 99.5,
+   "length_G_km": 12.59,
+   "end_to_end_G_km": 11.3,
+   "end_ratio_G": 0.897,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 8,
+     "kind": "same_id",
+     "stop": "ALAŞEHİR OTOGAR"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "119",
+   "name": "DEMİRCİ - SELENDİ",
+   "directions_source": {},
+   "stops_G": 43,
+   "stops_D": 0,
+   "center_km": 82.3,
+   "length_G_km": 115.57,
+   "end_to_end_G_km": 20.19,
+   "end_ratio_G": 0.175,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 31,
+     "from": "TİCARET MESLEK LİSESİ ÖNÜ",
+     "to": "ÜNİVERSİTE ÖNÜ DURAĞI",
+     "from_id": "M_39.052801_28.664110",
+     "to_id": "M_38.927852_28.288205",
+     "km": 35.3,
+     "spike_stop": "M_38.927852_28.288205"
+    },
+    {
+     "dir": "G",
+     "index": 32,
+     "from": "ÜNİVERSİTE ÖNÜ DURAĞI",
+     "to": "ORMAN ŞEFLİĞİ",
+     "from_id": "M_38.927852_28.288205",
+     "to_id": "M_39.048951_28.660809",
+     "km": 34.9,
+     "spike_stop": "M_38.927852_28.288205"
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [
+    "c: 2 atlama uç değer duraktan (spike) kaynaklanıyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "120",
+   "name": "DEMİRCİ - İCİKLER",
+   "directions_source": {},
+   "stops_G": 23,
+   "stops_D": 0,
+   "center_km": 103.9,
+   "length_G_km": 27.91,
+   "end_to_end_G_km": 17.31,
+   "end_ratio_G": 0.62,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "121",
+   "name": "DEMİRCİ - MİNNETLER",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 116.7,
+   "length_G_km": 25.36,
+   "end_to_end_G_km": 16.53,
+   "end_ratio_G": 0.652,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "122",
+   "name": "GÖLMARMARA - ŞEHİRİÇİ",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 43.9,
+   "length_G_km": 0.15,
+   "end_to_end_G_km": 0.07,
+   "end_ratio_G": 0.476,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "123",
+   "name": "GÖLMARMARA - TAŞKUYUCAK",
+   "directions_source": {},
+   "stops_G": 23,
+   "stops_D": 0,
+   "center_km": 43.6,
+   "length_G_km": 45.15,
+   "end_to_end_G_km": 0.0,
+   "end_ratio_G": 0.0,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 5,
+     "kind": "same_id",
+     "stop": "YENİKÖY MAHALLESİ DURAĞI"
+    },
+    {
+     "dir": "G",
+     "index": 11,
+     "kind": "same_id",
+     "stop": "GÖLMARMARA OTOGAR"
+    },
+    {
+     "dir": "G",
+     "index": 15,
+     "kind": "same_id",
+     "stop": "ÇÖMLEKÇİ MAHALLESİ DURAĞI"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "124",
+   "name": "GÖLMARMARA - HACIBAŞTANLAR",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 41.4,
+   "length_G_km": 4.95,
+   "end_to_end_G_km": 3.23,
+   "end_ratio_G": 0.653,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "125",
+   "name": "SOMA - TÜRKALİ - 2",
+   "directions_source": {},
+   "stops_G": 33,
+   "stops_D": 0,
+   "center_km": 64.6,
+   "length_G_km": 27.86,
+   "end_to_end_G_km": 17.51,
+   "end_ratio_G": 0.628,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "126",
+   "name": "GÖRDES - KAYACIK",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 72.7,
+   "length_G_km": 39.1,
+   "end_to_end_G_km": 0.0,
+   "end_ratio_G": 0.0,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "127",
+   "name": "HACIHALİLLER MANİSA HATTI",
+   "directions_source": {},
+   "stops_G": 46,
+   "stops_D": 0,
+   "center_km": 0.6,
+   "length_G_km": 25.91,
+   "end_to_end_G_km": 14.0,
+   "end_ratio_G": 0.54,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 30,
+     "from": "CEZAEVİ",
+     "to": "YUKARI ÇOBANİSA 2",
+     "from_id": "M_38.612806_27.475340",
+     "to_id": "M_38.563529_27.555090",
+     "km": 8.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "128",
+   "name": "GÖRDES - GÜNEŞLİ",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 82.4,
+   "length_G_km": 31.75,
+   "end_to_end_G_km": 19.4,
+   "end_ratio_G": 0.611,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "129",
+   "name": "KIRKAĞAÇ ŞEHİRİÇİ",
+   "directions_source": {},
+   "stops_G": 14,
+   "stops_D": 0,
+   "center_km": 57.1,
+   "length_G_km": 7.46,
+   "end_to_end_G_km": 3.85,
+   "end_ratio_G": 0.516,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "130",
+   "name": "AHMETLİ - İĞDİŞLİ",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 40.5,
+   "length_G_km": 15.85,
+   "end_to_end_G_km": 10.82,
+   "end_ratio_G": 0.683,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "131",
+   "name": "KÖPRÜBAŞI - AMBARKAYA",
+   "directions_source": {},
+   "stops_G": 11,
+   "stops_D": 0,
+   "center_km": 85.6,
+   "length_G_km": 16.48,
+   "end_to_end_G_km": 12.34,
+   "end_ratio_G": 0.749,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "132",
+   "name": "KÖPRÜBAŞI - ÇAVULLAR",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 85.6,
+   "length_G_km": 20.78,
+   "end_to_end_G_km": 14.66,
+   "end_ratio_G": 0.706,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "133",
+   "name": "KULA - BURGAZ",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 105.7,
+   "length_G_km": 26.99,
+   "end_to_end_G_km": 17.09,
+   "end_ratio_G": 0.633,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "134",
+   "name": "KULA - HACITUFAN",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 92.0,
+   "length_G_km": 35.43,
+   "end_to_end_G_km": 34.64,
+   "end_ratio_G": 0.978,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "HACITUFAN MH.",
+     "to": "MÜFTÜLÜK",
+     "from_id": "M_38.291779_28.402707",
+     "to_id": "M_38.541294_28.646632",
+     "km": 34.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "135",
+   "name": "KULA(OTOGAR)- KAVACIK",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 102.8,
+   "length_G_km": 5.14,
+   "end_to_end_G_km": 3.39,
+   "end_ratio_G": 0.659,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "136",
+   "name": "SALİHLİ - DURASALLI",
+   "directions_source": {},
+   "stops_G": 15,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 23.66,
+   "end_to_end_G_km": 23.39,
+   "end_ratio_G": 0.989,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "137",
+   "name": "SALİHLİ-ADALA",
+   "directions_source": {},
+   "stops_G": 34,
+   "stops_D": 0,
+   "center_km": 54.4,
+   "length_G_km": 38.75,
+   "end_to_end_G_km": 9.23,
+   "end_ratio_G": 0.238,
+   "shape": "roundtrip_suspect",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "OKUL",
+     "to": "DÖRTYOL",
+     "from_id": "M_38.533012_28.046225",
+     "to_id": "M_38.577619_28.266913",
+     "km": 19.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "138",
+   "name": "MANİSA - UZUNBURUN (Yunusemre)",
+   "directions_source": {},
+   "stops_G": 33,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 20.78,
+   "end_to_end_G_km": 17.52,
+   "end_ratio_G": 0.843,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "139",
+   "name": "SOMA - KARAÇAM",
+   "directions_source": {},
+   "stops_G": 36,
+   "stops_D": 0,
+   "center_km": 61.8,
+   "length_G_km": 21.11,
+   "end_to_end_G_km": 13.1,
+   "end_ratio_G": 0.621,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "140",
+   "name": "SOMA - BEYCE",
+   "directions_source": {},
+   "stops_G": 34,
+   "stops_D": 0,
+   "center_km": 64.5,
+   "length_G_km": 24.43,
+   "end_to_end_G_km": 13.31,
+   "end_ratio_G": 0.545,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "141",
+   "name": "SELENDİ - KINIK",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 97.4,
+   "length_G_km": 50.96,
+   "end_to_end_G_km": 38.87,
+   "end_ratio_G": 0.763,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "ÇOCUK KÜLTÜR VE SANAT MERKEZİ KARŞISI",
+     "to": "TERMİNAL SELENDİ",
+     "from_id": "M_38.741748_28.871976",
+     "to_id": "M_38.443219_28.526690",
+     "km": 44.7,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "142",
+   "name": "SELENDİ - MIDIKLI",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 97.4,
+   "length_G_km": 49.95,
+   "end_to_end_G_km": 42.28,
+   "end_ratio_G": 0.847,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "CEZAEVİ KARŞISI",
+     "to": "TERMİNAL SELENDİ",
+     "from_id": "M_38.738925_28.853767",
+     "to_id": "M_38.443219_28.526690",
+     "km": 43.5,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "143",
+   "name": "SOMA - KARACAKAŞ",
+   "directions_source": {},
+   "stops_G": 49,
+   "stops_D": 0,
+   "center_km": 1.3,
+   "length_G_km": 160.47,
+   "end_to_end_G_km": 13.89,
+   "end_ratio_G": 0.087,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "BAYAT MH.",
+     "to": "YAVUZ SELİM CADDESİ GİRİŞİ DURAĞI",
+     "from_id": "M_39.185309_27.723725",
+     "to_id": "M_39.183579_27.623540",
+     "km": 8.6,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 12,
+     "from": "GAMA LOJMANLARI DURAĞI",
+     "to": "ŞÖFÖRLER CEMİYETİ DURAĞI",
+     "from_id": "M_39.186793_27.604823",
+     "to_id": "M_38.617251_27.414480",
+     "km": 65.4,
+     "spike_stop": "M_38.617251_27.414480"
+    },
+    {
+     "dir": "G",
+     "index": 13,
+     "from": "ŞÖFÖRLER CEMİYETİ DURAĞI",
+     "to": "GÜRMİN DÜĞÜN DURAĞI",
+     "from_id": "M_38.617251_27.414480",
+     "to_id": "M_39.186799_27.601262",
+     "km": 65.4,
+     "spike_stop": "M_38.617251_27.414480"
+    }
+   ],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 9,
+     "kind": "same_name_near",
+     "stop": "5 YOL DURAĞI"
+    },
+    {
+     "dir": "G",
+     "index": 10,
+     "kind": "same_name_near",
+     "stop": "5 YOL DURAĞI"
+    }
+   ],
+   "errors": [
+    "c: 2 atlama uç değer duraktan (spike) kaynaklanıyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)",
+    "f: aynı adlı yakın durak ardışık"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "144",
+   "name": "SELENDİ - ÇANSA",
+   "directions_source": {},
+   "stops_G": 7,
+   "stops_D": 0,
+   "center_km": 97.4,
+   "length_G_km": 60.19,
+   "end_to_end_G_km": 46.48,
+   "end_ratio_G": 0.772,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "CEZAEVİ KARŞISI",
+     "to": "TERMİNAL SELENDİ",
+     "from_id": "M_38.738925_28.853767",
+     "to_id": "M_38.443219_28.526690",
+     "km": 43.5,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "145",
+   "name": "SELENDİ - TEPEYNİHAN",
+   "directions_source": {},
+   "stops_G": 7,
+   "stops_D": 0,
+   "center_km": 124.9,
+   "length_G_km": 27.69,
+   "end_to_end_G_km": 19.28,
+   "end_ratio_G": 0.696,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "YENİCE DURAĞI",
+     "to": "OKUL DURAĞI",
+     "from_id": "M_38.820924_28.863988",
+     "to_id": "M_38.891917_28.917251",
+     "km": 9.1,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "146",
+   "name": "CENKYERİ - SOMA",
+   "directions_source": {},
+   "stops_G": 37,
+   "stops_D": 0,
+   "center_km": 59.6,
+   "length_G_km": 15.05,
+   "end_to_end_G_km": 13.36,
+   "end_ratio_G": 0.888,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "147",
+   "name": "YAĞCILLI - SOMA",
+   "directions_source": {},
+   "stops_G": 26,
+   "stops_D": 0,
+   "center_km": 65.0,
+   "length_G_km": 25.45,
+   "end_to_end_G_km": 15.57,
+   "end_ratio_G": 0.612,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "148",
+   "name": "SOMA-ŞEHİRİÇİ",
+   "directions_source": {},
+   "stops_G": 20,
+   "stops_D": 0,
+   "center_km": 62.4,
+   "length_G_km": 20.67,
+   "end_to_end_G_km": 9.23,
+   "end_ratio_G": 0.447,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 5,
+     "kind": "same_name_near",
+     "stop": "DEVLET HASTANESİ DURAĞI"
+    }
+   ],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "f: aynı adlı yakın durak ardışık"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "149",
+   "name": "SOMA - KOYUNDERE",
+   "directions_source": {},
+   "stops_G": 38,
+   "stops_D": 0,
+   "center_km": 64.3,
+   "length_G_km": 33.15,
+   "end_to_end_G_km": 19.35,
+   "end_ratio_G": 0.584,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "150",
+   "name": "SOMA - TABANLAR",
+   "directions_source": {},
+   "stops_G": 32,
+   "stops_D": 0,
+   "center_km": 65.0,
+   "length_G_km": 39.92,
+   "end_to_end_G_km": 16.38,
+   "end_ratio_G": 0.41,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "151",
+   "name": "SOMA - KOZLUÖREN",
+   "directions_source": {},
+   "stops_G": 30,
+   "stops_D": 0,
+   "center_km": 65.3,
+   "length_G_km": 23.41,
+   "end_to_end_G_km": 12.87,
+   "end_ratio_G": 0.55,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "152",
+   "name": "SOMA - TÜRKALİ - 1",
+   "directions_source": {},
+   "stops_G": 31,
+   "stops_D": 0,
+   "center_km": 57.7,
+   "length_G_km": 316.89,
+   "end_to_end_G_km": 66.82,
+   "end_ratio_G": 0.211,
+   "shape": "roundtrip_suspect",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "TÜRKALİ MAHALLESİ DURAĞI",
+     "to": "TÜRKALİ MAHALLESİ DURAĞI",
+     "from_id": "M_38.704800_28.083800",
+     "to_id": "M_39.395965_27.462943",
+     "km": 93.7,
+     "spike_stop": "M_39.395965_27.462943"
+    },
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "TÜRKALİ MAHALLESİ DURAĞI",
+     "to": "TÜRKALİ MAHALLESİ DURAĞI",
+     "from_id": "M_39.395965_27.462943",
+     "to_id": "M_38.704800_28.083800",
+     "km": 93.7,
+     "spike_stop": "M_38.704800_28.083800"
+    },
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "TÜRKALİ MAHALLESİ DURAĞI",
+     "to": "TÜRKALİ MAHALLESİ DURAĞI",
+     "from_id": "M_38.704800_28.083800",
+     "to_id": "M_39.395965_27.462943",
+     "km": 93.7,
+     "spike_stop": "M_38.704800_28.083800"
+    },
+    {
+     "dir": "G",
+     "index": 10,
+     "from": "MENTEŞE DURAĞI",
+     "to": "AKÇAAVLU MAHALLESİ DURAĞI",
+     "from_id": "M_39.335002_27.469291",
+     "to_id": "M_39.246775_27.517270",
+     "km": 10.6,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [
+    "c: 3 atlama uç değer duraktan (spike) kaynaklanıyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "154",
+   "name": "SALİHLİ-YILMAZ",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 60.0,
+   "length_G_km": 3.9,
+   "end_to_end_G_km": 3.06,
+   "end_ratio_G": 0.783,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "155",
+   "name": "URGANLI - TURGUTLU",
+   "directions_source": {},
+   "stops_G": 47,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 20.5,
+   "end_to_end_G_km": 12.74,
+   "end_ratio_G": 0.622,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "156",
+   "name": "TURGUTLU - AVŞAR",
+   "directions_source": {},
+   "stops_G": 33,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 24.63,
+   "end_to_end_G_km": 13.56,
+   "end_ratio_G": 0.551,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "157",
+   "name": "TURGUTLU - DALBAHÇE",
+   "directions_source": {},
+   "stops_G": 7,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 7.66,
+   "end_to_end_G_km": 6.65,
+   "end_ratio_G": 0.868,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "158",
+   "name": "TURGUTLU - AKKÖY",
+   "directions_source": {},
+   "stops_G": 10,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 18.66,
+   "end_to_end_G_km": 14.04,
+   "end_ratio_G": 0.753,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "159",
+   "name": "TURGUTLU - MUSALAR",
+   "directions_source": {},
+   "stops_G": 11,
+   "stops_D": 0,
+   "center_km": 21.6,
+   "length_G_km": 14.01,
+   "end_to_end_G_km": 12.54,
+   "end_ratio_G": 0.895,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "160",
+   "name": "TURGUTLU - KARAKÖY",
+   "directions_source": {},
+   "stops_G": 10,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 24.81,
+   "end_to_end_G_km": 20.93,
+   "end_ratio_G": 0.844,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "161",
+   "name": "SALİHLİ-POYRAZDAMLARI",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 61.7,
+   "length_G_km": 19.37,
+   "end_to_end_G_km": 16.45,
+   "end_ratio_G": 0.849,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "162",
+   "name": "SALİHLİ - MERSİNDERE",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 51.1,
+   "length_G_km": 13.37,
+   "end_to_end_G_km": 11.97,
+   "end_ratio_G": 0.895,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "163",
+   "name": "SALİHLİ-KEMALİYE-ALAŞEHİR",
+   "directions_source": {},
+   "stops_G": 14,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 41.26,
+   "end_to_end_G_km": 37.98,
+   "end_ratio_G": 0.921,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "ALAŞEHİR YENİ OTOGAR",
+     "to": "KEMALİYE",
+     "from_id": "M_38.358354_28.538815",
+     "to_id": "M_38.463150_28.426396",
+     "km": 15.2,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "YEŞİLOVA",
+     "to": "BALCIOĞLU",
+     "from_id": "M_38.488546_28.307703",
+     "to_id": "M_38.494900_28.181613",
+     "km": 11.0,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "164",
+   "name": "HALİTPAŞA - MANİSA",
+   "directions_source": {},
+   "stops_G": 29,
+   "stops_D": 0,
+   "center_km": 0.7,
+   "length_G_km": 35.92,
+   "end_to_end_G_km": 23.41,
+   "end_ratio_G": 0.652,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "KARAAĞAÇLI ÇIKIŞ",
+     "to": "SARUHANLI ANAYOL ALT GEÇİT ÇIKIŞ",
+     "from_id": "M_38.686937_27.494608",
+     "to_id": "M_38.729677_27.580156",
+     "km": 8.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 19,
+     "from": "SARUHANLI HAS SÜT FABRİKASI",
+     "to": "MERKEZ DURAĞI (HALİTPAŞA)",
+     "from_id": "M_38.730060_27.581679",
+     "to_id": "M_38.685065_27.677874",
+     "km": 9.7,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "165",
+   "name": "ALAŞEHİR-KAVAKLIDERE-SALİHLİ",
+   "directions_source": {},
+   "stops_G": 24,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 40.12,
+   "end_to_end_G_km": 37.98,
+   "end_ratio_G": 0.947,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "166",
+   "name": "GÜMÜLCELİ - MANİSA",
+   "directions_source": {},
+   "stops_G": 42,
+   "stops_D": 0,
+   "center_km": 0.7,
+   "length_G_km": 38.01,
+   "end_to_end_G_km": 19.98,
+   "end_ratio_G": 0.526,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 6,
+     "from": "KARAAĞAÇLI ÇIKIŞ",
+     "to": "SARUHANLI ANAYOL ALT GEÇİT ÇIKIŞ",
+     "from_id": "M_38.686937_27.494608",
+     "to_id": "M_38.729677_27.580156",
+     "km": 8.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "167",
+   "name": "DEMİRCİ - KULALAR",
+   "directions_source": {},
+   "stops_G": 25,
+   "stops_D": 0,
+   "center_km": 102.8,
+   "length_G_km": 23.41,
+   "end_to_end_G_km": 13.53,
+   "end_ratio_G": 0.578,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "168",
+   "name": "İSHAKÇELEBİ - MANİSA",
+   "directions_source": {},
+   "stops_G": 42,
+   "stops_D": 0,
+   "center_km": 0.7,
+   "length_G_km": 55.23,
+   "end_to_end_G_km": 23.67,
+   "end_ratio_G": 0.429,
+   "shape": "roundtrip_suspect",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 6,
+     "from": "KARAAĞAÇLI ÇIKIŞ",
+     "to": "SARUHANLI ANAYOL ALT GEÇİT ÇIKIŞ",
+     "from_id": "M_38.686937_27.494608",
+     "to_id": "M_38.729677_27.580156",
+     "km": 8.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 28,
+     "from": "HACIRAHMANLI MH. KAVŞAĞI",
+     "to": "LÜTFİYE MH. MUHTARLIK",
+     "from_id": "M_38.745608_27.612137",
+     "to_id": "M_38.743257_27.725723",
+     "km": 9.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "169",
+   "name": "SELENDİ - KARABEYLER",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 97.4,
+   "length_G_km": 49.66,
+   "end_to_end_G_km": 47.52,
+   "end_ratio_G": 0.957,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "ÇOCUK KÜLTÜR VE SANAT MERKEZİ KARŞISI",
+     "to": "TERMİNAL SELENDİ",
+     "from_id": "M_38.741748_28.871976",
+     "to_id": "M_38.443219_28.526690",
+     "km": 44.7,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "170",
+   "name": "KIRKAĞAÇ - GELENBE",
+   "directions_source": {},
+   "stops_G": 14,
+   "stops_D": 0,
+   "center_km": 58.7,
+   "length_G_km": 23.01,
+   "end_to_end_G_km": 16.98,
+   "end_ratio_G": 0.738,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "171",
+   "name": "SELENDİ - HALILAR",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 97.4,
+   "length_G_km": 46.68,
+   "end_to_end_G_km": 44.52,
+   "end_ratio_G": 0.954,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "ÇOCUK KÜLTÜR VE SANAT MERKEZİ KARŞISI",
+     "to": "TERMİNAL SELENDİ",
+     "from_id": "M_38.741748_28.871976",
+     "to_id": "M_38.443219_28.526690",
+     "km": 44.7,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "172",
+   "name": "DEMİRCİ - ULACIK",
+   "directions_source": {},
+   "stops_G": 28,
+   "stops_D": 0,
+   "center_km": 108.7,
+   "length_G_km": 16.99,
+   "end_to_end_G_km": 8.99,
+   "end_ratio_G": 0.529,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "173",
+   "name": "GELENBE - HACET",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 72.4,
+   "length_G_km": 20.98,
+   "end_to_end_G_km": 11.73,
+   "end_ratio_G": 0.559,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "174",
+   "name": "SELENDİ - TAVAK",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 119.1,
+   "length_G_km": 28.7,
+   "end_to_end_G_km": 13.98,
+   "end_ratio_G": 0.487,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "175",
+   "name": "AKHİSAR-ARABACI BOZKÖY",
+   "directions_source": {},
+   "stops_G": 24,
+   "stops_D": 0,
+   "center_km": 38.2,
+   "length_G_km": 39.45,
+   "end_to_end_G_km": 27.46,
+   "end_ratio_G": 0.696,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 17,
+     "from": "BALLICA 1 DURAĞI",
+     "to": "TRAFO YANI DURAĞI",
+     "from_id": "M_38.937197_27.703212",
+     "to_id": "M_38.928044_27.820684",
+     "km": 10.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "176",
+   "name": "ALAŞEHİR-SALİHLİ (Denizli-Salihli Karayolu Üzeri)",
+   "directions_source": {},
+   "stops_G": 10,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 38.88,
+   "end_to_end_G_km": 37.98,
+   "end_ratio_G": 0.977,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "BALCIOĞLU",
+     "to": "ÇAĞLAYAN MAHALLE DURAĞI",
+     "from_id": "M_38.494900_28.181613",
+     "to_id": "M_38.414870_28.425768",
+     "km": 23.0,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 8,
+     "from": "ÇAĞLAYAN MAHALLE DURAĞI",
+     "to": "ALAŞEHİR YENİ OTOGAR",
+     "from_id": "M_38.414870_28.425768",
+     "to_id": "M_38.358354_28.538815",
+     "km": 11.7,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "177",
+   "name": "SALİHLİ - ALLAHDİYEN",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 56.7,
+   "length_G_km": 12.74,
+   "end_to_end_G_km": 6.39,
+   "end_ratio_G": 0.502,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "178",
+   "name": "SALİHLİ - TEKELİOĞLU",
+   "directions_source": {},
+   "stops_G": 14,
+   "stops_D": 0,
+   "center_km": 54.5,
+   "length_G_km": 14.13,
+   "end_to_end_G_km": 9.17,
+   "end_ratio_G": 0.649,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 12,
+     "kind": "same_id",
+     "stop": "SALİHLİ OTOGAR"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "179",
+   "name": "SELENDİ - RAHMANHACILAR",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 97.4,
+   "length_G_km": 69.5,
+   "end_to_end_G_km": 61.21,
+   "end_ratio_G": 0.881,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 10,
+     "from": "PETROL YANI",
+     "to": "TERMİNAL SELENDİ",
+     "from_id": "M_38.742389_28.878623",
+     "to_id": "M_38.443219_28.526690",
+     "km": 45.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "180",
+   "name": "SELENDİ-KULA-SALİHLİ-(YENİYOL)",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 116.55,
+   "end_to_end_G_km": 34.43,
+   "end_ratio_G": 0.295,
+   "shape": "roundtrip_suspect",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "BALCIOĞLU",
+     "to": "SANDAL",
+     "from_id": "M_38.494900_28.181613",
+     "to_id": "M_38.568043_28.576950",
+     "km": 35.3,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 19,
+     "from": "MIDIKLI DURAĞI",
+     "to": "TERMİNAL SELENDİ",
+     "from_id": "M_38.742031_28.827525",
+     "to_id": "M_38.443219_28.526690",
+     "km": 42.3,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "181",
+   "name": "SALİHLİ-YENİKÖY",
+   "directions_source": {},
+   "stops_G": 7,
+   "stops_D": 0,
+   "center_km": 49.6,
+   "length_G_km": 22.9,
+   "end_to_end_G_km": 18.59,
+   "end_ratio_G": 0.812,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "ŞİRİNYER",
+     "to": "TERMİNAL SALİHLİ",
+     "from_id": "M_38.456151_28.026290",
+     "to_id": "M_38.488068_28.135456",
+     "km": 10.1,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "182",
+   "name": "SELENDİ - ESKİN",
+   "directions_source": {},
+   "stops_G": 22,
+   "stops_D": 0,
+   "center_km": 97.4,
+   "length_G_km": 94.94,
+   "end_to_end_G_km": 63.03,
+   "end_ratio_G": 0.664,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 20,
+     "from": "YILDIZ DURAĞI",
+     "to": "TERMİNAL SELENDİ",
+     "from_id": "M_38.768181_28.862551",
+     "to_id": "M_38.443219_28.526690",
+     "km": 46.4,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "183",
+   "name": "ALAŞEHİR - GÜMÜŞÇAY",
+   "directions_source": {},
+   "stops_G": 25,
+   "stops_D": 0,
+   "center_km": 98.9,
+   "length_G_km": 35.84,
+   "end_to_end_G_km": 0.0,
+   "end_ratio_G": 0.0,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 23,
+     "kind": "same_id",
+     "stop": "ALAŞEHİR OTOGAR"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "184",
+   "name": "SALİHLİ-BURHAN",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 14.46,
+   "end_to_end_G_km": 11.79,
+   "end_ratio_G": 0.816,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "185",
+   "name": "SALİHLİ - GÖKÇEKÖY",
+   "directions_source": {},
+   "stops_G": 7,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 22.01,
+   "end_to_end_G_km": 15.93,
+   "end_ratio_G": 0.724,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "186",
+   "name": "TURGUTLU - BAKTIRLI",
+   "directions_source": {},
+   "stops_G": 25,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 22.62,
+   "end_to_end_G_km": 17.87,
+   "end_ratio_G": 0.79,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "187",
+   "name": "TURGUTLU - KAYRAK",
+   "directions_source": {},
+   "stops_G": 15,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 16.83,
+   "end_to_end_G_km": 10.53,
+   "end_ratio_G": 0.626,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "188",
+   "name": "AKHİSAR - HANPAŞA",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 48.3,
+   "length_G_km": 47.83,
+   "end_to_end_G_km": 18.95,
+   "end_ratio_G": 0.396,
+   "shape": "roundtrip_suspect",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "HACIİBRAHİMLER DURAĞI",
+     "to": "HANPAŞA DURAĞI",
+     "from_id": "M_38.978633_28.046663",
+     "to_id": "M_39.052579_28.104779",
+     "km": 9.6,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "DOĞANKAYA DURAĞI",
+     "to": "DİNGİLLER DURAĞI",
+     "from_id": "M_38.982048_27.974504",
+     "to_id": "M_38.998607_27.883033",
+     "km": 8.1,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 1,
+     "kind": "same_id",
+     "stop": "HANPAŞA DURAĞI"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "189",
+   "name": "SEĞİRDİM-AKHİSAR-GÖKÇELER",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 49.0,
+   "length_G_km": 186.67,
+   "end_to_end_G_km": 25.05,
+   "end_ratio_G": 0.134,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "HAMİTKÖY DURAĞI",
+     "to": "GÖKÇELER DURAĞI",
+     "from_id": "M_38.947497_28.100963",
+     "to_id": "M_38.927133_28.919000",
+     "km": 70.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "GÖKÇELER DURAĞI",
+     "to": "GÖCEK DURAĞI",
+     "from_id": "M_38.927133_28.919000",
+     "to_id": "M_38.902150_28.590000",
+     "km": 28.6,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "GÖCEK DURAĞI",
+     "to": "YAYAKIRILDIK DURAĞI",
+     "from_id": "M_38.902150_28.590000",
+     "to_id": "M_38.892885_28.488000",
+     "km": 8.9,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 4,
+     "from": "YAYAKIRILDIK DURAĞI",
+     "to": "MESTANLAR DURAĞI",
+     "from_id": "M_38.892885_28.488000",
+     "to_id": "M_38.840051_28.281000",
+     "km": 18.9,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 6,
+     "from": "KAVAKALAN DURAĞI",
+     "to": "AKÇAALAN DURAGI",
+     "from_id": "M_38.831210_28.214000",
+     "to_id": "M_38.848862_27.989700",
+     "km": 19.5,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "d: G yol geometrisi boş",
+    "c-long: 5 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "190",
+   "name": "GÖRDES - OĞULDURUK",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 79.3,
+   "length_G_km": 17.53,
+   "end_to_end_G_km": 15.33,
+   "end_ratio_G": 0.875,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "191",
+   "name": "GÖRDES - BOYALI",
+   "directions_source": {},
+   "stops_G": 11,
+   "stops_D": 0,
+   "center_km": 65.8,
+   "length_G_km": 25.0,
+   "end_to_end_G_km": 17.17,
+   "end_ratio_G": 0.687,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "192",
+   "name": "SARIGÖL - DEMİRCİLER",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 117.7,
+   "length_G_km": 18.66,
+   "end_to_end_G_km": 13.33,
+   "end_ratio_G": 0.714,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "193",
+   "name": "SALİHLİ-SARISU",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 61.7,
+   "length_G_km": 30.95,
+   "end_to_end_G_km": 25.85,
+   "end_ratio_G": 0.835,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "GÖKEYÜP",
+     "to": "POYRAZ YOLU",
+     "from_id": "M_38.690139_28.282451",
+     "to_id": "M_38.676598_28.180200",
+     "km": 9.0,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "194",
+   "name": "SALİHLİ - BAHÇECİK",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 61.2,
+   "length_G_km": 8.76,
+   "end_to_end_G_km": 7.18,
+   "end_ratio_G": 0.819,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "195",
+   "name": "GÖRDES - KÖPRÜBAŞI",
+   "directions_source": {},
+   "stops_G": 17,
+   "stops_D": 0,
+   "center_km": 79.4,
+   "length_G_km": 28.81,
+   "end_to_end_G_km": 22.85,
+   "end_ratio_G": 0.793,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "GÖRDES YOLU ÜZERİ",
+     "to": "ALANYOLU DURAĞI",
+     "from_id": "M_38.750296_28.399849",
+     "to_id": "M_38.793481_28.314058",
+     "km": 8.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "196",
+   "name": "SALİHLİ - ELDELEK - KEMER",
+   "directions_source": {},
+   "stops_G": 9,
+   "stops_D": 0,
+   "center_km": 56.9,
+   "length_G_km": 28.09,
+   "end_to_end_G_km": 22.14,
+   "end_ratio_G": 0.788,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "197",
+   "name": "KÖPRÜBAŞI - GÖRDES",
+   "directions_source": {},
+   "stops_G": 16,
+   "stops_D": 0,
+   "center_km": 79.4,
+   "length_G_km": 28.42,
+   "end_to_end_G_km": 22.45,
+   "end_ratio_G": 0.79,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 13,
+     "from": "ALANYOLU DURAĞI",
+     "to": "GÖRDES YOLU ÜZERİ",
+     "from_id": "M_38.793481_28.314058",
+     "to_id": "M_38.750296_28.399849",
+     "km": 8.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "198",
+   "name": "SALİHLİ-KABAZLI",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 8.73,
+   "end_to_end_G_km": 6.98,
+   "end_ratio_G": 0.8,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "199",
+   "name": "SALİHLİ-DERBENT",
+   "directions_source": {},
+   "stops_G": 9,
+   "stops_D": 0,
+   "center_km": 63.6,
+   "length_G_km": 23.4,
+   "end_to_end_G_km": 23.19,
+   "end_ratio_G": 0.991,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "MERSİNLİ",
+     "to": "BALCIOĞLU",
+     "from_id": "M_38.519672_28.372131",
+     "to_id": "M_38.494900_28.181613",
+     "km": 16.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "200",
+   "name": "SÖĞÜTLÜ - AKHİSAR",
+   "directions_source": {},
+   "stops_G": 20,
+   "stops_D": 0,
+   "center_km": 48.5,
+   "length_G_km": 33.25,
+   "end_to_end_G_km": 28.07,
+   "end_ratio_G": 0.844,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "İSACA DURAĞI",
+     "to": "BAŞLAMIŞ DURAĞI",
+     "from_id": "M_39.129207_28.033118",
+     "to_id": "M_39.073488_27.970931",
+     "km": 8.2,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "BAŞLAMIŞ DURAĞI",
+     "to": "YENİCE DURAĞI",
+     "from_id": "M_39.073488_27.970931",
+     "to_id": "M_39.004113_27.911452",
+     "km": 9.3,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "201",
+   "name": "AKHİSAR-AKÇAALAN-HASKÖY",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 50.0,
+   "length_G_km": 41.19,
+   "end_to_end_G_km": 16.44,
+   "end_ratio_G": 0.399,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 11,
+     "kind": "same_id",
+     "stop": "ULUPINAR MH."
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "202",
+   "name": "AKHİSAR - YATAĞAN",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 43.5,
+   "length_G_km": 22.19,
+   "end_to_end_G_km": 15.14,
+   "end_ratio_G": 0.682,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "203",
+   "name": "TURGUTLU - ÇEPNİDERE",
+   "directions_source": {},
+   "stops_G": 20,
+   "stops_D": 0,
+   "center_km": 24.5,
+   "length_G_km": 9.18,
+   "end_to_end_G_km": 3.13,
+   "end_ratio_G": 0.341,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "204",
+   "name": "GÖLMARMARA-AKHİSAR-SALİHLİ",
+   "directions_source": {},
+   "stops_G": 22,
+   "stops_D": 0,
+   "center_km": 44.1,
+   "length_G_km": 61.01,
+   "end_to_end_G_km": 56.1,
+   "end_ratio_G": 0.92,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "ÇÖKELEK",
+     "to": "TEKELİOĞLU",
+     "from_id": "M_38.540513_28.100964",
+     "to_id": "M_38.582845_27.984990",
+     "km": 11.1,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "TEKELİOĞLU",
+     "to": "HACIVELİLER YOLU DURAĞI",
+     "from_id": "M_38.582845_27.984990",
+     "to_id": "M_38.683026_27.942017",
+     "km": 11.7,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "AKHİSAR YOLU DURAĞI",
+     "to": "AKÇEŞME DURAĞI",
+     "from_id": "M_38.718407_27.919157",
+     "to_id": "M_38.794138_27.907415",
+     "km": 8.5,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 3 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "205",
+   "name": "GÖLMARMARA- KUYUCAK (BELEDİYE)",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 37.1,
+   "length_G_km": 10.88,
+   "end_to_end_G_km": 7.3,
+   "end_ratio_G": 0.671,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "206",
+   "name": "BORLU-KÖPRÜBAŞI-SALİHLİ",
+   "directions_source": {},
+   "stops_G": 15,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 46.21,
+   "end_to_end_G_km": 41.18,
+   "end_ratio_G": 0.891,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 6,
+     "from": "SARIPINAR",
+     "to": "GİRİŞ 1",
+     "from_id": "M_38.492230_28.169745",
+     "to_id": "M_38.572684_28.281074",
+     "km": 13.2,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "GİRİŞ 1",
+     "to": "ÇARIKLAR MAH DURAGI",
+     "from_id": "M_38.572684_28.281074",
+     "to_id": "M_38.657998_28.340198",
+     "km": 10.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "207",
+   "name": "GÖLMARMARA-MANİSA2",
+   "directions_source": {},
+   "stops_G": 15,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 53.51,
+   "end_to_end_G_km": 42.04,
+   "end_ratio_G": 0.786,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "AKSELENDİ2 DURAĞI",
+     "to": "SAZOBA DURAĞI",
+     "from_id": "M_38.776391_27.880207",
+     "to_id": "M_38.800279_27.793045",
+     "km": 8.0,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 8,
+     "from": "TİRKEŞ KAVŞAK DURAĞI",
+     "to": "HACIRAHMANLI MH. KAVŞAĞI",
+     "from_id": "M_38.794517_27.683610",
+     "to_id": "M_38.745608_27.612137",
+     "km": 8.2,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 9,
+     "from": "HACIRAHMANLI MH. KAVŞAĞI",
+     "to": "YENİKÖY-3",
+     "from_id": "M_38.745608_27.612137",
+     "to_id": "M_38.685502_27.491171",
+     "km": 12.4,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 3 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "208",
+   "name": "MANİSA-MALDAN",
+   "directions_source": {},
+   "stops_G": 49,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 38.08,
+   "end_to_end_G_km": 27.89,
+   "end_ratio_G": 0.732,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "209",
+   "name": "MANİSA-YUNTDAĞKÖSELER",
+   "directions_source": {},
+   "stops_G": 50,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 53.05,
+   "end_to_end_G_km": 34.5,
+   "end_ratio_G": 0.65,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "210",
+   "name": "MANİSA-DURASALLI",
+   "directions_source": {},
+   "stops_G": 46,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 37.14,
+   "end_to_end_G_km": 30.26,
+   "end_ratio_G": 0.815,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "211",
+   "name": "MANİSA-DÜZLEN",
+   "directions_source": {},
+   "stops_G": 30,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 37.34,
+   "end_to_end_G_km": 28.75,
+   "end_ratio_G": 0.77,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 20,
+     "from": "YUNUSEMRE ERKEK YURDU",
+     "to": "BÜYÜKSÜMBÜLLER 2",
+     "from_id": "M_38.652956_27.316532",
+     "to_id": "M_38.732547_27.234404",
+     "km": 11.4,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "212",
+   "name": "MANİSA-ÜÇPINAR",
+   "directions_source": {},
+   "stops_G": 40,
+   "stops_D": 0,
+   "center_km": 0.9,
+   "length_G_km": 23.03,
+   "end_to_end_G_km": 12.88,
+   "end_ratio_G": 0.559,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "213",
+   "name": "MANİSA-ÇAMLICA",
+   "directions_source": {},
+   "stops_G": 35,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 20.43,
+   "end_to_end_G_km": 17.79,
+   "end_ratio_G": 0.871,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "214",
+   "name": "MANİSA-PELİTALAN-1",
+   "directions_source": {},
+   "stops_G": 45,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 36.83,
+   "end_to_end_G_km": 27.66,
+   "end_ratio_G": 0.751,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "215",
+   "name": "MANİSA-PELİTALAN-2",
+   "directions_source": {},
+   "stops_G": 40,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 33.26,
+   "end_to_end_G_km": 27.66,
+   "end_ratio_G": 0.831,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "216",
+   "name": "TEST HATTI",
+   "directions_source": {},
+   "stops_G": 2,
+   "stops_D": 0,
+   "center_km": 3.1,
+   "length_G_km": 0.13,
+   "end_to_end_G_km": 0.13,
+   "end_ratio_G": 1.0,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "218",
+   "name": "MANİSA-SÜNGÜLLÜ",
+   "directions_source": {},
+   "stops_G": 43,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 39.66,
+   "end_to_end_G_km": 32.4,
+   "end_ratio_G": 0.817,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "219",
+   "name": "ALAŞEHİR-YEŞİLYURT",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 99.0,
+   "length_G_km": 17.3,
+   "end_to_end_G_km": 10.35,
+   "end_ratio_G": 0.598,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "220",
+   "name": "ALAŞEHİR-KİLLİK-GÜMÜŞÇAY",
+   "directions_source": {},
+   "stops_G": 22,
+   "stops_D": 0,
+   "center_km": 98.9,
+   "length_G_km": 20.49,
+   "end_to_end_G_km": 9.07,
+   "end_ratio_G": 0.442,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "221",
+   "name": "MANİSA - GÜRLE (Yunusemre)",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 3.0,
+   "length_G_km": 13.77,
+   "end_to_end_G_km": 13.77,
+   "end_ratio_G": 1.0,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "GÜRLE ÇIKIŞ",
+     "to": "TERMİNAL MANİSA",
+     "from_id": "M_38.612568_27.295883",
+     "to_id": "M_38.637431_27.445607",
+     "km": 13.3,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "222",
+   "name": "ALAŞEHİR-DELEMENLER-HACIALİLER",
+   "directions_source": {},
+   "stops_G": 15,
+   "stops_D": 0,
+   "center_km": 99.0,
+   "length_G_km": 19.71,
+   "end_to_end_G_km": 9.72,
+   "end_ratio_G": 0.493,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "223",
+   "name": "ALAŞEHİR-ULUDERBENT",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 99.0,
+   "length_G_km": 29.65,
+   "end_to_end_G_km": 19.3,
+   "end_ratio_G": 0.651,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "DAĞHACIYUSUF MAHALLESİ GİRİŞ DURAĞI",
+     "to": "GİRELLİ MAHALLE DURAĞI",
+     "from_id": "M_38.183419_28.533114",
+     "to_id": "M_38.247024_28.582145",
+     "km": 8.3,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "224",
+   "name": "GÖRDES-BENLİELİ",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 82.6,
+   "length_G_km": 23.73,
+   "end_to_end_G_km": 12.24,
+   "end_ratio_G": 0.516,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "225",
+   "name": "AHMETLİ-TURGUTLU",
+   "directions_source": {},
+   "stops_G": 18,
+   "stops_D": 0,
+   "center_km": 27.4,
+   "length_G_km": 22.08,
+   "end_to_end_G_km": 20.72,
+   "end_ratio_G": 0.938,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "226",
+   "name": "GÖRDES-AKHİSAR",
+   "directions_source": {},
+   "stops_G": 18,
+   "stops_D": 0,
+   "center_km": 50.7,
+   "length_G_km": 48.09,
+   "end_to_end_G_km": 39.15,
+   "end_ratio_G": 0.814,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 10,
+     "from": "FUNDACIK MERKEZ DURAĞI",
+     "to": "HACIİBRAHİMLER DURAĞI",
+     "from_id": "M_38.993340_28.194629",
+     "to_id": "M_38.978633_28.046663",
+     "km": 12.9,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 13,
+     "from": "ALAN DURAĞI",
+     "to": "DİNGİLLER DURAĞI",
+     "from_id": "M_38.989980_27.988628",
+     "to_id": "M_38.998607_27.883033",
+     "km": 9.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "227",
+   "name": "GÖRDES-SALİHLİ",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 61.7,
+   "length_G_km": 55.53,
+   "end_to_end_G_km": 50.28,
+   "end_ratio_G": 0.905,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "228",
+   "name": "GELENBE - GÖKÇUKUR",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 72.4,
+   "length_G_km": 10.68,
+   "end_to_end_G_km": 10.13,
+   "end_ratio_G": 0.949,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "SAKARLI MH DURAĞI",
+     "to": "MERKEZ DURAĞI",
+     "from_id": "M_39.255888_27.846998",
+     "to_id": "M_39.178239_27.845852",
+     "km": 8.6,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "229",
+   "name": "SARIGÖL-ALAŞEHİR-SALİHLİ",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 57.35,
+   "end_to_end_G_km": 55.35,
+   "end_ratio_G": 0.965,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "BALCIOĞLU",
+     "to": "ÇAĞLAYAN MAHALLE DURAĞI",
+     "from_id": "M_38.494900_28.181613",
+     "to_id": "M_38.414870_28.425768",
+     "km": 23.0,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 8,
+     "from": "ÇAĞLAYAN MAHALLE DURAĞI",
+     "to": "ELEMLİ MAHALLE DURAĞI",
+     "from_id": "M_38.414870_28.425768",
+     "to_id": "M_38.314604_28.584167",
+     "km": 17.7,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "230",
+   "name": "SOMA-EĞNEZ",
+   "directions_source": {},
+   "stops_G": 35,
+   "stops_D": 0,
+   "center_km": 59.6,
+   "length_G_km": 14.94,
+   "end_to_end_G_km": 13.36,
+   "end_ratio_G": 0.894,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "231",
+   "name": "KULA(OTOGAR)-BEBEKLİ",
+   "directions_source": {},
+   "stops_G": 9,
+   "stops_D": 0,
+   "center_km": 105.9,
+   "length_G_km": 23.58,
+   "end_to_end_G_km": 11.72,
+   "end_ratio_G": 0.497,
+   "shape": "roundtrip_suspect",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 4,
+     "from": "MEYDAN",
+     "to": "AYAKKABCILAR SİTESİ",
+     "from_id": "M_38.456135_28.688409",
+     "to_id": "M_38.546545_28.665794",
+     "km": 10.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "232",
+   "name": "KULA(OTOGAR)-BÖRTLÜCE",
+   "directions_source": {},
+   "stops_G": 10,
+   "stops_D": 0,
+   "center_km": 97.4,
+   "length_G_km": 31.61,
+   "end_to_end_G_km": 18.15,
+   "end_ratio_G": 0.574,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "233",
+   "name": "KULA ŞEHİRİÇİ",
+   "directions_source": {},
+   "stops_G": 25,
+   "stops_D": 0,
+   "center_km": 102.8,
+   "length_G_km": 12.59,
+   "end_to_end_G_km": 3.39,
+   "end_ratio_G": 0.269,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "234",
+   "name": "KULA(OTOGAR)-NARINCA PITRAK",
+   "directions_source": {},
+   "stops_G": 27,
+   "stops_D": 0,
+   "center_km": 96.1,
+   "length_G_km": 22.04,
+   "end_to_end_G_km": 10.06,
+   "end_ratio_G": 0.456,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "235",
+   "name": "KULA(OTOGAR)-KONURCA",
+   "directions_source": {},
+   "stops_G": 10,
+   "stops_D": 0,
+   "center_km": 99.5,
+   "length_G_km": 14.54,
+   "end_to_end_G_km": 10.21,
+   "end_ratio_G": 0.702,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "236",
+   "name": "KULA(OTOGAR)-SARNIÇ",
+   "directions_source": {},
+   "stops_G": 15,
+   "stops_D": 0,
+   "center_km": 105.7,
+   "length_G_km": 26.9,
+   "end_to_end_G_km": 12.64,
+   "end_ratio_G": 0.47,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "237",
+   "name": "SARIGÖL - SAZLIKUYU",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 114.8,
+   "length_G_km": 4.45,
+   "end_to_end_G_km": 2.82,
+   "end_ratio_G": 0.634,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "239",
+   "name": "GÖRDES-MALKOCA",
+   "directions_source": {},
+   "stops_G": 17,
+   "stops_D": 0,
+   "center_km": 67.2,
+   "length_G_km": 27.74,
+   "end_to_end_G_km": 17.7,
+   "end_ratio_G": 0.638,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "240",
+   "name": "DEMİRCİ-ÇATALOLUK",
+   "directions_source": {},
+   "stops_G": 48,
+   "stops_D": 0,
+   "center_km": 95.1,
+   "length_G_km": 45.59,
+   "end_to_end_G_km": 25.22,
+   "end_ratio_G": 0.553,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 5,
+     "kind": "same_id",
+     "stop": "MEYDAN"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "241",
+   "name": "DEMİRCİ-DANİŞMENTLER",
+   "directions_source": {},
+   "stops_G": 28,
+   "stops_D": 0,
+   "center_km": 114.7,
+   "length_G_km": 47.86,
+   "end_to_end_G_km": 20.28,
+   "end_ratio_G": 0.424,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "242",
+   "name": "SARIGÖL - AFŞAR",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 113.0,
+   "length_G_km": 5.97,
+   "end_to_end_G_km": 4.42,
+   "end_ratio_G": 0.741,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "243",
+   "name": "SARIGÖL - YEŞİLTEPE",
+   "directions_source": {},
+   "stops_G": 9,
+   "stops_D": 0,
+   "center_km": 118.2,
+   "length_G_km": 9.23,
+   "end_to_end_G_km": 4.03,
+   "end_ratio_G": 0.436,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "244",
+   "name": "SARIGÖL - YENİKÖY",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 117.7,
+   "length_G_km": 14.49,
+   "end_to_end_G_km": 10.68,
+   "end_ratio_G": 0.737,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "245",
+   "name": "SALİHLİ-MAMATLI",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 34.38,
+   "end_to_end_G_km": 34.3,
+   "end_ratio_G": 0.998,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "HACIKÖSELİ",
+     "to": "GİRİŞ 1",
+     "from_id": "M_38.667745_28.426315",
+     "to_id": "M_38.572684_28.281074",
+     "km": 16.5,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "GİRİŞ 1",
+     "to": "TERMİNAL SALİHLİ",
+     "from_id": "M_38.572684_28.281074",
+     "to_id": "M_38.488068_28.135456",
+     "km": 15.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "246",
+   "name": "SALİHLİ-YAĞMURLAR",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 20.43,
+   "end_to_end_G_km": 13.44,
+   "end_ratio_G": 0.658,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "YEŞİLKAVAK",
+     "to": "GÜMÜŞÇAYI KÖPRÜ",
+     "from_id": "M_38.462229_28.256581",
+     "to_id": "M_38.487937_28.168734",
+     "km": 8.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "247",
+   "name": "ÇIKRIKÇI-TURGUTLU",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 15.46,
+   "end_to_end_G_km": 10.09,
+   "end_ratio_G": 0.653,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "251",
+   "name": "GÖRDES-MANİSA",
+   "directions_source": {},
+   "stops_G": 14,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 66.69,
+   "end_to_end_G_km": 64.29,
+   "end_ratio_G": 0.964,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "KARAAĞAÇLI ÇIKIŞ",
+     "to": "KAPAKLI GİRİŞ DURAĞI",
+     "from_id": "M_38.686937_27.494608",
+     "to_id": "M_38.865992_27.742529",
+     "km": 29.3,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 12,
+     "from": "BİZİM MARKET ÖNÜ",
+     "to": "HACIİBRAHİMLER DURAĞI",
+     "from_id": "M_38.934822_27.835100",
+     "to_id": "M_38.978633_28.046663",
+     "km": 18.9,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 2 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "253",
+   "name": "MANİSA-SARINASUHLAR",
+   "directions_source": {},
+   "stops_G": 23,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 26.9,
+   "end_to_end_G_km": 20.27,
+   "end_ratio_G": 0.753,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "254",
+   "name": "SARIGÖL- Karacaali",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 114.4,
+   "length_G_km": 20.3,
+   "end_to_end_G_km": 14.47,
+   "end_ratio_G": 0.713,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "256",
+   "name": "AHMETLİ-KENDİRLİK",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 45.6,
+   "length_G_km": 9.7,
+   "end_to_end_G_km": 5.46,
+   "end_ratio_G": 0.563,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "257",
+   "name": "ALAŞEHİR-KARADAĞ",
+   "directions_source": {},
+   "stops_G": 18,
+   "stops_D": 0,
+   "center_km": 83.2,
+   "length_G_km": 20.51,
+   "end_to_end_G_km": 18.45,
+   "end_ratio_G": 0.899,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "258",
+   "name": "ALAŞEHİR-KURUDERE",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 83.2,
+   "length_G_km": 20.51,
+   "end_to_end_G_km": 18.45,
+   "end_ratio_G": 0.899,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "260",
+   "name": "ALAŞEHİR-ÇARIKBOZDAĞ",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 104.4,
+   "length_G_km": 4.13,
+   "end_to_end_G_km": 3.43,
+   "end_ratio_G": 0.83,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "261",
+   "name": "ALAŞEHİR-KARACALAR",
+   "directions_source": {},
+   "stops_G": 7,
+   "stops_D": 0,
+   "center_km": 99.3,
+   "length_G_km": 18.27,
+   "end_to_end_G_km": 10.31,
+   "end_ratio_G": 0.564,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "262",
+   "name": "ALAŞEHİR-SERİNYAYLA",
+   "directions_source": {},
+   "stops_G": 7,
+   "stops_D": 0,
+   "center_km": 103.0,
+   "length_G_km": 7.16,
+   "end_to_end_G_km": 5.39,
+   "end_ratio_G": 0.754,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 2,
+     "kind": "same_name_near",
+     "stop": "CABERFAKILLI MAHALLE DURAĞI"
+    }
+   ],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "f: aynı adlı yakın durak ardışık"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "263",
+   "name": "TURGUTLU-ÇIKRIKÇI-DERBENT",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 26.5,
+   "length_G_km": 15.46,
+   "end_to_end_G_km": 10.09,
+   "end_ratio_G": 0.653,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "264",
+   "name": "ALAŞEHİR-EVRENLİ",
+   "directions_source": {},
+   "stops_G": 9,
+   "stops_D": 0,
+   "center_km": 98.9,
+   "length_G_km": 2.13,
+   "end_to_end_G_km": 1.95,
+   "end_ratio_G": 0.919,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "265",
+   "name": "ALAŞEHİR-CABERBURHAN",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 104.4,
+   "length_G_km": 8.28,
+   "end_to_end_G_km": 8.0,
+   "end_ratio_G": 0.966,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "266",
+   "name": "ALAŞEHİR-AZITEPE",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 98.2,
+   "length_G_km": 1.73,
+   "end_to_end_G_km": 1.13,
+   "end_ratio_G": 0.653,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "267",
+   "name": "SARIGÖL-ALEMŞAHLAR",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 116.6,
+   "length_G_km": 10.88,
+   "end_to_end_G_km": 9.77,
+   "end_ratio_G": 0.898,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [
+    {
+     "dir": "G",
+     "index": 6,
+     "kind": "same_id",
+     "stop": "MAHALLE GİRİŞ"
+    }
+   ],
+   "errors": [
+    "f: aynı durak ardışık tekrar ediyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "268",
+   "name": "SARIGÖL-ÇAVUŞLAR",
+   "directions_source": {},
+   "stops_G": 11,
+   "stops_D": 0,
+   "center_km": 115.8,
+   "length_G_km": 25.03,
+   "end_to_end_G_km": 10.21,
+   "end_ratio_G": 0.408,
+   "shape": "roundtrip_suspect",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "GİRİŞ",
+     "to": "ÇIKIŞ CAMLIK ÖNÜ",
+     "from_id": "M_38.316608_28.780745",
+     "to_id": "M_38.289255_28.694801",
+     "km": 8.1,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "270",
+   "name": "GÖLMARMARA-ÇÖMLEKÇİ",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 44.0,
+   "length_G_km": 5.58,
+   "end_to_end_G_km": 5.54,
+   "end_ratio_G": 0.993,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "271",
+   "name": "GÖLMARMARA-OZANCA",
+   "directions_source": {},
+   "stops_G": 6,
+   "stops_D": 0,
+   "center_km": 37.1,
+   "length_G_km": 10.88,
+   "end_to_end_G_km": 7.3,
+   "end_ratio_G": 0.671,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "272",
+   "name": "SOMA-SARIKAYA",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 65.6,
+   "length_G_km": 0.8,
+   "end_to_end_G_km": 0.8,
+   "end_ratio_G": 0.999,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "273",
+   "name": "GÖLMARMARA-MANİSA3",
+   "directions_source": {},
+   "stops_G": 14,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 48.79,
+   "end_to_end_G_km": 42.04,
+   "end_ratio_G": 0.862,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "KARAAĞAÇLI ÇIKIŞ",
+     "to": "OKUL DURAĞI 2",
+     "from_id": "M_38.686937_27.494608",
+     "to_id": "M_38.748222_27.821532",
+     "km": 29.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "274",
+   "name": "MANİSA-KARAKOCA (Yunusemre)",
+   "directions_source": {},
+   "stops_G": 3,
+   "stops_D": 0,
+   "center_km": 0.7,
+   "length_G_km": 10.49,
+   "end_to_end_G_km": 10.47,
+   "end_ratio_G": 0.998,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "KARAKOCA2",
+     "to": "ESKİ GARAJ KALKIŞ",
+     "from_id": "M_38.557707_27.331077",
+     "to_id": "M_38.618245_27.423287",
+     "km": 10.5,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "275",
+   "name": "MİNNETLER-SALİHLİ",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 116.0,
+   "length_G_km": 23.32,
+   "end_to_end_G_km": 19.96,
+   "end_ratio_G": 0.856,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "278",
+   "name": "DEMİRCİ-BARDAKÇI",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 114.0,
+   "length_G_km": 10.45,
+   "end_to_end_G_km": 8.44,
+   "end_ratio_G": 0.808,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "279",
+   "name": "SOMA-CENKYERİ-KARAÇAM",
+   "directions_source": {},
+   "stops_G": 33,
+   "stops_D": 0,
+   "center_km": 61.8,
+   "length_G_km": 12.61,
+   "end_to_end_G_km": 11.54,
+   "end_ratio_G": 0.915,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "280",
+   "name": "AKHİSAR-MANİSA",
+   "directions_source": {},
+   "stops_G": 19,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 51.35,
+   "end_to_end_G_km": 47.08,
+   "end_ratio_G": 0.917,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 5,
+     "from": "MÜTEVELLİ NAMIK KEMAL",
+     "to": "TİRKEŞ KAVŞAK DURAĞI",
+     "from_id": "M_38.683069_27.585589",
+     "to_id": "M_38.794517_27.683610",
+     "km": 15.0,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "281",
+   "name": "SALİHLİ-MANİSA(belediye)",
+   "directions_source": {},
+   "stops_G": 21,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 67.36,
+   "end_to_end_G_km": 62.32,
+   "end_ratio_G": 0.925,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 0,
+     "from": "YENİ TERMİNAL",
+     "to": "YUKARI ÇOBANİSA",
+     "from_id": "M_38.639789_27.445435",
+     "to_id": "M_38.563315_27.555915",
+     "km": 12.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "KARAOĞLANLI ÇIKIŞ",
+     "to": "GİRİŞ DURAĞI",
+     "from_id": "M_38.540140_27.574962",
+     "to_id": "M_38.491472_27.663664",
+     "km": 9.4,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 19,
+     "from": "YARAŞLI MAHALLESİ",
+     "to": "TERMİNAL SALİHLİ",
+     "from_id": "M_38.509135_27.979291",
+     "to_id": "M_38.488068_28.135456",
+     "km": 13.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 3 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "282",
+   "name": "SOMA - MANİSA",
+   "directions_source": {},
+   "stops_G": 20,
+   "stops_D": 0,
+   "center_km": 3.2,
+   "length_G_km": 92.57,
+   "end_to_end_G_km": 63.29,
+   "end_ratio_G": 0.684,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "KARAAĞAÇLI ÇIKIŞ",
+     "to": "KAPAKLI GİRİŞ DURAĞI",
+     "from_id": "M_38.686937_27.494608",
+     "to_id": "M_38.865992_27.742529",
+     "km": 29.3,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 11,
+     "from": "BİZİM MARKET ÖNÜ",
+     "to": "KADIDAĞ DURAĞI",
+     "from_id": "M_38.934822_27.835100",
+     "to_id": "M_39.018260_27.815487",
+     "km": 9.4,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 14,
+     "from": "MEDAR 11 DURAĞI",
+     "to": "ÖVEÇLİ MH 2.DURAK",
+     "from_id": "M_38.970592_27.802835",
+     "to_id": "M_39.147010_27.668773",
+     "km": 22.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 3 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "283",
+   "name": "GÖRDES-ŞEHİRİÇİ",
+   "directions_source": {},
+   "stops_G": 2,
+   "stops_D": 0,
+   "center_km": 82.4,
+   "length_G_km": 0.26,
+   "end_to_end_G_km": 0.26,
+   "end_ratio_G": 1.0,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "284",
+   "name": "SELENDİ-TURPÇU",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 97.4,
+   "length_G_km": 65.0,
+   "end_to_end_G_km": 38.45,
+   "end_ratio_G": 0.592,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 10,
+     "from": "KARASELENDİ DURAĞI",
+     "to": "TERMİNAL SELENDİ",
+     "from_id": "M_38.738010_28.850190",
+     "to_id": "M_38.443219_28.526690",
+     "km": 43.2,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "285",
+   "name": "SALİHLİ - BAŞLIOĞLU",
+   "directions_source": {},
+   "stops_G": 4,
+   "stops_D": 0,
+   "center_km": 51.6,
+   "length_G_km": 15.13,
+   "end_to_end_G_km": 14.42,
+   "end_ratio_G": 0.953,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "ŞİRİNYER",
+     "to": "TERMİNAL SALİHLİ",
+     "from_id": "M_38.456151_28.026290",
+     "to_id": "M_38.488068_28.135456",
+     "km": 10.1,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "286",
+   "name": "DEMİRCİ-GÖMEÇLER",
+   "directions_source": {},
+   "stops_G": 18,
+   "stops_D": 0,
+   "center_km": 90.9,
+   "length_G_km": 131.36,
+   "end_to_end_G_km": 20.19,
+   "end_ratio_G": 0.154,
+   "shape": "loop",
+   "no_D_reason": "halka hat: D beklenmez",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 1,
+     "from": "MEYDAN",
+     "to": "BOYACIK MH.",
+     "from_id": "M_38.927191_28.795148",
+     "to_id": "M_38.574159_28.474059",
+     "km": 48.1,
+     "spike_stop": "M_38.574159_28.474059"
+    },
+    {
+     "dir": "G",
+     "index": 2,
+     "from": "BOYACIK MH.",
+     "to": "MEYDAN",
+     "from_id": "M_38.574159_28.474059",
+     "to_id": "M_38.927191_28.795148",
+     "km": 48.1,
+     "spike_stop": "M_38.574159_28.474059"
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [
+    "c: 2 atlama uç değer duraktan (spike) kaynaklanıyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "287",
+   "name": "İCİKLER - KÖPRÜBAŞI - SALİHLİ",
+   "directions_source": {},
+   "stops_G": 32,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 59.98,
+   "end_to_end_G_km": 52.51,
+   "end_ratio_G": 0.875,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 20,
+     "from": "GİRİŞ 1",
+     "to": "ÇARIKLAR MAH DURAGI",
+     "from_id": "M_38.572684_28.281074",
+     "to_id": "M_38.657998_28.340198",
+     "km": 10.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "288",
+   "name": "KIRKAĞAÇ - ÇİFTLİK",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 53.9,
+   "length_G_km": 6.13,
+   "end_to_end_G_km": 5.26,
+   "end_ratio_G": 0.858,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "289",
+   "name": "DEMİRCİ-KÖPRÜBAŞI-SALİHLİ",
+   "directions_source": {},
+   "stops_G": 48,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 87.77,
+   "end_to_end_G_km": 75.68,
+   "end_ratio_G": 0.862,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 20,
+     "from": "GİRİŞ 1",
+     "to": "ÇARIKLAR MAH DURAGI",
+     "from_id": "M_38.572684_28.281074",
+     "to_id": "M_38.657998_28.340198",
+     "km": 10.8,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "290",
+   "name": "KARAÇAY - ULUCAMİ",
+   "directions_source": {},
+   "stops_G": 32,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 8.41,
+   "end_to_end_G_km": 6.5,
+   "end_ratio_G": 0.773,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "291",
+   "name": "AKHİSAR-SELÇİKLİ",
+   "directions_source": {},
+   "stops_G": 13,
+   "stops_D": 0,
+   "center_km": 48.5,
+   "length_G_km": 19.27,
+   "end_to_end_G_km": 17.56,
+   "end_ratio_G": 0.911,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "292",
+   "name": "ALAYBEY-BAYINDIRLIK",
+   "directions_source": {},
+   "stops_G": 8,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 1.75,
+   "end_to_end_G_km": 0.62,
+   "end_ratio_G": 0.353,
+   "shape": "roundtrip_suspect",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "293",
+   "name": "SALİHLİ-KAVAKLIDERE-KORDON",
+   "directions_source": {},
+   "stops_G": 15,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 15.58,
+   "end_to_end_G_km": 12.22,
+   "end_ratio_G": 0.784,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "294",
+   "name": "GÖRDES - AKHİSAR RESMİ",
+   "directions_source": {},
+   "stops_G": 2,
+   "stops_D": 0,
+   "center_km": 82.4,
+   "length_G_km": 0.26,
+   "end_to_end_G_km": 0.26,
+   "end_ratio_G": 1.0,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "296",
+   "name": "KULA-GÖKÇEÖREN",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 91.5,
+   "length_G_km": 20.56,
+   "end_to_end_G_km": 13.58,
+   "end_ratio_G": 0.661,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 3,
+     "from": "GÖKÇEÖREN GİRİŞ 1",
+     "to": "SANDAL",
+     "from_id": "M_38.555725_28.484606",
+     "to_id": "M_38.568043_28.576950",
+     "km": 8.1,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 1 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "297",
+   "name": "SANDAL-GÖKÇEÖREN-SALİHLİ",
+   "directions_source": {},
+   "stops_G": 18,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 46.4,
+   "end_to_end_G_km": 39.36,
+   "end_ratio_G": 0.848,
+   "shape": "linear",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 6,
+     "from": "BALCIOĞLU",
+     "to": "MERSİNLİ",
+     "from_id": "M_38.494900_28.181613",
+     "to_id": "M_38.519672_28.372131",
+     "km": 16.8,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 7,
+     "from": "MERSİNLİ",
+     "to": "GÖKÇEÖREN GİRİŞ 1",
+     "from_id": "M_38.519672_28.372131",
+     "to_id": "M_38.555725_28.484606",
+     "km": 10.6,
+     "spike_stop": null
+    },
+    {
+     "dir": "G",
+     "index": 14,
+     "from": "GÖKÇEÖREN GİRİŞ 1",
+     "to": "SANDAL",
+     "from_id": "M_38.555725_28.484606",
+     "to_id": "M_38.568043_28.576950",
+     "km": 8.1,
+     "spike_stop": null
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "c-long: 3 ardışık durak arası > 8 km (uzun segment)"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "298",
+   "name": "SALİHLİ-ÜÇTEPE",
+   "directions_source": {},
+   "stops_G": 24,
+   "stops_D": 0,
+   "center_km": 63.0,
+   "length_G_km": 25.24,
+   "end_to_end_G_km": 22.43,
+   "end_ratio_G": 0.888,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "300",
+   "name": "ŞEHİR HAST. - CİDER YOLU - GÜZELYURT",
+   "directions_source": {},
+   "stops_G": 34,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 33.08,
+   "end_to_end_G_km": 8.65,
+   "end_ratio_G": 0.261,
+   "shape": "roundtrip_suspect",
+   "jumps": [
+    {
+     "dir": "G",
+     "index": 10,
+     "from": "TMO KARŞISI",
+     "to": "ETAP 3  1",
+     "from_id": "M_38.625081_27.403913",
+     "to_id": "M_38.633572_27.273710",
+     "km": 11.3,
+     "spike_stop": "M_38.633572_27.273710"
+    },
+    {
+     "dir": "G",
+     "index": 11,
+     "from": "ETAP 3  1",
+     "to": "CİDER üST GEÇİT KARŞISI",
+     "from_id": "M_38.633572_27.273710",
+     "to_id": "M_38.623124_27.412052",
+     "km": 12.1,
+     "spike_stop": "M_38.633572_27.273710"
+    }
+   ],
+   "consecutive_duplicates": [],
+   "errors": [
+    "c: 2 atlama uç değer duraktan (spike) kaynaklanıyor"
+   ],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "error"
+  },
+  {
+   "id": "301",
+   "name": "SEHiR H.-8 EYLUL C.-CBU-TOKi2",
+   "directions_source": {},
+   "stops_G": 41,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 11.53,
+   "end_to_end_G_km": 8.32,
+   "end_ratio_G": 0.722,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "302",
+   "name": "ŞEHiR HAST. - CBÜ KAMPÜS",
+   "directions_source": {},
+   "stops_G": 62,
+   "stops_D": 0,
+   "center_km": 0.4,
+   "length_G_km": 23.08,
+   "end_to_end_G_km": 15.33,
+   "end_ratio_G": 0.664,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "302-R",
+   "name": "ŞEHİR HASTANESİ - ADLİYE- CBÜ HASTANE",
+   "directions_source": {},
+   "stops_G": 29,
+   "stops_D": 0,
+   "center_km": 0.4,
+   "length_G_km": 8.19,
+   "end_to_end_G_km": 7.08,
+   "end_ratio_G": 0.864,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "304",
+   "name": "TERMİNAL - GÜZELYURT",
+   "directions_source": {},
+   "stops_G": 38,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 10.39,
+   "end_to_end_G_km": 6.36,
+   "end_ratio_G": 0.612,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "305-A",
+   "name": "Ş.HASTANESİ- MALTA- MOSTEM",
+   "directions_source": {},
+   "stops_G": 38,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 13.52,
+   "end_to_end_G_km": 12.66,
+   "end_ratio_G": 0.937,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "305-B",
+   "name": "TERMİNAL - MALTA - MOSTEM",
+   "directions_source": {},
+   "stops_G": 36,
+   "stops_D": 0,
+   "center_km": 0.2,
+   "length_G_km": 12.42,
+   "end_to_end_G_km": 10.04,
+   "end_ratio_G": 0.808,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "305-C",
+   "name": "TERMİNAL - CEMİYET - MOSTEM",
+   "directions_source": {},
+   "stops_G": 30,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 11.53,
+   "end_to_end_G_km": 10.04,
+   "end_ratio_G": 0.87,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "306",
+   "name": "ŞEHiR HAST. - MİMAR SİNAN - CBÜ KAMPÜS",
+   "directions_source": {},
+   "stops_G": 48,
+   "stops_D": 0,
+   "center_km": 0.8,
+   "length_G_km": 21.62,
+   "end_to_end_G_km": 15.33,
+   "end_ratio_G": 0.709,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "307",
+   "name": "AYŞE HAFSA SULTAN YURT - CBÜ KAMPÜS",
+   "directions_source": {},
+   "stops_G": 12,
+   "stops_D": 0,
+   "center_km": 10.7,
+   "length_G_km": 4.59,
+   "end_to_end_G_km": 2.55,
+   "end_ratio_G": 0.556,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  },
+  {
+   "id": "320",
+   "name": "DİLEK - AKHİSAR",
+   "directions_source": {},
+   "stops_G": 5,
+   "stops_D": 0,
+   "center_km": 32.3,
+   "length_G_km": 19.92,
+   "end_to_end_G_km": 17.77,
+   "end_ratio_G": 0.892,
+   "shape": "linear",
+   "jumps": [],
+   "consecutive_duplicates": [],
+   "errors": [],
+   "warnings": [
+    "G: directions_source eksik/geçersiz",
+    "D yönü yok",
+    "d: G yol geometrisi boş"
+   ],
+   "status": "warn"
+  }
+ ]
+}
