@@ -57,6 +57,8 @@ Not: Yukarıdaki sayımlar KML tabanlı eski veri setine aittir. Güncel ağ MAN
 - 23 hatta durak dizisi temizlendi: 14 hatta ardışık tekrar eden durak birleştirildi, 9 hatta güzergâhtan 8 km+ sapan 12 "spike" durak çıkarıldı (kural tabanlı varsayım; özgün liste korunuyor).
 - 2 ters ikiz çift (163↔176, 195↔197) ve 240 hattın G'sinin ters sırası yalnızca `directions_inferred` alanında aday olarak tutuluyor; simülasyona girmiyor.
 
+Kullanıcı kararları (2026-10-16, `APPLY_DECISIONS` in `scripts/fix_directions.py`): doğrulanmış D'si olmayan tüm hatlarda dönüş = G'nin ters sırası (`inferred_reverse`, halka hatlar dahil); ikiz çiftler tek hat (163+176 → 163, 195+197 → 195); çalışma kapsamı Şehzadeler, Yunusemre ve Turgutlu (duraklarının en az yarısı bu ilçe merkezlerine en yakın olan 81 hat aktif, 216 hat kapsam dışı; özgün değer `active_original` alanında).
+
 ## Simülasyon yaklaşımı ve varsayımlar
 
 Varsayılan senaryoda günlük talep 40.000 yolculuk, yürüme/aktarma yarıçapları 400 m, en uzun bekleme 60 dk, rastgelelik tohumu 42 ve örnekleme aralığı 5 dk. Yolculuk üretimi 06:00–23:30 saatlik dağılımına, durak üretim/çekim ağırlıklarına ve mesafeyle azalan bir varış çekim modeline dayanıyor. Hat seyahat süreleri kuş uçuşu durak mesafesinden, dönemsel sabit hız ve 1,35 çarpanından türetiliyor; canlı trafik, gerçek yol ağı, kavşak gecikmesi veya gerçek zamanlı araç konumu kullanılmıyor.

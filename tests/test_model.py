@@ -104,7 +104,7 @@ class ApiTests(unittest.TestCase):
             self.assertEqual(line['id'],old['id'])
             self.assertEqual(line.get('directions_original',line['directions']),old['directions'])
             if line['directions'].get('D'):
-                self.assertEqual(line['directions_source']['D'],'verified')
+                self.assertIn(line['directions_source']['D'],('verified','inferred_twin','inferred_reverse'))
 
     def test_bad_input_is_400(self):
         for params in ({"daily_trips":-1},{"speeds_kph":[0]*5},{"seed":float('nan')},{"demand_level":"bad"},{"sample_min":0}):

@@ -59,6 +59,11 @@ OSM_D_END_M, SNAP_M, GAP_M = 1000, 40, 50
 TWIN_END_M, TWIN_MATCH_M, TWIN_COVER, TWIN_RHO, TWIN_RATIO = 1000, 100, 0.6, -0.8, (0.67, 1.5)
 LOOP_RATIO, ROUNDTRIP_RATIO = 0.2, 0.5
 
+# User decisions (2026-10-16). Set APPLY_DECISIONS = False to keep only verified data in directions.D.
+APPLY_DECISIONS = True
+SCOPE_DISTRICTS = ("merkez", "turgutlu")   # merkez = Şehzadeler + Yunusemre in model_assumptions.json
+SCOPE_SHARE = 0.5                          # share of a line's stops whose nearest district centre is in scope
+
 
 def load(name):
     with open(os.path.join(DATA, name), encoding="utf-8") as fh:
@@ -334,6 +339,64 @@ def kml_points():
     return out
 
 
+# ---------------------------------------------------------------- user decisions
+def candidate_counts(active):
+    inf = [l["directions_inferred"]["D"]["source"] for l in active if "directions_inferred" in l]
+    return {"candidates_before_decisions": {"active_lines": len(active), "inferred_twin": inf.count("inferred_twin"),
+                                            "inferred_reverse": inf.count("inferred_reverse")}}
+
+
+def keep(line):
+    if "directions_original" not in line:
+        line["directions_original"] = json.loads(json.dumps(line["directions"]))
+        line["geometry_original"] = json.loads(json.dumps(line["geometry"]))
+
+
+def apply_decisions(lines, active, stops):
+    """1) inferred_reverse candidates go into directions.D; 2) twin pairs become one line (lower
+    number keeps G, partner's G becomes D, partner is deactivated); 3) every line without verified D
+    gets D = G reversed (return leg starts at G's last stop), loops and round-trip lists included;
+    4) only lines mostly inside SCOPE_DISTRICTS stay active. D sources stay labelled as inferred."""
+    by_id = {l["id"]: l for l in active}
+    out = {"merged": [], "reverse_added": [], "out_of_scope": []}
+    for line in active:
+        if line["directions_source"]["D"] == "verified" or "merged_into" in line:
+            continue
+        inferred = (line.get("directions_inferred") or {}).get("D") or {}
+        keep(line)
+        if inferred.get("source") == "inferred_twin" and inferred["from_line"] in by_id:
+            partner = by_id[inferred["from_line"]]
+            if sorted([line["id"], partner["id"]], key=lambda x: (len(x), x))[0] == line["id"]:
+                line["directions"]["D"] = list(partner["directions"]["G"])
+                line["geometry"]["D"] = list(partner["geometry"].get("G") or [])
+                line["directions_source"]["D"] = "inferred_twin"
+                line["merged_from"] = partner["id"]
+                partner["active_original"] = partner["active"]
+                partner["active"] = False
+                partner["merged_into"] = line["id"]
+                out["merged"].append([line["id"], partner["id"]])
+                continue
+        line["directions"]["D"] = list(reversed(line["directions"]["G"]))
+        line["geometry"]["D"] = list(reversed(line["geometry"].get("G") or []))
+        line["directions_source"]["D"] = "inferred_reverse"
+        line["directions_evidence"] = {**line.get("directions_evidence", {}),
+                                       "D_decision": "Kullanıcı kararı 2026-10-16: dönüş = G'nin ters sırası (son durak başa)"}
+        out["reverse_added"].append(line["id"])
+    with open(os.path.join(DATA, "model_assumptions.json"), encoding="utf-8") as fh:
+        centers = json.load(fh)["demand_model"]["district_centers"]
+    for line in [l for l in lines if l.get("active")]:
+        ids = line["directions"]["G"] + line["directions"].get("D", [])
+        near = [min(centers, key=lambda k: haversine(stops[s]["lat"], stops[s]["lon"], *centers[k])) for s in ids]
+        share = sum(n in SCOPE_DISTRICTS for n in near) / len(near)
+        line["scope"] = {"districts": list(SCOPE_DISTRICTS), "stop_share": round(share, 2), "in_scope": share >= SCOPE_SHARE}
+        if share < SCOPE_SHARE:
+            line["active_original"] = line["active"]
+            line["active"] = False
+            out["out_of_scope"].append(line["id"])
+    out["in_scope"] = [l["id"] for l in lines if l.get("active")]
+    return out
+
+
 # ---------------------------------------------------------------- main
 def main():
     lines, stops_list, report = load("lines.json"), load("stops.json"), load("data_report.json")
@@ -343,6 +406,10 @@ def main():
         s.pop("quality_flags", None)
     stops = {s["id"]: s for s in stops_list}
     for line in lines:
+        if "active_original" in line:
+            line["active"] = line.pop("active_original")
+        for key in ("merged_into", "merged_from", "scope"):
+            line.pop(key, None)
         if "directions_original" in line:
             line["directions"] = line.pop("directions_original")
             line["geometry"] = line.pop("geometry_original")
@@ -447,15 +514,19 @@ def main():
             line["directions_evidence"] = {"D": "uç-uç/uzunluk {:.2f}: liste dönüşü de içeriyor olabilir; "
                                                 "ters sıra üretilmedi".format(ratio)}
 
+    summary["counts"].update(candidate_counts(active))
+    if APPLY_DECISIONS:
+        summary["decisions"] = apply_decisions(lines, active, stops)
+        active = [l for l in lines if l.get("active")]
     srcD = [l["directions_source"]["D"] for l in active]
     inf = [l["directions_inferred"]["D"]["source"] for l in active if "directions_inferred" in l]
     summary["counts"].update({
-        "active_lines": len(active),
+        "active_lines_after_scope": len(active),
         "D_verified": srcD.count("verified"),
         "D_not_applicable_loop": srcD.count("not_applicable"),
         "D_unverified": srcD.count("unverified"),
-        "inferred_twin": inf.count("inferred_twin"),
-        "inferred_reverse": inf.count("inferred_reverse"),
+        "D_inferred_twin": srcD.count("inferred_twin"),
+        "D_inferred_reverse": srcD.count("inferred_reverse"),
         "lines_with_sequence_fixes": len(summary["sequence_fixes"]),
         "spike_stops_removed": sum(f["kind"] == "spike_stop_removed" for fs in summary["sequence_fixes"].values() for f in fs),
         "twin_pairs_mergeable": sum(p["mergeable"] for p in pairs),

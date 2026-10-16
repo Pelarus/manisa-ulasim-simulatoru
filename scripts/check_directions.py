@@ -31,7 +31,7 @@ JUMP_KM = 8.0                  # (c)
 DUP_NAME_M = 30                # (f) same-name neighbours closer than this count as duplicates
 LOOP_RATIO = 0.2               # end-to-end / path length below this: ring / loop line
 ROUNDTRIP_RATIO = 0.5          # below this: list may already contain the return leg
-SOURCES = ("verified", "unverified", "not_applicable")   # directions_source values (fix_directions.py)
+SOURCES = ("verified", "unverified", "not_applicable", "inferred_twin", "inferred_reverse")   # directions_source values (fix_directions.py)
 
 
 def spike(pts, ids, i):

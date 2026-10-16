@@ -1562,12 +1562,17 @@
  "directions_fix": {
   "counts": {
    "osm_new_stops": 62,
-   "active_lines": 299,
+   "candidates_before_decisions": {
+    "active_lines": 299,
+    "inferred_twin": 4,
+    "inferred_reverse": 240
+   },
+   "active_lines_after_scope": 81,
    "D_verified": 12,
-   "D_not_applicable_loop": 14,
-   "D_unverified": 273,
-   "inferred_twin": 4,
-   "inferred_reverse": 240,
+   "D_not_applicable_loop": 0,
+   "D_unverified": 0,
+   "D_inferred_twin": 0,
+   "D_inferred_reverse": 69,
    "lines_with_sequence_fixes": 23,
    "spike_stops_removed": 12,
    "twin_pairs_mergeable": 2,
