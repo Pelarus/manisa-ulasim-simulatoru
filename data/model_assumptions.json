@@ -384,6 +384,11 @@
         ]
       }
     },
-    "stop_overrides": {}
+    "stop_overrides": {},
+    "scope_districts": [
+      "merkez",
+      "turgutlu"
+    ],
+    "scope_note": "Kullanıcı kararı 2026-10-16: çalışma Şehzadeler, Yunusemre (merkez) ve Turgutlu ile sınırlı; diğer ilçelerin durakları talep üretmez."
   }
 }

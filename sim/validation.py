@@ -85,6 +85,9 @@ def validate(lines, stops, params=None):
             raise ValueError("Bölge koordinatları geçersiz")
         number(coordinates[0], "Enlem", -90, 90)
         number(coordinates[1], "Boylam", -180, 180)
+    scope = dm.get("scope_districts")
+    if scope is not None and (not isinstance(scope, list) or not scope or any(d not in dm["district_centers"] for d in scope)):
+        raise ValueError("Çalışma kapsamı tanımlı bölge merkezlerinden oluşan bir liste olmalı")
     for market in ("center", "district", "interdistrict"):
         for day in ("weekday", "weekend"):
             for season in ("school", "holiday"):

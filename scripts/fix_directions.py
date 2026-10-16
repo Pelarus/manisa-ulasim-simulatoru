@@ -63,6 +63,7 @@ LOOP_RATIO, ROUNDTRIP_RATIO = 0.2, 0.5
 APPLY_DECISIONS = True
 SCOPE_DISTRICTS = ("merkez", "turgutlu")   # merkez = Şehzadeler + Yunusemre in model_assumptions.json
 SCOPE_SHARE = 0.5                          # share of a line's stops whose nearest district centre is in scope
+EXCLUDED_LINES = {"216": "Kullanıcı kararı 2026-10-16: TEST HATTI, gerçek hat değil"}
 
 
 def load(name):
@@ -388,8 +389,11 @@ def apply_decisions(lines, active, stops):
         ids = line["directions"]["G"] + line["directions"].get("D", [])
         near = [min(centers, key=lambda k: haversine(stops[s]["lat"], stops[s]["lon"], *centers[k])) for s in ids]
         share = sum(n in SCOPE_DISTRICTS for n in near) / len(near)
-        line["scope"] = {"districts": list(SCOPE_DISTRICTS), "stop_share": round(share, 2), "in_scope": share >= SCOPE_SHARE}
-        if share < SCOPE_SHARE:
+        line["scope"] = {"districts": list(SCOPE_DISTRICTS), "stop_share": round(share, 2),
+                         "in_scope": share >= SCOPE_SHARE and line["id"] not in EXCLUDED_LINES}
+        if line["id"] in EXCLUDED_LINES:
+            line["scope"]["excluded"] = EXCLUDED_LINES[line["id"]]
+        if not line["scope"]["in_scope"]:
             line["active_original"] = line["active"]
             line["active"] = False
             out["out_of_scope"].append(line["id"])

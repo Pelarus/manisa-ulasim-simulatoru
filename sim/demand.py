@@ -46,6 +46,10 @@ def generate(stops, served_stop_ids, params, rng, routable=None):
             attraction += features.get(category, 0) * weight * (education_factor if category in ("school", "university") else 1)
         gens[sid] = max(.001, population_weight + housing)
         atts[sid] = max(.001, settings["missing_feature_weight"] + attraction + housing*.2)
+    scope = settings.get("scope_districts")
+    if scope:
+        # Study area: trips start and end only at stops whose district is in scope.
+        stop_ids = [sid for sid in stop_ids if districts[sid] in scope]
     groups = {"center": [s for s in stop_ids if districts[s] == "merkez"],
               "district": [s for s in stop_ids if districts[s] != "merkez"], "interdistrict": stop_ids}
     markets = list(settings["market_shares"])
@@ -117,5 +121,6 @@ def generate(stops, served_stop_ids, params, rng, routable=None):
     trips.sort(key=lambda trip: trip[0])
     params["demand_summary"] = {"generated_by_market": market_counts, "calendar": calendar,
         "population_available_stops": population_count, "population_missing_stops": len(stops)-population_count,
-        "district_method": settings["district_method"], "status": "scenario_assumption"}
+        "district_method": settings["district_method"], "scope_districts": scope or "all",
+        "scope_stops": len(stop_ids), "status": "scenario_assumption"}
     return trips, unserved

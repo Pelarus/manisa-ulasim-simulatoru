@@ -39,12 +39,27 @@ class GeometryTests(unittest.TestCase):
 
 
 class DemandTests(unittest.TestCase):
+    def test_scope_districts_limit_trip_ends(self):
+        stops = {"A":{"id":"A","name":"A","lat":38.614,"lon":27.429},
+                 "B":{"id":"B","name":"B","lat":38.614,"lon":27.45},
+                 "X":{"id":"X","name":"X","lat":38.924,"lon":27.836},
+                 "Y":{"id":"Y","name":"Y","lat":38.924,"lon":27.85}}
+        p = model.resolved({"daily_trips":300})
+        self.assertEqual(p["demand_model"]["scope_districts"],["merkez","turgutlu"])
+        trips, unserved = demand.generate(stops, set(stops), p, random.Random(1))
+        self.assertTrue(trips)
+        self.assertFalse(({o for _,o,_ in trips}|{d for _,_,d in trips}|set(unserved)) & {"X","Y"})
+        p = model.resolved({"daily_trips":300})
+        p["demand_model"]["scope_districts"] = None
+        trips, unserved = demand.generate(stops, set(stops), p, random.Random(1))
+        self.assertTrue(({o for _,o,_ in trips}|set(unserved)) & {"X","Y"})
+
     def test_markets_profiles_and_total(self):
         p = model.resolved({"daily_trips":200})
         stops = {"A":{"id":"A","name":"A","lat":38.614,"lon":27.429},
                  "B":{"id":"B","name":"B","lat":38.614,"lon":27.45},
-                 "C":{"id":"C","name":"C","lat":38.924,"lon":27.836},
-                 "D":{"id":"D","name":"D","lat":38.924,"lon":27.85}}
+                 "C":{"id":"C","name":"C","lat":38.499,"lon":27.705},
+                 "D":{"id":"D","name":"D","lat":38.499,"lon":27.72}}
         trips, unserved = demand.generate(stops, set(stops), p, random.Random(42))
         self.assertEqual(len(trips)+sum(unserved.values()),200)
         self.assertTrue(all(v > 0 for v in p["demand_summary"]["generated_by_market"].values()))

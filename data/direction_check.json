@@ -1,17 +1,17 @@
 {
  "summary": {
-  "active_lines": 81,
+  "active_lines": 80,
   "status": {
    "ok": 46,
-   "warn": 35
+   "warn": 34
   },
-  "with_D": 81,
+  "with_D": 80,
   "D_source": {
    "verified": 12,
-   "inferred_reverse": 69
+   "inferred_reverse": 68
   },
   "shape": {
-   "linear": 75,
+   "linear": 74,
    "roundtrip_suspect": 5,
    "loop": 1
   },
@@ -20,13 +20,13 @@
   "c_jump_lines": 15,
   "c_jump_lines_within_80km": 15,
   "c_spike_lines": 0,
-  "d_empty_geometry_G": 17,
-  "d_empty_geometry_D": 22,
+  "d_empty_geometry_G": 16,
+  "d_empty_geometry_D": 21,
   "e_under_two_stops": 0,
   "f_consecutive_duplicate_id": 0,
   "f_consecutive_same_name": 0,
   "no_D_non_loop": 0,
-  "inferred_D_available": 64,
+  "inferred_D_available": 63,
   "thresholds": {
    "endpoint_m": 1000,
    "ratio_range": [
@@ -2252,37 +2252,6 @@
    "length_G_km": 33.26,
    "end_to_end_G_km": 27.66,
    "end_ratio_G": 0.831,
-   "shape": "linear",
-   "endpoint_m": {
-    "G_end__D_start": 0,
-    "D_end__G_start": 0
-   },
-   "length_ratio_D_G": 1.0,
-   "jumps": [],
-   "consecutive_duplicates": [],
-   "inferred_available": {
-    "D": "inferred_reverse"
-   },
-   "errors": [],
-   "warnings": [
-    "d: G yol geometrisi boş",
-    "d: D yol geometrisi boş"
-   ],
-   "status": "warn"
-  },
-  {
-   "id": "216",
-   "name": "TEST HATTI",
-   "directions_source": {
-    "G": "unverified",
-    "D": "inferred_reverse"
-   },
-   "stops_G": 2,
-   "stops_D": 2,
-   "center_km": 3.1,
-   "length_G_km": 0.13,
-   "end_to_end_G_km": 0.13,
-   "end_ratio_G": 1.0,
    "shape": "linear",
    "endpoint_m": {
     "G_end__D_start": 0,

@@ -6,14 +6,14 @@
   "fleet": 15,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:06",
+  "service_end": "23:21",
   "headways": [
-   20,
-   10,
-   15,
-   10,
-   20
+   240,
+   9.7,
+   11.5,
+   10.5,
+   17.8
   ],
   "directions": {
    "G": [
@@ -4848,10 +4848,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -8012,23 +8011,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45001",
+   "weekday_departures": 172,
+   "used_departures": 166,
+   "outside_model_day": 6,
+   "first_departure": "07:06",
+   "last_departure": "00:30",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 82,
+   "published_departures_per_direction": 83.0,
+   "paired_within_2min_share": 0.49,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     10,
+     15,
+     10,
+     20
+    ],
+    "fleet": 15
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "2",
   "name": "KÜÇÜK SANAYİ - TERMİNAL",
   "color": "#3cb44b",
-  "fleet": 14,
+  "fleet": 11,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:30",
+  "service_end": "23:11",
   "headways": [
-   20,
-   10,
-   15,
-   10,
-   20
+   60.0,
+   13.6,
+   35.5,
+   28.0,
+   60.0
   ],
   "directions": {
    "G": [
@@ -9148,10 +9182,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -10240,23 +10273,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45002",
+   "weekday_departures": 69,
+   "used_departures": 69,
+   "outside_model_day": 0,
+   "first_departure": "06:30",
+   "last_departure": "23:10",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 33,
+   "published_departures_per_direction": 34.5,
+   "paired_within_2min_share": 0.12,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     10,
+     15,
+     10,
+     20
+    ],
+    "fleet": 14
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "3",
   "name": "KUŞLUBAHÇE - CBÜ HASTANESİ",
   "color": "#ffe119",
-  "fleet": 10,
+  "fleet": 14,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:14",
+  "service_end": "23:21",
   "headways": [
-   24,
-   12,
-   18,
-   12,
-   24
+   240,
+   12.0,
+   11.8,
+   10.5,
+   20.9
   ],
   "directions": {
    "G": [
@@ -16152,10 +16220,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -20333,23 +20400,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45003",
+   "weekday_departures": 158,
+   "used_departures": 154,
+   "outside_model_day": 4,
+   "first_departure": "07:14",
+   "last_departure": "01:20",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 76,
+   "published_departures_per_direction": 77.0,
+   "paired_within_2min_share": 0.03,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     24,
+     12,
+     18,
+     12,
+     24
+    ],
+    "fleet": 10
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "4",
   "name": "HAYVAN PAZARI-ŞEHİR HAST.-BARBAROS",
   "color": "#4363d8",
-  "fleet": 17,
+  "fleet": 8,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:11",
+  "service_end": "23:21",
   "headways": [
-   16,
-   8,
-   12,
-   8,
-   16
+   240,
+   17.6,
+   19.0,
+   21.0,
+   32.0
   ],
   "directions": {
    "G": [
@@ -23105,10 +23207,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -25830,23 +25931,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45004",
+   "weekday_departures": 99,
+   "used_departures": 93,
+   "outside_model_day": 6,
+   "first_departure": "07:11",
+   "last_departure": "00:50",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 46,
+   "published_departures_per_direction": 46.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     16,
+     8,
+     12,
+     8,
+     16
+    ],
+    "fleet": 17
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "5",
   "name": "HOROZKÖY - ŞEHİR HAST.",
   "color": "#f58231",
-  "fleet": 7,
+  "fleet": 12,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:16",
+  "service_end": "23:21",
   "headways": [
-   30,
-   15,
-   22,
-   15,
-   30
+   240,
+   12.5,
+   11.0,
+   11.4,
+   18.5
   ],
   "directions": {
    "G": [
@@ -28171,10 +28307,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -30459,23 +30594,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45005",
+   "weekday_departures": 160,
+   "used_departures": 158,
+   "outside_model_day": 2,
+   "first_departure": "07:16",
+   "last_departure": "23:50",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 78,
+   "published_departures_per_direction": 79.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     30,
+     15,
+     22,
+     15,
+     30
+    ],
+    "fleet": 7
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "6",
   "name": "TERMİNAL - UNCUBOZKÖY",
   "color": "#911eb4",
-  "fleet": 7,
+  "fleet": 9,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:13",
+  "service_end": "23:11",
   "headways": [
-   24,
-   12,
-   18,
-   12,
-   24
+   240,
+   15.0,
+   19.5,
+   19.1,
+   34.3
   ],
   "directions": {
    "G": [
@@ -34772,10 +34942,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -37303,23 +37472,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45006",
+   "weekday_departures": 99,
+   "used_departures": 96,
+   "outside_model_day": 3,
+   "first_departure": "07:13",
+   "last_departure": "00:28",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 48,
+   "published_departures_per_direction": 48.0,
+   "paired_within_2min_share": 1.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     24,
+     12,
+     18,
+     12,
+     24
+    ],
+    "fleet": 7
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "7",
   "name": "GÜZELYURT-KARAKÖY-ŞEHİR HAST.",
   "color": "#46f0f0",
-  "fleet": 10,
+  "fleet": 14,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:20",
+  "service_end": "23:26",
   "headways": [
-   30,
-   15,
-   22,
-   15,
-   30
+   240,
+   15.0,
+   17.0,
+   12.4,
+   26.7
   ],
   "directions": {
    "G": [
@@ -41969,10 +42173,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -44741,23 +44944,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45007",
+   "weekday_departures": 120,
+   "used_departures": 118,
+   "outside_model_day": 2,
+   "first_departure": "07:20",
+   "last_departure": "23:55",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 58,
+   "published_departures_per_direction": 59.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     30,
+     15,
+     22,
+     15,
+     30
+    ],
+    "fleet": 10
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "8",
   "name": "ŞEHİR HAST.-C.B.Ü.-GÜZELYURT",
   "color": "#f032e6",
-  "fleet": 8,
+  "fleet": 18,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:40",
+  "service_end": "23:16",
   "headways": [
-   30,
-   20,
-   30,
-   20,
-   30
+   60.0,
+   12.0,
+   11.6,
+   12.0,
+   30.0
   ],
   "directions": {
    "G": [
@@ -49272,10 +49510,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -53735,23 +53972,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45008",
+   "weekday_departures": 147,
+   "used_departures": 145,
+   "outside_model_day": 2,
+   "first_departure": "06:40",
+   "last_departure": "00:19",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 70,
+   "published_departures_per_direction": 72.5,
+   "paired_within_2min_share": 0.18,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     30,
+     20,
+     30,
+     20,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "9",
   "name": "ŞEHİR HAST.-TERMİNAL- HOROZKÖY",
   "color": "#bcf60c",
-  "fleet": 6,
+  "fleet": 15,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:30",
+  "service_end": "23:14",
   "headways": [
-   30,
-   20,
-   30,
-   20,
-   30
+   60.0,
+   13.0,
+   15.9,
+   16.8,
+   32.0
   ],
   "directions": {
    "G": [
@@ -61292,10 +61564,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -65145,23 +65416,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45009",
+   "weekday_departures": 115,
+   "used_departures": 114,
+   "outside_model_day": 1,
+   "first_departure": "06:30",
+   "last_departure": "23:53",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 55,
+   "published_departures_per_direction": 57.0,
+   "paired_within_2min_share": 0.23,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     30,
+     20,
+     30,
+     20,
+     30
+    ],
+    "fleet": 6
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "10",
   "name": "OTOGAR - CBÜ HAST.-BÖLGE TRAFİK",
   "color": "#fabebe",
-  "fleet": 1,
+  "fleet": 4,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:25",
+  "service_end": "23:21",
   "headways": [
-   30,
-   20,
-   30,
-   20,
-   30
+   240,
+   33.3,
+   41.1,
+   42.0,
+   68.6
   ],
   "directions": {
    "G": [
@@ -66320,10 +66626,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -66959,7 +67264,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45010",
+   "weekday_departures": 45,
+   "used_departures": 45,
+   "outside_model_day": 0,
+   "first_departure": "07:25",
+   "last_departure": "23:20",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 22,
+   "published_departures_per_direction": 22.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     30,
+     20,
+     30,
+     20,
+     30
+    ],
+    "fleet": 1
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "11",
@@ -72292,17 +72632,17 @@
   "id": "12",
   "name": "GÜZELYURT - ŞEHİR HASTANESİ",
   "color": "#e6beff",
-  "fleet": 2,
+  "fleet": 8,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:25",
+  "service_end": "23:26",
   "headways": [
-   30,
-   20,
-   30,
-   20,
-   30
+   240,
+   23.1,
+   15.6,
+   19.1,
+   30.0
   ],
   "directions": {
    "G": [
@@ -74306,10 +74646,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -76281,7 +76620,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45012",
+   "weekday_departures": 102,
+   "used_departures": 101,
+   "outside_model_day": 1,
+   "first_departure": "07:25",
+   "last_departure": "23:35",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 50,
+   "published_departures_per_direction": 50.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     30,
+     20,
+     30,
+     20,
+     30
+    ],
+    "fleet": 2
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "13",
@@ -78869,17 +79243,17 @@
   "id": "14",
   "name": "KARAÇAY - ŞEHİR HAST.",
   "color": "#fffac8",
-  "fleet": 18,
+  "fleet": 10,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:12",
+  "service_end": "21:51",
   "headways": [
-   20,
-   10,
-   15,
-   10,
-   20
+   240,
+   15.0,
+   21.1,
+   22.1,
+   48.0
   ],
   "directions": {
    "G": [
@@ -81461,10 +81835,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -82586,7 +82959,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45014",
+   "weekday_departures": 86,
+   "used_departures": 86,
+   "outside_model_day": 0,
+   "first_departure": "07:12",
+   "last_departure": "21:50",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 41,
+   "published_departures_per_direction": 43.0,
+   "paired_within_2min_share": 0.12,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     10,
+     15,
+     10,
+     20
+    ],
+    "fleet": 18
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "15-A",
@@ -83862,17 +84270,17 @@
   "id": "15-B",
   "name": "TERMİNAL - EVRENOS",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:30",
+  "service_end": "16:11",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   240,
+   240,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -87207,10 +87615,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -88918,23 +89325,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45015-B",
+   "weekday_departures": 2,
+   "used_departures": 2,
+   "outside_model_day": 0,
+   "first_departure": "07:30",
+   "last_departure": "16:10",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 3,
+   "published_departures_per_direction": 1.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "15-C",
   "name": "ŞEHİR HASTANESİ - EVRENOS",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:08",
+  "service_end": "16:01",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   240,
+   240,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -93529,10 +93971,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -95888,23 +96329,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45015-C",
+   "weekday_departures": 2,
+   "used_departures": 2,
+   "outside_model_day": 0,
+   "first_departure": "07:08",
+   "last_departure": "16:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 3,
+   "published_departures_per_direction": 1.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "15-D",
   "name": "Ş.HASTANESİ-KENTPARK-B.KOŞMAZ",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:20",
+  "service_end": "16:01",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   240,
+   240,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -100827,10 +101303,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -103350,23 +103825,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45015-D",
+   "weekday_departures": 2,
+   "used_departures": 2,
+   "outside_model_day": 0,
+   "first_departure": "07:20",
+   "last_departure": "16:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 3,
+   "published_departures_per_direction": 1.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "16",
   "name": "AKGEDİK - ŞEHİR HASTANESİ",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 17,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:40",
+  "service_end": "21:26",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   120.0,
+   15.8,
+   27.9,
+   19.1,
+   68.6
   ],
   "directions": {
    "G": [
@@ -107497,10 +108007,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -109672,23 +110181,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45016",
+   "weekday_departures": 77,
+   "used_departures": 77,
+   "outside_model_day": 0,
+   "first_departure": "06:40",
+   "last_departure": "21:25",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 32,
+   "published_departures_per_direction": 38.5,
+   "paired_within_2min_share": 0.05,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "17",
   "name": "AKGEDİK - ORG.SANAYİ - TERMİNAL",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 20,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
+  "service_start": "07:00",
   "service_end": "23:30",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   11.1,
+   25.2,
+   15.0,
+   21.8
   ],
   "directions": {
    "G": [
@@ -111495,10 +112039,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -112490,7 +113033,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45017",
+   "weekday_departures": 113,
+   "used_departures": 108,
+   "outside_model_day": 5,
+   "first_departure": "07:00",
+   "last_departure": "00:14",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 54,
+   "published_departures_per_direction": 54.0,
+   "paired_within_2min_share": 0.26,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "17-B",
@@ -117158,17 +117736,17 @@
   "id": "18",
   "name": "AKGEDİK - C.B.Ü.",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:00",
+  "service_end": "17:40",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   150.0,
+   195.0,
+   210.0,
+   240
   ],
   "directions": {
    "G": [
@@ -120021,10 +120599,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -121482,23 +122059,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45018",
+   "weekday_departures": 8,
+   "used_departures": 8,
+   "outside_model_day": 0,
+   "first_departure": "07:00",
+   "last_departure": "17:39",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 4,
+   "published_departures_per_direction": 4.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "19",
   "name": "AKGEDİK-CBÜ - ŞEHİR HAST.",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 7,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:54",
+  "service_end": "19:01",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   120.0,
+   42.9,
+   78.0,
+   60.0,
+   240
   ],
   "directions": {
    "G": [
@@ -125741,10 +126353,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -127940,23 +128551,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45019",
+   "weekday_departures": 25,
+   "used_departures": 25,
+   "outside_model_day": 0,
+   "first_departure": "06:54",
+   "last_departure": "19:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 10,
+   "published_departures_per_direction": 12.5,
+   "paired_within_2min_share": 0.16,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "20",
   "name": "EVRENOS-MALTA-ŞEHİR HAST.",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 15,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:03",
+  "service_end": "23:01",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   15.0,
+   18.6,
+   15.6,
+   43.6
   ],
   "directions": {
    "G": [
@@ -130193,10 +130839,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -131390,23 +132035,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45020",
+   "weekday_departures": 100,
+   "used_departures": 100,
+   "outside_model_day": 0,
+   "first_departure": "07:03",
+   "last_departure": "23:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 50,
+   "published_departures_per_direction": 50.0,
+   "paired_within_2min_share": 0.12,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "21",
   "name": "CBÜ MURADİYE KAMPÜSÜ - TERMİNAL",
   "color": "#06C73D",
-  "fleet": 26,
+  "fleet": 19,
   "capacity": 90,
   "layover_min": 5,
   "service_start": "06:00",
-  "service_end": "23:30",
+  "service_end": "23:27",
   "headways": [
-   20,
-   10,
-   15,
-   10,
-   20
+   40.0,
+   11.1,
+   9.4,
+   12.0,
+   13.0
   ],
   "directions": {
    "G": [
@@ -136881,10 +137561,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -139794,23 +140473,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45021",
+   "weekday_departures": 191,
+   "used_departures": 185,
+   "outside_model_day": 6,
+   "first_departure": "06:00",
+   "last_departure": "00:46",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 92,
+   "published_departures_per_direction": 92.5,
+   "paired_within_2min_share": 0.41,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     10,
+     15,
+     10,
+     20
+    ],
+    "fleet": 26
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "22",
   "name": "KAMPÜS-MURADİYE-HOROZKÖY-TERMİNAL",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 18,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:15",
+  "service_end": "23:08",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   25.0,
+   17.3,
+   16.8,
+   26.7
   ],
   "directions": {
    "G": [
@@ -147163,10 +147877,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -150928,7 +151641,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45022",
+   "weekday_departures": 102,
+   "used_departures": 100,
+   "outside_model_day": 2,
+   "first_departure": "07:15",
+   "last_departure": "00:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 49,
+   "published_departures_per_direction": 50.0,
+   "paired_within_2min_share": 0.24,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "23",
@@ -175518,17 +176266,17 @@
   "id": "28",
   "name": "KULA - MANİSA",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 16,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:10",
+  "service_end": "18:11",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   60.0,
+   60.0,
+   60.0,
+   105.0,
+   240
   ],
   "directions": {
    "G": [
@@ -177545,10 +178293,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -178606,7 +179353,42 @@
    ],
    "stop_share": 0.54,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45028",
+   "weekday_departures": 24,
+   "used_departures": 24,
+   "outside_model_day": 0,
+   "first_departure": "06:10",
+   "last_departure": "18:10",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 12,
+   "published_departures_per_direction": 12.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "29",
@@ -215063,17 +215845,17 @@
   "id": "36",
   "name": "GARAJ - İSTASYON",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 3,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:25",
+  "service_end": "20:56",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   33.3,
+   32.5,
+   35.0,
+   240
   ],
   "directions": {
    "G": [
@@ -217018,10 +217800,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -218035,7 +218816,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45036",
+   "weekday_departures": 47,
+   "used_departures": 47,
+   "outside_model_day": 0,
+   "first_departure": "07:25",
+   "last_departure": "20:55",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 23,
+   "published_departures_per_direction": 23.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "37",
@@ -223646,17 +224462,17 @@
   "id": "40",
   "name": "TURGUTLU - MANİSA",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 9,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:09",
+  "service_end": "21:46",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   60.0,
+   30.0,
+   33.9,
+   35.0,
+   96.0
   ],
   "directions": {
    "G": [
@@ -228839,10 +229655,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -231462,7 +232277,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45040",
+   "weekday_departures": 52,
+   "used_departures": 52,
+   "outside_model_day": 0,
+   "first_departure": "06:09",
+   "last_departure": "21:45",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 26,
+   "published_departures_per_direction": 26.0,
+   "paired_within_2min_share": 0.12,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "41",
@@ -261940,17 +262790,17 @@
   "id": "49",
   "name": "MANİSA - KALEKÖY",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 2,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:30",
+  "service_end": "21:01",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   120.0,
+   75.0,
+   156.0,
+   105.0,
+   240
   ],
   "directions": {
    "G": [
@@ -265893,10 +266743,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -267904,7 +268753,42 @@
    ],
    "stop_share": 0.54,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45049",
+   "weekday_departures": 15,
+   "used_departures": 15,
+   "outside_model_day": 0,
+   "first_departure": "06:30",
+   "last_departure": "21:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 7,
+   "published_departures_per_direction": 7.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "50",
@@ -493844,17 +494728,17 @@
   "id": "94",
   "name": "İĞDECİK - MANİSA",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 16,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:15",
+  "service_end": "23:21",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   40.0,
+   23.1,
+   26.0,
+   32.3,
+   68.6
   ],
   "directions": {
    "G": [
@@ -497927,10 +498811,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -500044,7 +500927,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45094",
+   "weekday_departures": 66,
+   "used_departures": 66,
+   "outside_model_day": 0,
+   "first_departure": "06:15",
+   "last_departure": "23:20",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 33,
+   "published_departures_per_direction": 33.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "95",
@@ -504892,17 +505810,17 @@
   "id": "96",
   "name": "YEŞİLKÖY - MANİSA",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 5,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:42",
+  "service_end": "21:01",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   120.0,
+   50.0,
+   60.0,
+   52.5,
+   240
   ],
   "directions": {
    "G": [
@@ -508847,10 +509765,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -510876,7 +511793,42 @@
    ],
    "stop_share": 0.9,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45096",
+   "weekday_departures": 30,
+   "used_departures": 30,
+   "outside_model_day": 0,
+   "first_departure": "06:42",
+   "last_departure": "21:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 14,
+   "published_departures_per_direction": 15.0,
+   "paired_within_2min_share": 0.07,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "97",
@@ -516833,17 +517785,17 @@
   "id": "100",
   "name": "SELENDİ-KULA-SALİHLİ-TURGUTLU",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "08:15",
+  "service_end": "15:46",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   240,
+   240,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -524990,10 +525942,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -529121,7 +530072,42 @@
    ],
    "stop_share": 0.52,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45100",
+   "weekday_departures": 2,
+   "used_departures": 2,
+   "outside_model_day": 0,
+   "first_departure": "08:15",
+   "last_departure": "15:45",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 2,
+   "published_departures_per_direction": 1.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "101",
@@ -548537,17 +549523,17 @@
   "id": "107",
   "name": "SALİHLİ - MANİSA",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 10,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:30",
+  "service_end": "20:01",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   60.0,
+   60.0,
+   60.0,
+   84.0,
+   240
   ],
   "directions": {
    "G": [
@@ -559290,10 +560276,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -564709,7 +565694,42 @@
    ],
    "stop_share": 0.76,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45107",
+   "weekday_departures": 27,
+   "used_departures": 26,
+   "outside_model_day": 1,
+   "first_departure": "06:30",
+   "last_departure": "00:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 13,
+   "published_departures_per_direction": 13.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "108",
@@ -572481,17 +573501,17 @@
   "id": "112",
   "name": "ŞEHİR HASTANESİ - CBÜ HASTANE",
   "color": "#800000",
-  "fleet": 17,
+  "fleet": 4,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:15",
+  "service_end": "19:16",
   "headways": [
-   20,
-   10,
-   15,
-   10,
-   20
+   120.0,
+   42.9,
+   65.0,
+   70.0,
+   240
   ],
   "directions": {
    "G": [
@@ -576484,10 +577504,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -578500,7 +579519,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45112",
+   "weekday_departures": 35,
+   "used_departures": 26,
+   "outside_model_day": 9,
+   "first_departure": "04:00",
+   "last_departure": "03:15",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 12,
+   "published_departures_per_direction": 13.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     10,
+     15,
+     10,
+     20
+    ],
+    "fleet": 17
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "113",
@@ -584555,17 +585609,17 @@
   "id": "127",
   "name": "HACIHALİLLER MANİSA HATTI",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 18,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:59",
+  "service_end": "23:21",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   120.0,
+   18.8,
+   20.5,
+   17.5,
+   48.0
   ],
   "directions": {
    "G": [
@@ -584676,10 +585730,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -584804,7 +585857,42 @@
    ],
    "stop_share": 0.93,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45127",
+   "weekday_departures": 89,
+   "used_departures": 89,
+   "outside_model_day": 0,
+   "first_departure": "06:59",
+   "last_departure": "23:20",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 39,
+   "published_departures_per_direction": 44.5,
+   "paired_within_2min_share": 0.04,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "128",
@@ -598711,17 +599799,17 @@
   "id": "138",
   "name": "MANİSA - UZUNBURUN (Yunusemre)",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 2,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:50",
+  "service_end": "17:31",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   120.0,
+   240,
+   240,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -598806,10 +599894,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -598908,7 +599995,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45138",
+   "weekday_departures": 2,
+   "used_departures": 2,
+   "outside_model_day": 0,
+   "first_departure": "06:50",
+   "last_departure": "17:30",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 4,
+   "published_departures_per_direction": 1.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "139",
@@ -704943,17 +706065,17 @@
   "id": "208",
   "name": "MANİSA-MALDAN",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 4,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:05",
+  "service_end": "19:01",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   150.0,
+   240,
+   140.0,
+   240
   ],
   "directions": {
    "G": [
@@ -709776,10 +710898,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -712263,23 +713384,58 @@
    ],
    "stop_share": 0.94,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45208",
+   "weekday_departures": 8,
+   "used_departures": 8,
+   "outside_model_day": 0,
+   "first_departure": "07:05",
+   "last_departure": "19:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 4,
+   "published_departures_per_direction": 4.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "209",
   "name": "MANİSA-YUNTDAĞKÖSELER",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 3,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "08:30",
+  "service_end": "18:51",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   240,
+   240,
+   210.0,
+   240
   ],
   "directions": {
    "G": [
@@ -718192,10 +719348,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -721225,23 +722380,58 @@
    ],
    "stop_share": 0.92,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45209",
+   "weekday_departures": 3,
+   "used_departures": 3,
+   "outside_model_day": 0,
+   "first_departure": "08:30",
+   "last_departure": "18:50",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 3,
+   "published_departures_per_direction": 1.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "210",
   "name": "MANİSA-DURASALLI",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "09:11",
+  "service_end": "16:41",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   240,
+   240,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -725074,10 +726264,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -727063,23 +728252,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45210",
+   "weekday_departures": 2,
+   "used_departures": 2,
+   "outside_model_day": 0,
+   "first_departure": "09:11",
+   "last_departure": "16:40",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 2,
+   "published_departures_per_direction": 1.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "211",
   "name": "MANİSA-DÜZLEN",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 4,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:56",
+  "service_end": "18:31",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   120.0,
+   240,
+   240,
+   140.0,
+   240
   ],
   "directions": {
    "G": [
@@ -730600,10 +731824,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -732417,23 +733640,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45211",
+   "weekday_departures": 8,
+   "used_departures": 8,
+   "outside_model_day": 0,
+   "first_departure": "06:56",
+   "last_departure": "18:30",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 4,
+   "published_departures_per_direction": 4.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "212",
   "name": "MANİSA-ÜÇPINAR",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 13,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:03",
+  "service_end": "23:04",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   21.4,
+   45.9,
+   35.0,
+   96.0
   ],
   "directions": {
    "G": [
@@ -736398,10 +737656,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -738447,23 +739704,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45212",
+   "weekday_departures": 49,
+   "used_departures": 48,
+   "outside_model_day": 1,
+   "first_departure": "07:03",
+   "last_departure": "00:25",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 24,
+   "published_departures_per_direction": 24.0,
+   "paired_within_2min_share": 0.21,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "213",
   "name": "MANİSA-ÇAMLICA",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 3,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:01",
+  "service_end": "23:02",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   100.0,
+   240,
+   140.0,
+   240
   ],
   "directions": {
    "G": [
@@ -741794,10 +743086,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -743521,23 +744812,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45213",
+   "weekday_departures": 12,
+   "used_departures": 11,
+   "outside_model_day": 1,
+   "first_departure": "07:01",
+   "last_departure": "00:40",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 6,
+   "published_departures_per_direction": 5.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "214",
   "name": "MANİSA-PELİTALAN-1",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 5,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "06:57",
+  "service_end": "20:31",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   120.0,
+   150.0,
+   195.0,
+   105.0,
+   240
   ],
   "directions": {
    "G": [
@@ -747960,10 +749286,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -750243,7 +751568,42 @@
    ],
    "stop_share": 0.89,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45214",
+   "weekday_departures": 12,
+   "used_departures": 12,
+   "outside_model_day": 0,
+   "first_departure": "06:57",
+   "last_departure": "20:30",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 6,
+   "published_departures_per_direction": 6.0,
+   "paired_within_2min_share": 0.17,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "215",
@@ -750506,7 +751866,7 @@
    "G": [],
    "D": []
   },
-  "active": true,
+  "active": false,
   "custom": false,
   "source": "manulas",
   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45216",
@@ -750552,8 +751912,10 @@
     "turgutlu"
    ],
    "stop_share": 1.0,
-   "in_scope": true
-  }
+   "in_scope": false,
+   "excluded": "Kullanıcı kararı 2026-10-16: TEST HATTI, gerçek hat değil"
+  },
+  "active_original": true
  },
  {
   "id": "217",
@@ -762925,17 +764287,17 @@
   "id": "221",
   "name": "MANİSA - GÜRLE (Yunusemre)",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:00",
+  "service_end": "17:31",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   240,
+   195.0,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -766114,10 +767476,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -767733,7 +769094,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45221",
+   "weekday_departures": 6,
+   "used_departures": 6,
+   "outside_model_day": 0,
+   "first_departure": "07:00",
+   "last_departure": "17:30",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 4,
+   "published_departures_per_direction": 3.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "222",
@@ -794291,17 +795687,17 @@
   "id": "253",
   "name": "MANİSA-SARINASUHLAR",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 2,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:35",
+  "service_end": "16:51",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   150.0,
+   240,
+   210.0,
+   240
   ],
   "directions": {
    "G": [
@@ -794366,10 +795762,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -794448,7 +795843,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45253",
+   "weekday_departures": 4,
+   "used_departures": 4,
+   "outside_model_day": 0,
+   "first_departure": "07:35",
+   "last_departure": "16:50",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 3,
+   "published_departures_per_direction": 2.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "254",
@@ -795281,17 +796711,17 @@
   "id": "263",
   "name": "TURGUTLU-ÇIKRIKÇI-DERBENT",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 10,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:10",
+  "service_end": "20:01",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   23.1,
+   23.6,
+   19.1,
+   160.0
   ],
   "directions": {
    "G": [
@@ -797150,10 +798580,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -798125,7 +799554,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45263",
+   "weekday_departures": 71,
+   "used_departures": 71,
+   "outside_model_day": 0,
+   "first_departure": "07:10",
+   "last_departure": "20:00",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 35,
+   "published_departures_per_direction": 35.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "264",
@@ -827360,17 +828824,17 @@
   "id": "300",
   "name": "ŞEHİR HAST. - CİDER YOLU - GÜZELYURT",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 3,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:50",
+  "service_end": "21:31",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   37.5,
+   31.2,
+   60.0,
+   160.0
   ],
   "directions": {
    "G": [
@@ -828777,10 +830241,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_original": {
    "G": [
@@ -829551,23 +831014,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45300",
+   "weekday_departures": 43,
+   "used_departures": 43,
+   "outside_model_day": 0,
+   "first_departure": "07:50",
+   "last_departure": "21:30",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 21,
+   "published_departures_per_direction": 21.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "301",
   "name": "SEHiR H.-8 EYLUL C.-CBU-TOKi2",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 2,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:45",
+  "service_end": "16:46",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   75.0,
+   86.7,
+   210.0,
+   240
   ],
   "directions": {
    "G": [
@@ -831598,10 +833096,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -832681,23 +834178,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45301",
+   "weekday_departures": 15,
+   "used_departures": 15,
+   "outside_model_day": 0,
+   "first_departure": "07:45",
+   "last_departure": "16:45",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 7,
+   "published_departures_per_direction": 7.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "302",
   "name": "ŞEHiR HAST. - CBÜ KAMPÜS",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 4,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "08:20",
+  "service_end": "20:26",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   75.0,
+   78.0,
+   84.0,
+   240
   ],
   "directions": {
    "G": [
@@ -836682,10 +838214,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -838763,23 +840294,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45302",
+   "weekday_departures": 20,
+   "used_departures": 20,
+   "outside_model_day": 0,
+   "first_departure": "08:20",
+   "last_departure": "20:25",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 10,
+   "published_departures_per_direction": 10.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "302-R",
   "name": "ŞEHİR HASTANESİ - ADLİYE- CBÜ HASTANE",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "10:00",
+  "service_end": "14:46",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   240,
+   130.0,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -840978,10 +842544,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -842133,23 +843698,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45302-R",
+   "weekday_departures": 6,
+   "used_departures": 6,
+   "outside_model_day": 0,
+   "first_departure": "10:00",
+   "last_departure": "14:45",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 3,
+   "published_departures_per_direction": 3.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "304",
   "name": "TERMİNAL - GÜZELYURT",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 5,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:34",
+  "service_end": "23:16",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   27.3,
+   20.5,
+   32.3,
+   40.0
   ],
   "directions": {
    "G": [
@@ -843638,10 +845238,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -844447,23 +846046,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45304",
+   "weekday_departures": 74,
+   "used_departures": 74,
+   "outside_model_day": 0,
+   "first_departure": "07:34",
+   "last_departure": "23:15",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 36,
+   "published_departures_per_direction": 37.0,
+   "paired_within_2min_share": 0.43,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "305-A",
   "name": "Ş.HASTANESİ- MALTA- MOSTEM",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:10",
+  "service_end": "16:51",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   150.0,
+   240,
+   210.0,
+   240
   ],
   "directions": {
    "G": [
@@ -850024,10 +851658,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -852869,7 +854502,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45305-A",
+   "weekday_departures": 4,
+   "used_departures": 4,
+   "outside_model_day": 0,
+   "first_departure": "07:10",
+   "last_departure": "16:50",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 3,
+   "published_departures_per_direction": 2.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "305-B",
@@ -856489,17 +858157,17 @@
   "id": "305-C",
   "name": "TERMİNAL - CEMİYET - MOSTEM",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 1,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:40",
+  "service_end": "16:51",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   240,
+   240,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -858636,10 +860304,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -859761,23 +861428,58 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45305-C",
+   "weekday_departures": 2,
+   "used_departures": 2,
+   "outside_model_day": 0,
+   "first_departure": "07:40",
+   "last_departure": "16:50",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 3,
+   "published_departures_per_direction": 1.0,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "306",
   "name": "ŞEHiR HAST. - MİMAR SİNAN - CBÜ KAMPÜS",
   "color": "#1677b8",
-  "fleet": 8,
+  "fleet": 3,
   "capacity": 90,
   "layover_min": 5,
-  "service_start": "06:00",
-  "service_end": "23:30",
+  "service_start": "07:20",
+  "service_end": "15:31",
   "headways": [
-   20,
-   15,
-   20,
-   15,
-   30
+   240,
+   100.0,
+   195.0,
+   240,
+   240
   ],
   "directions": {
    "G": [
@@ -863414,10 +865116,9 @@
   "assumptions": [
    "fleet",
    "capacity",
-   "service_start",
-   "service_end",
-   "headways",
-   "layover_min"
+   "layover_min",
+   "headways_direction_split",
+   "fleet_derived"
   ],
   "directions_source": {
    "G": "unverified",
@@ -865307,7 +867008,42 @@
    ],
    "stop_share": 1.0,
    "in_scope": true
-  }
+  },
+  "schedule": {
+   "source": "manulas_saatler_hafta_ici",
+   "source_url": "https://www.manulas.com.tr/RouteList/Detail/45306",
+   "weekday_departures": 7,
+   "used_departures": 7,
+   "outside_model_day": 0,
+   "first_departure": "07:20",
+   "last_departure": "15:30",
+   "directions_in_list": 2,
+   "model_departures_per_direction": 4,
+   "published_departures_per_direction": 3.5,
+   "paired_within_2min_share": 0.0,
+   "assumption": "Yayımlanan liste iki yönün kalkışlarını birlikte içeriyor sayıldı; yön başına aralık = dönem süresi / (kalkış sayısı / 2)",
+   "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor",
+   "replaced": {
+    "service_start": "06:00",
+    "service_end": "23:30",
+    "headways": [
+     20,
+     15,
+     20,
+     15,
+     30
+    ],
+    "fleet": 8
+   }
+  },
+  "assumptions_before_schedule": [
+   "fleet",
+   "capacity",
+   "service_start",
+   "service_end",
+   "headways",
+   "layover_min"
+  ]
  },
  {
   "id": "307",
