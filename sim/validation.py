@@ -29,6 +29,19 @@ def validate(lines, stops, params=None):
         for ids in directions.values():
             if not isinstance(ids, list) or len(ids) > 2000 or any(not isinstance(sid, str) or sid not in stops for sid in ids):
                 raise ValueError("Hat–durak referansı geçersiz; mevcut durak kimliklerini kullanın")
+        table = line.get("timetable")
+        if table is not None:
+            if not isinstance(table, dict) or not isinstance(table.get("basis_headways"), list):
+                raise ValueError("Sefer çizelgesi nesne olmalı")
+            for key in ("weekday", "weekend"):
+                day = table.get(key) or {}
+                if not isinstance(day, dict) or any(k not in ("G", "D") for k in day):
+                    raise ValueError("Sefer çizelgesi yönleri G ve D olmalı")
+                for times in day.values():
+                    if not isinstance(times, list) or len(times) > 2000:
+                        raise ValueError("Kalkış listesi geçersiz")
+                    for t in times:
+                        number(t, "Kalkış dakikası", 0, 1440)
         shape = line.get("geometry") or {}
         if not isinstance(shape, dict):
             raise ValueError("Geometri yön nesnesi olmalı")

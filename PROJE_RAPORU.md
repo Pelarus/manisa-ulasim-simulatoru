@@ -61,6 +61,8 @@ Kullanıcı kararları (2026-10-16, `APPLY_DECISIONS` in `scripts/fix_directions
 
 Ek kararlar (2026-10-16): 216 TEST HATTI kapsam dışı (80 aktif hat). Talep `demand_model.scope_districts = ["merkez", "turgutlu"]` ile yalnızca kapsam ilçelerindeki duraklarda üretiliyor. 51 hatta hizmet saatleri, sefer aralıkları ve filo MANULAŞ hafta içi kalkışlarından türetildi (`scripts/import_schedules.py`); 29 hatta (Turgutlu 155–160 dahil) kaynakta gerçek saat yok, varsayımlar sürüyor.
 
+Günlük yolculuk varsayılanı 40 000'den 73 000'e çıkarıldı (aralık 57 000–105 000): 155 No'lu kooperatifin 2022'de açıkladığı 14,5 milyon yıllık yolcu, MANULAŞ kalkış sayılarıyla kapsam hatlarına ölçeklendi; kişi başı 0,12 yolculuk (`daily_trips_estimate`). Motor artık yayımlanan kalkış saatlerini kullanabiliyor (`network.timetable_times`); Turgutlu hatları için güvenilir saat kaynağı bulunamadı, saatleri tahmini.
+
 ## Simülasyon yaklaşımı ve varsayımlar
 
 Varsayılan senaryoda günlük talep 40.000 yolculuk, yürüme/aktarma yarıçapları 400 m, en uzun bekleme 60 dk, rastgelelik tohumu 42 ve örnekleme aralığı 5 dk. Yolculuk üretimi 06:00–23:30 saatlik dağılımına, durak üretim/çekim ağırlıklarına ve mesafeyle azalan bir varış çekim modeline dayanıyor. Hat seyahat süreleri kuş uçuşu durak mesafesinden, dönemsel sabit hız ve 1,35 çarpanından türetiliyor; canlı trafik, gerçek yol ağı, kavşak gecikmesi veya gerçek zamanlı araç konumu kullanılmıyor.

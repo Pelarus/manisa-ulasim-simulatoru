@@ -18,8 +18,12 @@ What the source gives and what is derived (both recorded on each line under "sch
 - fleet: MANULAŞ does not publish fleet sizes. fleet = ceil(max over periods of model cycle time
   / headway), i.e. the buses needed to run that headway on the model's own cycle time.
   This is a derived value, still listed in "assumptions".
-Only weekday times feed the simulation (the engine has one headway set per line); Saturday and
-Sunday lists are kept in the raw file.
+- timetable: the published lists themselves (weekday; weekend = Saturday), split alternately
+  between G and D. sim/network.timetable_times() lets the engine run these exact departures
+  while the line's headways equal timetable.basis_headways and no headway scenario is applied.
+- Lines without published times get estimated headways: median departure count and service hours
+  of scheduled lines in the same G-length tercile, evenly spaced (schedule.source =
+  "estimated_from_similar_lines"); no timetable.
 """
 
 import argparse
@@ -38,6 +42,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from sim import network
+from sim.geo import haversine
 
 DATA = os.path.join(ROOT, "data")
 RAW = os.path.join(DATA, "manulas_schedules.json")
@@ -111,6 +116,50 @@ def derive(line, deps, stops):
             "fleet_method": "ceil(max(model çevrim süresi / aralık)); MANULAŞ filo yayımlamıyor"}
 
 
+def split(times, line):
+    """Alternate the combined list between directions (assumption: both termini interleaved)."""
+    used = [t for t in times if MODEL_START <= t <= MODEL_END - 1]
+    if len(line["directions"].get("D") or []) < 2:
+        return {"G": used}
+    return {"G": used[0::2], "D": used[1::2]}
+
+
+def g_length_km(line, stops):
+    pts = [(stops[s]["lat"], stops[s]["lon"]) for s in line["directions"]["G"]]
+    return sum(haversine(*a, *b) for a, b in zip(pts, pts[1:])) / 1000
+
+
+def median(values):
+    v = sorted(values)
+    return v[len(v) // 2] if len(v) % 2 else (v[len(v) // 2 - 1] + v[len(v) // 2]) / 2
+
+
+def estimate(line, scheduled, stops):
+    """Lines without published times: departures and service hours = medians of scheduled lines of
+    similar G length (same tercile), spread evenly. A derived estimate, labelled as such."""
+    lengths = sorted(g_length_km(l, stops) for l in scheduled)
+    cuts = [lengths[len(lengths) // 3], lengths[2 * len(lengths) // 3]]
+    group = lambda km: 0 if km < cuts[0] else 1 if km < cuts[1] else 2
+    mine = group(g_length_km(line, stops))
+    peers = [l for l in scheduled if group(g_length_km(l, stops)) == mine]
+    count = max(2, round(median([l["schedule"]["used_departures"] for l in peers])))
+    first = network.minute_of(median_hhmm([l["service_start"] for l in peers]))
+    last = network.minute_of(median_hhmm([l["service_end"] for l in peers])) - 1
+    step = (last - first) / (count - 1)
+    info = derive(line, [round(first + i * step) for i in range(count)], stops)
+    info.update(source="estimated_from_similar_lines", source_url=None,
+                peers=[l["id"] for l in peers], length_group_km=[round(c, 1) for c in cuts],
+                assumption="MANULAŞ'ta saat yok; benzer uzunluktaki saatli hatların medyan kalkış sayısı "
+                           "({}) ve medyan hizmet saatleri, eşit aralıklı".format(count))
+    for key in ("first_departure", "last_departure", "paired_within_2min_share"):
+        info.pop(key)
+    return info
+
+
+def median_hhmm(values):
+    return network.hhmm_of(round(median([network.minute_of(v) for v in values])))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true", help="reuse data/manulas_schedules.json")
@@ -135,7 +184,8 @@ def main():
             json.dump(raw, fh, ensure_ascii=False, indent=1)
             fh.write("\n")
 
-    report = {"applied": [], "no_weekday_times": [], "fetch_errors": []}
+    report = {"applied": [], "estimated": [], "fetch_errors": []}
+    missing = []
     for line in lines:
         entry = raw["lines"].get(line["id"], {})
         if entry.get("error"):
@@ -144,20 +194,35 @@ def main():
         if "schedule" in line:
             line.update(line["schedule"].pop("replaced"))
             line.pop("schedule")
+            line.pop("timetable", None)
             line["assumptions"] = line.pop("assumptions_before_schedule")
         if not line.get("active"):
             continue
         before = {k: line[k] for k in ("service_start", "service_end", "headways", "fleet")}
         info = derive(line, minutes(entry.get("weekday") or []), stops)
         if not info:
-            report["no_weekday_times"].append(line["id"])
+            missing.append((line, before))
             continue
+        line["timetable"] = {"basis_headways": list(line["headways"]),
+                             "weekday": split(minutes(entry["weekday"]), line),
+                             "weekend": split(minutes(entry.get("saturday") or []), line),
+                             "source": line["source_url"],
+                             "assumption": "Yön ayrımsız liste sırayla G ve D'ye dağıtıldı; hafta sonu = cumartesi listesi"}
         info["replaced"] = before
         line["schedule"] = info
         line["assumptions_before_schedule"] = line["assumptions"]
         line["assumptions"] = [a for a in line["assumptions"] if a not in ("service_start", "service_end", "headways")]
         line["assumptions"] += ["headways_direction_split", "fleet_derived"]
         report["applied"].append(line["id"])
+
+    scheduled = [l for l in lines if l.get("timetable")]
+    for line, before in missing:
+        info = estimate(line, scheduled, stops)
+        info["replaced"] = before
+        line["schedule"] = info
+        line["assumptions_before_schedule"] = line["assumptions"]
+        line["assumptions"] = line["assumptions"] + ["headways_estimated", "fleet_derived"]
+        report["estimated"].append(line["id"])
 
     with open(os.path.join(DATA, "lines.json"), "w", encoding="utf-8") as fh:
         json.dump(lines, fh, ensure_ascii=False, indent=1)

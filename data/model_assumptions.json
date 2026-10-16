@@ -4,7 +4,7 @@
   "note": "Tüm katsayılar düzenlenebilir senaryo varsayımıdır; ölçülmüş yolculuk ya da doğruluk oranı değildir.",
   "defaults": {
     "demand_scale": 1.0,
-    "daily_trips": 40000,
+    "daily_trips": 73000,
     "transfer_radius_m": 400,
     "walk_radius_m": 400,
     "max_wait_min": 60,
@@ -390,5 +390,51 @@
       "turgutlu"
     ],
     "scope_note": "Kullanıcı kararı 2026-10-16: çalışma Şehzadeler, Yunusemre (merkez) ve Turgutlu ile sınırlı; diğer ilçelerin durakları talep üretmez."
+  },
+  "daily_trips_estimate": {
+    "date": "2026-10-16",
+    "value": 73000,
+    "range": [
+      57000,
+      105000
+    ],
+    "previous_default": 40000,
+    "status": "estimate",
+    "scope": "Şehzadeler + Yunusemre (merkez) + Turgutlu, hafta içi okul dönemi, bağlantılı yolculuk (aktarma tek yolculuk)",
+    "method": [
+      "155 No'lu Manisa Kooperatifi 2022'de 14,5 milyon yolcu taşıdığını açıkladı (2,3 milyonu ücretsiz).",
+      "OSM işletmeci etiketlerine göre bu kooperatif 1-14 numaralı hatları işletiyor.",
+      "Yıllık / 300 hafta içi eşdeğer gün (cumartesi 0,7, pazar 0,4, bayram düşümü; varsayım) = 48 333 biniş/gün; MANULAŞ hafta içi kalkışlarıyla (tahmini olanlar dahil 1 439) sefer başına 33,6 biniş.",
+      "Diğer kapsam hatlarının 2 327 kalkışında sefer başına yük kooperatif hatlarının yarısı varsayıldı (aralık: çeyrek - tam).",
+      "Biniş / 1,2 aktarma katsayısı (varsayım) = yolculuk. Merkezi: 87 413 biniş, 72 844 yolculuk.",
+      "Sağlama: 616 339 nüfus (Şehzadeler 167 227 / 2022, Yunusemre 270 726 / 2023, Turgutlu 178 386 / 2024) için kişi başı 0,12 otobüs yolculuğu/gün."
+    ],
+    "sources": [
+      {
+        "name": "Habertürk, 31.01.2023: Manisa'da toplu taşıma ve taksiye yüzde 30 zam (Fevzi Açıkel, 155 No'lu Kooperatif)",
+        "url": "https://www.haberturk.com/manisa-da-toplu-tasima-ve-taksiye-yuzde-30-zam-3561201"
+      },
+      {
+        "name": "MANULAŞ hat sayfaları, Saatler sekmesi (data/manulas_schedules.json)",
+        "url": "https://www.manulas.com.tr/RouteList"
+      },
+      {
+        "name": "Şehzadeler nüfusu (TÜİK ADNKS 2022, Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/%C5%9Eehzadeler"
+      },
+      {
+        "name": "Yunusemre nüfusu 2023 (Yunusemre Belediyesi planlama belgesi)",
+        "url": "https://yunusemre.bel.tr/fileserver/uploads/4wz7q8.pdf"
+      },
+      {
+        "name": "Turgutlu nüfusu 2024 (Turgutlu Ticaret ve Sanayi Odası)",
+        "url": "https://www.tutso.org.tr/tr/turgutlu-tanitim/turgutlu-nufus/"
+      }
+    ],
+    "caveats": [
+      "2022 verisi, 2026'ya güncellenmedi",
+      "Hat 1-14 kooperatif eşlemesi OSM etiketine dayanıyor",
+      "Turgutlu hatları için kalkış saatleri tahmini"
+    ]
   }
 }

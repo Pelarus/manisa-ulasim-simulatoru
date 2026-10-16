@@ -44,5 +44,30 @@ class AccountingTests(unittest.TestCase):
         self.assertEqual(r["kpi"]["trips_abandoned"], 1)
 
 
+
+class TimetableTests(unittest.TestCase):
+    def setUp(self):
+        self.line = {"id": "t", "headways": [30] * 5, "service_start": "06:00", "service_end": "23:30",
+                     "directions": {"G": ["A", "B"], "D": ["B", "A"]},
+                     "timetable": {"basis_headways": [30] * 5,
+                                   "weekday": {"G": [400, 300, 450, 1420], "D": [410]},
+                                   "weekend": {"G": [500], "D": []}}}
+
+    def test_published_departures_used_while_headways_unchanged(self):
+        from sim import network
+        self.assertEqual(network.timetable_times(self.line, "G", {}), [400, 450])
+        self.assertEqual(network.timetable_times(self.line, "G", {"day_type": "weekend"}), [500])
+        self.assertIsNone(network.timetable_times(self.line, "G", {"headway_factor": 1.25}))
+        self.line["headways"] = [20] * 5
+        self.assertIsNone(network.timetable_times(self.line, "G", {}))
+
+    def test_engine_plans_timetable_departures(self):
+        stops = {s: {"id": s, "name": s, "lat": 38.6, "lon": 27.4 + i * .01} for i, s in enumerate("AB")}
+        line = {**self.line, "name": "T", "fleet": 2, "capacity": 10, "layover_min": 0}
+        with patch("sim.demand.generate", return_value=([], {})):
+            r = engine.simulate(stops, [line], {"seed": 1})
+        self.assertEqual(r["lines"][0]["departures_planned"], 3)
+
+
 if __name__ == "__main__":
     unittest.main()

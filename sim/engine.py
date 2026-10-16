@@ -120,11 +120,15 @@ def simulate(stops, lines, params=None, progress=None):
             ids = directions.get(di) or []
             if len(ids) < 2:
                 continue
-            sch = []
-            t = s_start
-            while t < s_end:
-                sch.append({"t": t, "made": False, "skipped": False})
-                t += max(1, float(headways[network.period_index(t)]) * float(params.get("headway_factor", 1)))
+            published = network.timetable_times(line, di, params)
+            if published is not None:
+                sch = [{"t": t, "made": False, "skipped": False} for t in published]
+            else:
+                sch = []
+                t = s_start
+                while t < s_end:
+                    sch.append({"t": t, "made": False, "skipped": False})
+                    t += max(1, float(headways[network.period_index(t)]) * float(params.get("headway_factor", 1)))
             rec["dep_planned"] += len(sch)
             scheds[(lid, di)] = sch
             pending[(lid, di)] = []

@@ -61,6 +61,24 @@ def load_lines(path):
         return json.load(f)
 
 
+def timetable_times(line, direction, params=None):
+    """Published departure minutes for one direction, or None to fall back to headway stepping.
+
+    A line's "timetable" (scripts/import_schedules.py) is used only while its headways are still
+    the ones derived from that timetable and no headway scenario factor is applied, so edits from
+    the UI, the optimizer or the headway scenarios keep working through headways."""
+    params = params or {}
+    table = line.get("timetable")
+    if not isinstance(table, dict) or float(params.get("headway_factor", 1)) != 1:
+        return None
+    if list(line.get("headways") or []) != list(table.get("basis_headways") or []):
+        return None
+    day = table.get("weekend" if params.get("day_type") == "weekend" else "weekday")
+    if not isinstance(day, dict):
+        return None
+    return sorted(t for t in day.get(direction) or [] if SERVICE_START <= t < SERVICE_END)
+
+
 def cycle_time(line, stops, period_idx, params=None):
     params = params or {}
     m0 = PERIOD_START_MIN[period_idx]
