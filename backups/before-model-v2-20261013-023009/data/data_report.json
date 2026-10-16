@@ -1,0 +1,1562 @@
+{
+  "master_total": 3707,
+  "master_in_scope": 1540,
+  "montaj": {
+    "Şehzadeler": {
+      "rows": 135,
+      "parsed": 135,
+      "matched_master": 106,
+      "added_new": 28
+    },
+    "Yunusemre": {
+      "rows": 190,
+      "parsed": 190,
+      "matched_master": 140,
+      "added_new": 49
+    }
+  },
+  "guzergah": {
+    "Şehzadeler": {
+      "points": 251,
+      "matched": 223,
+      "added_new": 28
+    },
+    "Yunusemre": {
+      "points": 439,
+      "matched": 404,
+      "added_new": 35
+    }
+  },
+  "lines": {
+    "count": 16,
+    "route_points": 631,
+    "snapped": 495,
+    "created": 42,
+    "skipped": [
+      "h74-48-1"
+    ]
+  },
+  "stops_total": 1797,
+  "new_stops": [
+    {
+      "id": "H_1G_2",
+      "name": "TERMİNAL MANİSA (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_1G_38",
+      "name": "ZORPET (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_2D_25",
+      "name": "MEGA KONUTLAR (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_2D_50",
+      "name": "DİYALİZ MERKEZİ (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_2G_2",
+      "name": "DİYALİZ MERKEZİ (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_112G_26",
+      "name": "ZIRAAT CADDESI (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_112D_32",
+      "name": "FUAR ALANI (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_3G_1",
+      "name": "MERKEZ EFENDİ OKUL DURAĞI (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_3G_3",
+      "name": "SPIL MAHALLESI 3 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_3G_33",
+      "name": "75.YIL BULVARI 2 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_3D_45",
+      "name": "SPIL MAHALLESI 3 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_4G_39",
+      "name": "4441.SOKAK 1 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_6G_42",
+      "name": "VALI AZIZBEY CADDESI 2 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_6D_5",
+      "name": "VALI AZIZBEY CADDESI 2 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_8D_41",
+      "name": "MURAT CADDESI (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_9D_2",
+      "name": "6281 SOKAK (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_10G_29",
+      "name": "IKTISAT FAKULTESI KARŞISI (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_11G_32",
+      "name": "5774 SOKAK - CEREN KULUP (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_13G_4",
+      "name": "İSMAİL SARIGOZOĞLU CADDESİ-2 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_13G_7",
+      "name": "İSMAİL SARIGOZOĞLU CADDESİ-1 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_13G_8",
+      "name": "KAYAPINAR 2 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_13D_5",
+      "name": "MOSB 7 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_52",
+      "name": "MEHMET AKIF ERSOY CADDESI 1 (OSB) (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_54",
+      "name": "GÜMRÜK MÜDÜRLÜĞÜ (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_56",
+      "name": "ORGANİZE SANAYİ POLİS MERKEZİ (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_57",
+      "name": "MONDİ KAĞIT (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_58",
+      "name": "VİESSMAN (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_59",
+      "name": "VİESSMAN (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_60",
+      "name": "METİN ERSAN CD. (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_61",
+      "name": "METİN ERSAN CD. (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_63",
+      "name": "AKGEDİK (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_64",
+      "name": "AKGEDİK KARŞISI (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_70",
+      "name": "AKGEDİK 2.ETAP TOKİ KONUTLARI ÇIKIŞ (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14G_72",
+      "name": "AKGEDİK SANAYİ YOLU (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14D_10",
+      "name": "AKGEDİK KARŞISI (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14D_11",
+      "name": "AKGEDİK KÖY YOLU 1 (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14D_13",
+      "name": "METİN ERSAN CD. (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14D_14",
+      "name": "METİN ERSAN CD. (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14D_16",
+      "name": "VİESSMAN (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14D_17",
+      "name": "VİESSMAN (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14D_24",
+      "name": "DİYALİZ MERKEZİ (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "H_14D_25",
+      "name": "DİYALİZ MERKEZİ (hat noktası)",
+      "source": "hat"
+    },
+    {
+      "id": "M_S_2",
+      "name": "S.İğdecik 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_7",
+      "name": "Yukarıçobanisa  - Çocuk Parkı",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_9",
+      "name": "Sancaklı Kayadibi",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_11",
+      "name": "Sancaklıuzunçınar 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_12",
+      "name": "Sancaklıuzunçınar 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_14",
+      "name": "Sancaklıbozköy2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_17",
+      "name": "Karaoğlanlı 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_26",
+      "name": "Aşağıçobanisa7",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_33",
+      "name": "Karayenice2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_35",
+      "name": "Kalemli - Cami Önü",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_36",
+      "name": "Kalemli",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_40",
+      "name": "Selimşahlar",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_41",
+      "name": "Selimşahlar 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_50",
+      "name": "Tekeliler",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_51",
+      "name": "Adnan Menderes - Mermerciler sitesi önü",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_70",
+      "name": "Selimşahlar 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_71",
+      "name": "Selimşahlar 3",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_72",
+      "name": "Selimşahlar 4",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_80",
+      "name": "Çavuşoğlu2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_81",
+      "name": "Karayenice1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_82",
+      "name": "Kağan1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_84",
+      "name": "Gökbel1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_88",
+      "name": "Tilkisüleymaniye",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_89",
+      "name": "Belenyenice  - Mezarlık Karşısı",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_93",
+      "name": "Çınarlıkuyu2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_96",
+      "name": "Sarma1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_103",
+      "name": "Sarıalan",
+      "source": "montaj"
+    },
+    {
+      "id": "M_S_120",
+      "name": "2. Anafartalar  - İstanbul Asfaltı Üzeri",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_4",
+      "name": "Şamar 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_6",
+      "name": "Üçpınar 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_7",
+      "name": "Üçpınar 3",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_12",
+      "name": "Seyitli 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_13",
+      "name": "İlyasçılar - Piknik Alanı",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_14",
+      "name": "İlyasçılar1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_16",
+      "name": "Maldan 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_17",
+      "name": "Koruköy 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_18",
+      "name": "Koruköy 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_19",
+      "name": "Avdal",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_22",
+      "name": "Yayla 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_23",
+      "name": "Yayla 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_24",
+      "name": "Kışla 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_26",
+      "name": "Dazyurt 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_31",
+      "name": "Yukarı Emlakdere",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_35",
+      "name": "Otmanlar 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_43",
+      "name": "Sarınasuhlar 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_44",
+      "name": "Sarınasuhlar 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_57",
+      "name": "Mareşal Fevzi Çakmak 3",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_66",
+      "name": "Güzelyurt - 5774 Sokak ",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_69",
+      "name": "Muradiye  - CBÜ KAMPÜS Yunusemre Yurt Müdürlüğü Karşısı",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_82",
+      "name": "Hafsa Sultan - Mimar Sinan Blv. Durağı",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_87",
+      "name": "Atatürk  - Vakıfbank Türk Birliği Okulu önü",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_88",
+      "name": "Akgedik 4 - TOKİ",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_89",
+      "name": "Akgedik 5 - TOKİ",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_115",
+      "name": "75.Yıl  - Vali Aziz Bey Cd.1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_120",
+      "name": "75.Yıl ",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_130",
+      "name": "Çamlıca 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_131",
+      "name": "Çamlıca 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_132",
+      "name": "Çamlıca 3",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_134",
+      "name": "Karakılınçlı 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_136",
+      "name": "Davutlar 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_143",
+      "name": "Pelitalan 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_148",
+      "name": "Ortaköy -  (Yunuspark)",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_150",
+      "name": "Maldan 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_151",
+      "name": "Maldan 3 - Düğün Salonu",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_152",
+      "name": "Yuntdağköseler 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_153",
+      "name": "Yuntdağköseler 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_155",
+      "name": "Yuntdağyenice 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_156",
+      "name": "Sarıahmetli 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_157",
+      "name": "Sarıahmetli 2",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_160",
+      "name": "Yayla",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_162",
+      "name": "Kayapınar - Yukarıkayapınar",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_163",
+      "name": "Güzelyurt 8 - Müftü Alim Efendi Cad.",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_167",
+      "name": "Güzelyurt 9 - İngolsdt Blv.1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_170",
+      "name": "Örencik 1",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_182",
+      "name": "Güzelyurt 10 - BİRLİK CAMİİ ÖNÜ",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_183",
+      "name": "Muradiye  - CBÜ Öğrenci Yurtları İçi        CBÜ (2 Adet)",
+      "source": "montaj"
+    },
+    {
+      "id": "M_Y_189",
+      "name": "Muradiye  - 41 Sokak Üzeri",
+      "source": "montaj"
+    },
+    {
+      "id": "G_S_d1",
+      "name": "Güzergah durağı d1 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d8",
+      "name": "Güzergah durağı d8 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d10",
+      "name": "Güzergah durağı d10 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d13",
+      "name": "Güzergah durağı d13 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d16",
+      "name": "Güzergah durağı d16 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d111",
+      "name": "Güzergah durağı d111 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d112",
+      "name": "Güzergah durağı d112 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d113",
+      "name": "Güzergah durağı d113 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d122",
+      "name": "Güzergah durağı d122 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d131",
+      "name": "Güzergah durağı d131 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d170",
+      "name": "Güzergah durağı d170 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d172",
+      "name": "Güzergah durağı d172 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d174",
+      "name": "Güzergah durağı d174 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d239",
+      "name": "Güzergah durağı d239 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d244",
+      "name": "Güzergah durağı d244 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d247",
+      "name": "Güzergah durağı d247 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d296",
+      "name": "Güzergah durağı d296 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d297",
+      "name": "Güzergah durağı d297 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d370",
+      "name": "Güzergah durağı d370 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d417",
+      "name": "Güzergah durağı d417 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d421",
+      "name": "Güzergah durağı d421 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d441",
+      "name": "Güzergah durağı d441 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d442",
+      "name": "Güzergah durağı d442 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d488",
+      "name": "Güzergah durağı d488 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d489",
+      "name": "Güzergah durağı d489 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d652",
+      "name": "Güzergah durağı d652 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d661",
+      "name": "Güzergah durağı d661 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_S_d662",
+      "name": "Güzergah durağı d662 (Şehzadeler)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d24",
+      "name": "Güzergah durağı d24 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d25",
+      "name": "Güzergah durağı d25 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d26",
+      "name": "Güzergah durağı d26 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d32",
+      "name": "Güzergah durağı d32 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d47",
+      "name": "Güzergah durağı d47 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d59",
+      "name": "Güzergah durağı d59 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d66",
+      "name": "Güzergah durağı d66 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d96",
+      "name": "Güzergah durağı d96 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d103",
+      "name": "Güzergah durağı d103 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d110",
+      "name": "Güzergah durağı d110 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d137",
+      "name": "Güzergah durağı d137 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d152",
+      "name": "Güzergah durağı d152 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d175",
+      "name": "Güzergah durağı d175 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d181",
+      "name": "Güzergah durağı d181 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d183",
+      "name": "Güzergah durağı d183 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d193",
+      "name": "Güzergah durağı d193 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d258",
+      "name": "Güzergah durağı d258 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d259",
+      "name": "Güzergah durağı d259 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d260",
+      "name": "Güzergah durağı d260 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d311",
+      "name": "Güzergah durağı d311 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d312",
+      "name": "Güzergah durağı d312 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d336",
+      "name": "Güzergah durağı d336 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d337",
+      "name": "Güzergah durağı d337 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d359",
+      "name": "Güzergah durağı d359 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d389",
+      "name": "Güzergah durağı d389 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d390",
+      "name": "Güzergah durağı d390 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d436",
+      "name": "Güzergah durağı d436 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d461",
+      "name": "Güzergah durağı d461 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d470",
+      "name": "Güzergah durağı d470 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d617",
+      "name": "Güzergah durağı d617 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d625",
+      "name": "Güzergah durağı d625 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d628",
+      "name": "Güzergah durağı d628 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d642",
+      "name": "Güzergah durağı d642 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d643",
+      "name": "Güzergah durağı d643 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "G_Y_d678",
+      "name": "Güzergah durağı d678 (Yunusemre)",
+      "source": "guzergah"
+    },
+    {
+      "id": "osm:n:12400700851",
+      "name": "Terminal Manisa",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12398896289",
+      "name": "Yeni Hal Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12398896290",
+      "name": "TÜV Türk Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12398896291",
+      "name": "Fuar Alanı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12398896292",
+      "name": "Sümerpark",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12398896293",
+      "name": "Stadyum Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403533434",
+      "name": "Eski Garaj Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400773022",
+      "name": "Kanuni Köprülü",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400773023",
+      "name": "Şoförler Cemiyeti Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400773024",
+      "name": "İtfaiye Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400773025",
+      "name": "Mega Konutlar",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12399023953",
+      "name": "5M Migros",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403533435",
+      "name": "Cemal Ergün Yaya Üst Geçit",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403533436",
+      "name": "Adliye",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400853359",
+      "name": "Bahri Sarıtepe Caddesi 1",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400853360",
+      "name": "Bahri Sarıtepe Caddesi 2",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400853361",
+      "name": "Esnaf Sanatkarlar Durağı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400853363",
+      "name": "Bahri Sarıtepe Caddesi 3",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400853365",
+      "name": "23 Nisan Ulusal Egemenlik İÖO",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400853366",
+      "name": "TOKİ 1 Konutları",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400853367",
+      "name": "İMKB Meslek Lisesi Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575427",
+      "name": "İngoldstat Bulvarı 3",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575428",
+      "name": "Menemen Caddesi-2",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575430",
+      "name": "TOKİ 2 Karşı Durağı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575432",
+      "name": "Yapınet Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575434",
+      "name": "Bahçeşehir Koleji Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575436",
+      "name": "Menemen Caddesi 4",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575438",
+      "name": "Muradiye Yaya Üst Geçit Karşı Durağı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575440",
+      "name": "Muradiye Benzinlik Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:5967153833",
+      "name": "Yunusemre Erkek Yurdu",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575443",
+      "name": "Yunusemre Şantiye",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575445",
+      "name": "Kampüs Bulvarı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363781",
+      "name": "C.B.Ü Kampüs Spor Salonu",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363783",
+      "name": "Hazırlık Okulu",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363786",
+      "name": "KYK Müdürlüğü",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363790",
+      "name": "TOKİ 1",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363792",
+      "name": "TOKİ 2",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363794",
+      "name": "Mühendislik Fakültesi K.",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363796",
+      "name": "İktisadi İlimler Fakültesi",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12408018872",
+      "name": "CBÜ Kampüs İşaretsiz Son Durak",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363795",
+      "name": "Teknik Bilimler MYO",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12409023810",
+      "name": "Lisansüstü Enstitüsü",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363793",
+      "name": "TOKİ K.",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363791",
+      "name": "Fen Edebiyat Fakültesi A.",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363787",
+      "name": "KYK Müdürlüğü K.",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405583996",
+      "name": "Teknokent",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363784",
+      "name": "İşletme Fakültesi",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405363782",
+      "name": "Öğrenci Merkezi",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405583997",
+      "name": "Kampüs Bulvarı 1",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575446",
+      "name": "Kampüs Bulvarı 2",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575444",
+      "name": "Yunusemre Şantiye Önü",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:5967153859",
+      "name": "Yunusemre Erkek Yurdu",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575441",
+      "name": "Muradiye Benzinlik Önü",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575439",
+      "name": "Muradiye Yaya Üst Geçit Durağı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575437",
+      "name": "Menemen Caddesi 3",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575435",
+      "name": "Bahçeşehir Koleji",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575433",
+      "name": "Yapınet",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12403575431",
+      "name": "TOKİ 2",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405583998",
+      "name": "Göçmenevleri Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405583999",
+      "name": "Sürmene Caddesi",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405584000",
+      "name": "ODTÜ Ülkem Koleji",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400853369",
+      "name": "Kentpark 4 Nolu Kapı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405596301",
+      "name": "İMKB Meslek Lisesi",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405596302",
+      "name": "TOKİ 1 Konutları Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405596303",
+      "name": "23 Nisan Ulusal Egemenlik İÖO Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405596305",
+      "name": "Bahri Sarıtepe Caddesi 4",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400853362",
+      "name": "Esnaf Sanatkarlar Durağı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405596306",
+      "name": "Bahri Sarıtepe Caddesi 5",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405596307",
+      "name": "Bahri Sarıtepe Caddesi 6",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405596308",
+      "name": "Bozköy Giriş",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12405596311",
+      "name": "Şoförler Cemiyeti",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400279174",
+      "name": "Stadyum",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400279175",
+      "name": "Sümerpark Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400279176",
+      "name": "Fuar Alanı Karşısı",
+      "source": "osm"
+    },
+    {
+      "id": "osm:n:12400279177",
+      "name": "Yeni Hal",
+      "source": "osm"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Duraklar (duraklar.xlsx)",
+      "url": "https://acikveri.manisa.bel.tr/dataset/duraklar"
+    },
+    {
+      "name": "2025 Yılı Merkez İlçeler Durak Yerleri (merkez_2025.kml)",
+      "url": "https://acikveri.manisa.bel.tr/dataset/2025-yili-merkez-ilceler-durak-yerleri"
+    },
+    {
+      "name": "Şehzadeler Montajı Yapılan Durakların Listesi",
+      "url": "https://acikveri.manisa.bel.tr/dataset/sehzadeler-montaji-yapilan-duraklarin-listesi"
+    },
+    {
+      "name": "Yunusemre Montajı Yapılan Durakların Listesi",
+      "url": "https://acikveri.manisa.bel.tr/dataset/yunusemre-montaji-yapilan-duraklarin-listesi"
+    },
+    {
+      "name": "Şehzadeler Güzergah Bazında Duraklar",
+      "url": "https://acikveri.manisa.bel.tr/dataset/sehzadeler-guzergah-bazinda-duraklar"
+    },
+    {
+      "name": "Yunusemre Güzergah Bazında Duraklar",
+      "url": "https://acikveri.manisa.bel.tr/dataset/yunusemre-guzergah-bazinda-duraklar"
+    },
+    {
+      "name": "OpenStreetMap 21 rota ilişkileri",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "fabricated": [
+    "Yolcu talebi (saatlik profil + çekim modeli)",
+    "Filo büyüklükleri",
+    "Sefer aralıkları",
+    "Hat isimleri (uç durak adlarından)",
+    "Seyahat hızları"
+  ],
+  "osm_line_21": {
+    "source_files": [
+      "data/raw/osm/map_1.osm",
+      "data/raw/osm/map_2.osm",
+      "data/raw/osm/map_3.osm",
+      "data/raw/osm/map_4.osm",
+      "data/raw/osm/map_5.osm",
+      "data/raw/osm/map_6.osm",
+      "data/raw/osm/map_7.osm"
+    ],
+    "relation_ids": {
+      "G": "15757217",
+      "D": "18387030"
+    },
+    "platforms_per_direction": {
+      "G": 47,
+      "D": 47
+    },
+    "road_ways_per_direction": {
+      "G": 102,
+      "D": 115
+    },
+    "new_stops": 75,
+    "matched_stop_codes": 17,
+    "note": "OSM güzergâhı esas alındı; filo, sefer aralıkları ve uygulamadaki ortak hizmet saatleri simülasyon varsayımıdır."
+  },
+  "manulas": {
+    "source": "https://www.manulas.com.tr/RouteList?pageSize=50&page=1",
+    "imported_at": "2026-10-12T22:51:23.469Z",
+    "route_count": 309,
+    "stop_count": 2357,
+    "routes_without_shape": [
+      "84",
+      "98",
+      "99",
+      "101",
+      "103",
+      "105",
+      "109",
+      "111",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "123",
+      "124",
+      "125",
+      "126",
+      "127",
+      "128",
+      "129",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "138",
+      "139",
+      "140",
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "147",
+      "148",
+      "149",
+      "150",
+      "151",
+      "152",
+      "153",
+      "155",
+      "156",
+      "157",
+      "158",
+      "159",
+      "162",
+      "169",
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "177",
+      "180",
+      "181",
+      "182",
+      "183",
+      "184",
+      "186",
+      "187",
+      "188",
+      "189",
+      "190",
+      "192",
+      "193",
+      "194",
+      "195",
+      "197",
+      "198",
+      "200",
+      "201",
+      "202",
+      "203",
+      "204",
+      "205",
+      "206",
+      "207",
+      "215",
+      "216",
+      "217",
+      "224",
+      "225",
+      "226",
+      "227",
+      "228",
+      "229",
+      "231",
+      "232",
+      "233",
+      "234",
+      "235",
+      "236",
+      "237",
+      "238",
+      "239",
+      "240",
+      "241",
+      "242",
+      "243",
+      "244",
+      "245",
+      "246",
+      "247",
+      "248",
+      "251",
+      "253",
+      "254",
+      "255",
+      "256",
+      "257",
+      "258",
+      "260",
+      "261",
+      "262",
+      "264",
+      "265",
+      "266",
+      "267",
+      "268",
+      "269",
+      "270",
+      "271",
+      "272",
+      "273",
+      "275",
+      "276",
+      "277",
+      "278",
+      "280",
+      "281",
+      "282",
+      "283",
+      "284",
+      "285",
+      "286",
+      "287",
+      "288",
+      "289",
+      "291",
+      "293",
+      "294",
+      "298",
+      "299",
+      "307",
+      "320",
+      "399"
+    ],
+    "routes_without_enough_stops": [
+      "153",
+      "217",
+      "238",
+      "248",
+      "255",
+      "269",
+      "276",
+      "277",
+      "299",
+      "399"
+    ],
+    "note": "Route and stop data are from MANULAŞ. Fleet, capacity, service hours and headways are simulation assumptions."
+  }
+}

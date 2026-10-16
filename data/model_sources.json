@@ -1,0 +1,61 @@
+{
+  "reviewed_on": "2026-10-13",
+  "schema_version": 2,
+  "classification": {
+    "real": "MANULAŞ hat adları, sıralı durakları, yayımlanan yol çizgileri; OSM harita nesneleri. İşletme gözlemi değildir.",
+    "derived": "OSM nesne merkezlerinin durak çevresinde sayımı, sıralı yol izdüşüm mesafeleri.",
+    "assumption": "Talep payları ve ağırlıkları, eksik nüfus/çevre verisi, yakın ilçe merkezi sınıflaması, saatlik profiller, hız, bekleme, filo, kapasite ve sefer aralıkları."
+  },
+  "sources": [
+    {
+      "name": "MANULAŞ hat detayları",
+      "url": "https://www.manulas.com.tr/RouteList?pageSize=50&page=1",
+      "date": "2026-10-12T22:51:23.469Z",
+      "scope": "Mevcut 309 hat, 2357 durak; Hat 1 detay sayfası 2026-10-13 tarihinde tekrar kontrol edildi.",
+      "use": "Hat, durak ve geometri kayıtları aynen korunur.",
+      "gaps": "10 hatta iki durak yok; 151 hatta yol çizgisi yok. Tek yayımlanan yön korunur. Sayfada tarifeler var ancak yön/durak/zaman semantiği doğrulanmadan model tarifesi sayılmaz; gerçek sefer gerçekleşmesi yok."
+    },
+    {
+      "name": "Manisa Büyükşehir açık veri portalı",
+      "url": "https://acikveri.manisa.bel.tr/dataset",
+      "date": "2026-10-13 erişim denemesi",
+      "scope": "Durak kaynakları mevcut data/raw dosyalarında; nüfus, okul, hastane katalog aramaları denendi.",
+      "use": "Önceden alınmış ham durak kaynakları korunur; yeni işletme/nüfus verisi alınmadı.",
+      "gaps": "Web zaman aşımı; yerel CKAN API DNS hatası. Kaynak alınma tarihleri geçmiş dosyalarda her zaman kayıtlı değil; erişilememesi veri bulunmadığının kanıtı değildir."
+    },
+    {
+      "name": "TÜİK ADNKS 2025",
+      "url": "https://data.tuik.gov.tr/Bulten/Index?p=Adrese-Dayali-Nufus-Kayit-Sistemi-Sonuclari-2025-53899",
+      "date": "Referans 2025-12-31; araştırma 2026-10-13",
+      "scope": "Resmî il/ilçe/mahalle nüfus istatistikleri",
+      "use": "Kaynak araştırması; modelde nüfus sayısı kullanılmadı. Nüfus alanları null.",
+      "gaps": "Durak erişim alanı ile eşleşen güncel nüfus ve sınır tablosu aktarılmadı. İl nüfusundan rastgele durak nüfusu türetilmez."
+    },
+    {
+      "name": "OpenStreetMap yerel XML kesitleri",
+      "url": "https://www.openstreetmap.org/copyright",
+      "date": "Dosyaların alınma tarihi bilinmiyor; nesne zaman damgaları 2007-12-14–2026-10-10; türetim 2026-10-13",
+      "scope": "data/raw/osm/map_1.osm … map_7.osm; merkez/Muradiye çevresinde 7 kesit",
+      "use": "Konut, okul, üniversite, hastane, sanayi ve ticaret etiketli nesneler; 543 durağa 600 m içinde özellik eşleşti. ODbL, © OpenStreetMap contributors.",
+      "gaps": "İl geneli tam kapsam yok. 0 kayıt, alanda tesis bulunmadığı anlamına gelmez. Nokta/poligon merkezleri kullanılır; alan, öğrenci, çalışan, yatak ve bina kapasitesi bilinmiyor. Aynı tesis farklı OSM nesneleriyle temsil edilebilir."
+    },
+    {
+      "name": "OSM Overpass sorgu belgesi",
+      "url": "https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_API_by_Example",
+      "date": "2026-10-13 araştırma",
+      "scope": "amenity, landuse, building ve shop etiketleri",
+      "use": "Etiket kapsamı araştırması; bu çalışmada yeni il geneli Overpass indirmesi yapılmadı.",
+      "gaps": "OSM gönüllü veridir; güncellik ve kapsam değişir."
+    }
+  ],
+  "limitations": [
+    "Sonuç aralığı yalnızca senaryo aralığıdır; istatistiksel güven aralığı veya ölçülmüş doğruluk değildir.",
+    "Günlük 40000 yolculuk ve merkez/ilçe/ilçeler arası paylar kalibre edilmemiş varsayımdır.",
+    "Merkez Şehzadeler+Yunusemre birleşik bölgedir; diğer ilçeler yaklaşık merkezlerine en yakın durakla sınıflanır, idari sınır değildir.",
+    "Yol eşlemesi 150 m toleransla sıralı izdüşüm kullanır. Eşleşmeyen yönlerde kuş uçuşu × 1.35 yedek yöntemi açıkça raporlanır.",
+    "Yol çizgisi olmayan dönüş için yalnızca boş araç konumlandırma süresi varsayılır; yolculu dönüş hattı oluşturulmaz.",
+    "Harita araç animasyonu duraklar arasında doğrusal gösterimdir; süre hesabı uygun çizgilerde yol mesafesini kullanır.",
+    "Bekleme göstergeleri binenlerin beklemesidir; vazgeçenler ayrı, tamamlanmamış yolculuklar ayrı raporlanır.",
+    "Gözlem etiketleri parametreleri otomatik kalibre etmez; günler kalibrasyon/doğrulama için kilitlenir."
+  ]
+}

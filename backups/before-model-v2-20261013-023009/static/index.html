@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manisa Toplu Taşıma Simülatörü</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="brand-icon">🚌</span>
+      <h1>Manisa Toplu Taşıma Simülatörü</h1>
+    </div>
+    <div class="scenario-badge">
+      <span class="badge-label">Senaryo</span>
+      <span id="scenarioName">-</span>
+    </div>
+  </header>
+
+  <div id="main">
+    <aside id="sidebar">
+      <nav id="tabs">
+        <button class="tab-btn active" data-tab="hatlar">Hatlar</button>
+        <button class="tab-btn" data-tab="hatekle">Hat Ekle</button>
+        <button class="tab-btn" data-tab="sim">Simülasyon</button>
+        <button class="tab-btn" data-tab="opt">Optimizasyon</button>
+        <button class="tab-btn" data-tab="scen">Senaryolar</button>
+        <button class="tab-btn" data-tab="veri">Veri</button>
+      </nav>
+      <div id="tab-content">
+
+        <section id="tab-hatlar" class="tab-pane active">
+          <div class="pane-head">
+            <h2>Hatlar</h2>
+            <div class="btn-row">
+              <button id="btnSelectAll" class="btn btn-sm">Tümünü seç</button>
+              <button id="btnSelectNone" class="btn btn-sm">Hiçbirini seçme</button>
+            </div>
+          </div>
+          <div id="lineList" class="card-list"></div>
+          <div id="lineDetail"></div>
+        </section>
+
+        <section id="tab-hatekle" class="tab-pane">
+          <div class="pane-head"><h2>Hat Ekle / Düzenle</h2></div>
+          <div id="routeEditor"></div>
+        </section>
+
+        <section id="tab-sim" class="tab-pane">
+          <div class="pane-head"><h2>Simülasyon</h2></div>
+          <div id="simFormPanel"></div>
+          <div id="simResults"></div>
+        </section>
+
+        <section id="tab-opt" class="tab-pane">
+          <div class="pane-head"><h2>Optimizasyon</h2></div>
+          <div id="optPanel"></div>
+        </section>
+
+        <section id="tab-scen" class="tab-pane">
+          <div class="pane-head"><h2>Senaryolar</h2></div>
+          <div id="scenPanel"></div>
+        </section>
+
+        <section id="tab-veri" class="tab-pane">
+          <div class="pane-head"><h2>Veri</h2></div>
+          <div id="dataPanel"></div>
+        </section>
+
+      </div>
+    </aside>
+
+    <div id="map-wrap">
+      <div id="map"></div>
+      <div id="legend" class="map-legend hidden"></div>
+      <div id="editorBanner" class="map-banner hidden"></div>
+    </div>
+  </div>
+</div>
+
+<div id="stopDetail" class="side-panel hidden">
+  <div class="side-panel-head">
+    <h3>Durak detayı</h3>
+    <button id="closeStopDetail" class="btn btn-sm">Kapat</button>
+  </div>
+  <div id="stopDetailBody"></div>
+</div>
+
+<div id="toastWrap"></div>
+
+<div id="overlay" class="overlay hidden">
+  <div class="spinner"></div>
+  <div id="overlayMsg" class="overlay-msg">Çalıştırılıyor...</div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

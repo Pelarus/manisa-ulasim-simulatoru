@@ -1,0 +1,114 @@
+[
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\data_report.json",
+    "Hash": "D41636205F2C393691A0A875F5853F5D020961367EB347A4CB4BE15D6A6BB362"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\line_21_route.json",
+    "Hash": "345AB7BBBDFF8E8A5CEEFB1D33544FC803A74C7CBB1D3C02FBA952795F15707F"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\lines.json",
+    "Hash": "F4C156AE296369EB5D1F277A77E64D1FC247B15E5FC32EB6E69F9401F5D374FF"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\manulas_import.json",
+    "Hash": "4BB68462AD72FA55B38416292199608AF9298FB1651BE2D8DEBF6D3848EA57B5"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\stops.json",
+    "Hash": "67354A2C162ACAD94E3000D4B25164C84F91D5A0AC0FBC36073AF7F14D83029C"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\duraklar.xlsx",
+    "Hash": "C49B71FD3E7ABA4E5C8D9F2F021263BAE0A1E09215309E49266D8F3A83CA9771"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\merkez_2025.kml",
+    "Hash": "7C5ED01069D74ECA5C4A4F3C7B329A984A90082012A05A296EB875CA3B4D663D"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\sehzadeler_guzergah.kmz",
+    "Hash": "1E2EA9ACEAFDBA22D5F210FD7B378BE0069F6D87A5C8473792A358CDDAB19C88"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\sehzadeler_montaj_liste.xlsx",
+    "Hash": "9EABD8E8CD62CFFBC387B2B5C900F6F507901E25672E18A6A54052502E90382B"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\sehzadeler_montaj.kmz",
+    "Hash": "1117FA90F3EE1D34E867156F4104E886184D065CCC29924269C54871B49E2E93"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\yunusemre_guzergah.kmz",
+    "Hash": "C0CE1631C09CA5E08D5F5014ADC2E84324959846BEF861367CCCA86015DD78C8"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\yunusemre_montaj_liste.xlsx",
+    "Hash": "FDABDFB764101FDA94A7ABA616703A3CD6E969FF0139039CD9391E261890B5FC"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\yunusemre_montaj.kmz",
+    "Hash": "89C9F66BB7EE5987E3E403789736B16F8F4303C2743781CD2B6643AE33786BFD"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\osm\\map_1.osm",
+    "Hash": "734C2DF3AD35E293CB4F477455754315FBC74E387D372685C327DE226A2C2FB2"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\osm\\map_2.osm",
+    "Hash": "F1DA8F39D71EFAA50D0CD2203564B08D76572CF2029D1768AEDCB60CE034446E"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\osm\\map_3.osm",
+    "Hash": "17AE3AE6FE724FD99695E56FA137395C23A63FBB27036F5AB8C0A971965645C3"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\osm\\map_4.osm",
+    "Hash": "AA7822E2FF176D2617AF953A2CFDD35087B429A40B336ED69EBF609E7DD70A5A"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\osm\\map_5.osm",
+    "Hash": "24F5829142526FB420AE5DF44E1B1FF20C84BCEFD78B157F36107D4320ADB872"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\osm\\map_6.osm",
+    "Hash": "7E09DAE992C8E4DB9CB7B85FD89337D579DCD016F10C9F46F04BEAD43F2348F9"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\osm\\map_7.osm",
+    "Hash": "F8D7447CE20CB86491A5120E84E66A1A1A15FEB01EE24F4DB9A6391519DE3234"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\sehzadeler_guzergah\\926EA9806C584A51BCCF6CC2CA7D66BE.xsl",
+    "Hash": "C79114BCC14321B6C7EC8471E970F3386E792267407CA4F0149FAC155EB647F4"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\sehzadeler_guzergah\\doc.kml",
+    "Hash": "89D0C20F814217E63020FB13E4D30FFBEDD6E571273CD50C2F3A0DBAA38721C2"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\sehzadeler_guzergah\\Layer1_Symbol_14563140_0.png",
+    "Hash": "1194F2FE89F7EA7FFDF392351F48B0331CAA29F8EAFA6288C984964D46E5F826"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\sehzadeler_montaj\\doc.kml",
+    "Hash": "A127B56F9B94D2D493672AC5EE9634EBB4ABB09FC8FBAC24D377976C7F31C9A6"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\yunusemre_guzergah\\6A34656432AC4DEB8EEFD2BB73576B29.xsl",
+    "Hash": "C79114BCC14321B6C7EC8471E970F3386E792267407CA4F0149FAC155EB647F4"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\yunusemre_guzergah\\doc.kml",
+    "Hash": "4B6DBEC316D4C1D0C22BA701002C97C5AC53503D1387D041E5D37C7C75A8747E"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\yunusemre_guzergah\\Layer1_Symbol_b015f20_0.png",
+    "Hash": "6D66F9677BA61EAE0051AB63E8E56359C06A2C5ABFDE2F04CE10949D392EF3DA"
+  },
+  {
+    "Path": "C:\\manulas\\backups\\before-model-v2-20261013-023009\\data\\raw\\yunusemre_montaj\\doc.kml",
+    "Hash": "E92A77634BA811E02188244456B49B7E2903C438CACCD6974D8434A26A84DCC5"
+  }
+]
