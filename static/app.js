@@ -219,6 +219,7 @@ function buildStops() {
   for (const s of state.stopsArr) {
     const m = L.circleMarker([s.lat, s.lon], stopStyle(s, served.has(s.id)));
     m.bindPopup(() => stopPopupHTML(s.id), { maxWidth: 320 });
+    m._manulasPopup = true;
     m.on("click", () => onStopClick(s.id));
     m.addTo(stopLayer);
     stopMarkers[s.id] = m;
@@ -367,51 +368,102 @@ function buildUnserved() {
   if (!map.hasLayer(unservedLayer)) unservedLayer.addTo(map);
 }
 
-const busMarkers = [];
+const busMarkers = new Map();
 function renderBuses(idx) {
-  busMarkers.forEach((m) => m.remove());
-  busMarkers.length = 0;
-  if (!state.result || !state.result.buses) return;
+  if (!state.result || !state.result.buses) {
+    for (const m of busMarkers.values()) m.remove();
+    busMarkers.clear();
+    return;
+  }
   const snap = state.result.buses[idx];
-  if (!snap) return;
+  if (!snap) {
+    for (const m of busMarkers.values()) m.remove();
+    busMarkers.clear();
+    return;
+  }
   const colors = {};
   for (const l of state.lines) colors[l.id] = l.color;
-  for (const b of snap) {
+  const seen = new Set();
+  for (let i = 0; i < snap.length; i++) {
+    const b = snap[i];
+    const key = b.vehicle_id || ("i:" + i);
+    seen.add(key);
     const col = colors[b.line] || "#374151";
-    const m = L.circleMarker([b.lat, b.lon], {
-      radius: 5,
-      color: "#111827",
-      weight: 1,
-      fillColor: col,
-      fillOpacity: 0.95,
-    });
-    m.bindTooltip("Hat " + esc(b.line) + " – yük " + fmt0(b.load), { direction: "top" });
-    m.addTo(busLayer);
-    busMarkers.push(m);
+    const tip = "Hat " + esc(b.line) + " – yük " + fmt0(b.load);
+    let m = busMarkers.get(key);
+    if (m) {
+      m.setLatLng([b.lat, b.lon]);
+      if (m._busCol !== col) {
+        m.setStyle({ fillColor: col });
+        m._busCol = col;
+      }
+      if (m._busTip !== tip) {
+        m.setTooltipContent(tip);
+        m._busTip = tip;
+      }
+    } else {
+      m = L.circleMarker([b.lat, b.lon], {
+        radius: 5,
+        color: "#111827",
+        weight: 1,
+        fillColor: col,
+        fillOpacity: 0.95,
+      });
+      m._busCol = col;
+      m._busTip = tip;
+      m.bindTooltip(tip, { direction: "top" });
+      m.addTo(busLayer);
+      busMarkers.set(key, m);
+    }
+  }
+  for (const [key, m] of busMarkers) {
+    if (!seen.has(key)) {
+      m.remove();
+      busMarkers.delete(key);
+    }
   }
 }
 
 let queueMarkers = {};
 function renderAnimQueue(idx) {
-  for (const sid in queueMarkers) queueMarkers[sid].remove();
-  queueMarkers = {};
-  if (!state.result) return;
+  if (!state.result) {
+    for (const sid in queueMarkers) queueMarkers[sid].remove();
+    queueMarkers = {};
+    return;
+  }
+  const active = new Set();
   for (const sid in state.result.stops) {
     const r = state.result.stops[sid];
     const s = state.stops[sid];
     if (!s) continue;
     const q = r.queue ? Number(r.queue[idx] || 0) : 0;
     if (q <= 0) continue;
-    const rad = 3 + Math.sqrt(q) * 1.8;
-    const m = L.circleMarker([s.lat, s.lon], {
-      radius: Math.min(rad, 24),
-      color: "rgba(0,0,0,.35)",
-      weight: 1,
-      fillColor: "#dc2626",
-      fillOpacity: 0.5,
-    });
-    m.addTo(animQueueLayer);
-    queueMarkers[sid] = m;
+    active.add(sid);
+    const rad = Math.min(3 + Math.sqrt(q) * 1.8, 24);
+    let m = queueMarkers[sid];
+    if (m) {
+      if (m._qRad !== rad) {
+        m.setRadius(rad);
+        m._qRad = rad;
+      }
+    } else {
+      m = L.circleMarker([s.lat, s.lon], {
+        radius: rad,
+        color: "rgba(0,0,0,.35)",
+        weight: 1,
+        fillColor: "#dc2626",
+        fillOpacity: 0.5,
+      });
+      m._qRad = rad;
+      m.addTo(animQueueLayer);
+      queueMarkers[sid] = m;
+    }
+  }
+  for (const sid in queueMarkers) {
+    if (!active.has(sid)) {
+      queueMarkers[sid].remove();
+      delete queueMarkers[sid];
+    }
   }
 }
 
@@ -511,19 +563,22 @@ function renderLineList() {
       '<span class="mode-badge ' + (l.custom ? "green" : "warn") + '">' + (l.custom ? "Özel" : "Temel") + "</span>" +
       "</div>";
   }).join("");
-  box.querySelectorAll(".line-item").forEach((it) => {
-    it.addEventListener("click", (e) => {
-      if (e.target.dataset.role === "act") return;
+  if (!box._delegated) {
+    box._delegated = true;
+    box.addEventListener("click", (e) => {
+      if (e.target.dataset && e.target.dataset.role === "act") return;
+      const it = e.target.closest(".line-item");
+      if (!it) return;
       const id = it.dataset.id;
       if (state.selectedLineId === id) unselectLine();
       else selectLine(id);
     });
-  });
-  box.querySelectorAll("input[data-role=act]").forEach((cb) => {
-    cb.addEventListener("change", () => {
-      toggleLineActive(cb.closest(".line-item").dataset.id, cb.checked);
+    box.addEventListener("change", (e) => {
+      if (!e.target.matches || !e.target.matches("input[data-role=act]")) return;
+      const it = e.target.closest(".line-item");
+      if (it) toggleLineActive(it.dataset.id, e.target.checked);
     });
-  });
+  }
 }
 
 function renderLineDetail() {
@@ -949,9 +1004,12 @@ function wireEditorSearch() {
   input.addEventListener("input", debounce(() => {
     const q = TR(input.value.trim());
     if (!q) { box.innerHTML = ""; return; }
-    const res = state.stopsArr
-      .filter((s) => TR(s.name).indexOf(q) !== -1)
-      .slice(0, 15);
+    const res = [];
+    for (let i = 0; i < state.stopsArr.length && res.length < 15; i++) {
+      const s = state.stopsArr[i];
+      if (!s._trName) s._trName = TR(s.name);
+      if (s._trName.indexOf(q) !== -1) res.push(s);
+    }
     box.innerHTML = res.length
       ? '<table class="small"><tbody>' + res.map((s) =>
         '<tr class="clickable" data-id="' + esc(s.id) + '"><td>' + esc(s.name) + '</td><td class="num" style="color:var(--muted)">' + esc(s.id) + "</td></tr>"
@@ -1099,6 +1157,8 @@ function readSimParams() {
 }
 
 async function runSimulate() {
+  if (state.simRunning) return;
+  state.simRunning = true;
   overlayShow("Hatlar ve model hazırlanıyor...");
   try {
     const params = readSimParams();
@@ -1124,6 +1184,7 @@ async function runSimulate() {
   } catch (e) {
     toast("Simülasyon hatası: " + e.message);
   } finally {
+    state.simRunning = false;
     overlayHide();
   }
 }
@@ -1174,7 +1235,17 @@ function deltaChip(def, cur) {
   return '<div class="kpi-delta ' + cls + '">' + txt + "</div>";
 }
 
+let hourlyChart = null;
 function renderResults() {
+  if (state.anim.timer) {
+    clearInterval(state.anim.timer);
+    state.anim.timer = null;
+    state.anim.playing = false;
+  }
+  if (hourlyChart) {
+    hourlyChart.destroy();
+    hourlyChart = null;
+  }
   const box = $("#simResults");
   if (!state.result) { box.innerHTML = ""; return; }
   const k = state.result.kpi;
@@ -1219,8 +1290,8 @@ function renderHourlyChart() {
     canvas.parentElement.innerHTML = '<div class="hint">Chart.js yüklenemedi (internet bağlantısı gerekli).</div>';
     return;
   }
-  if (canvas._chart) canvas._chart.destroy();
-  canvas._chart = new Chart(canvas, {
+  if (hourlyChart) { hourlyChart.destroy(); hourlyChart = null; }
+  hourlyChart = new Chart(canvas, {
     type: "bar",
     data: {
       labels: h.map((x) => x.hour + ":00"),
@@ -1269,7 +1340,9 @@ function renderStopTable(mode) {
     s: state.stops[sid],
     r: state.result.stops[sid],
   })).filter((e) => e.s);
-  entries.sort((a, b) => (stopSortMode === "avg_wait_min" ? b.r.avg_wait_min - a.r.avg_wait_min : b.r.max_queue - a.r.max_queue));
+  const primary = stopSortMode === "avg_wait_min" ? "avg_wait_min" : "max_queue";
+  const secondary = primary === "avg_wait_min" ? "max_queue" : "avg_wait_min";
+  entries.sort((a, b) => (num(b.r[primary]) - num(a.r[primary])) || (num(b.r[secondary]) - num(a.r[secondary])));
   const top = entries.slice(0, 20);
   body.innerHTML = top.map((e) =>
     '<tr class="clickable" data-id="' + esc(e.sid) + '">' +
@@ -1289,9 +1362,8 @@ function renderStopTable(mode) {
   const btn = $("#stopSortBtn");
   if (btn) {
     btn.textContent = stopSortMode === "avg_wait_min" ? "Kuyruğa göre sırala" : "Ort. bekleme süresine göre sırala";
-    btn.addEventListener("click", () => {
-      renderStopTable(stopSortMode === "avg_wait_min" ? "max_queue" : "avg_wait_min");
-    });
+    // onclick (not addEventListener): the table re-renders on every toggle and stacked listeners cancelled each other.
+    btn.onclick = () => renderStopTable(stopSortMode === "avg_wait_min" ? "max_queue" : "avg_wait_min");
   }
 }
 
@@ -1358,6 +1430,11 @@ function renderAnimHTML() {
 }
 
 function wireAnim() {
+  if (state.anim.timer) {
+    clearInterval(state.anim.timer);
+    state.anim.timer = null;
+  }
+  state.anim.playing = false;
   const times = state.result ? state.result.times || [] : [];
   if (!times.length) return;
   const range = $("#animRange");
@@ -1393,6 +1470,7 @@ function wireAnim() {
     if (state.anim.playing) { stopAnim(); startAnim(); }
   });
   const startAnim = () => {
+    if (state.anim.timer) clearInterval(state.anim.timer);
     state.anim.playing = true;
     if (playBtn) playBtn.textContent = "⏸ Duraklat";
     state.anim.timer = setInterval(() => {
@@ -1500,13 +1578,36 @@ function renderOptResult(res) {
       '<span class="num">' + fmt(av, r[4]) + "</span>" +
       '<span class="prop-change ' + (Math.abs(pct) < 0.05 ? "same" : pct < 0 ? "down" : "up") + '">' + (Math.abs(pct) < 0.05 ? "—" : arrow + " %" + Math.round(Math.abs(pct))) + "</span></div>";
   }).join("");
-  const propRows = (res.proposal || []).map((p) => {
+  // Headways can be fractional (timetable-derived); compare what is shown, rounded to whole minutes.
+  const hwRound = (v) => Math.round(num(v));
+  const hwChanged = (p) => p.headways_after.some((hv, i) => hwRound(hv) !== hwRound(p.headways_before[i]));
+  const proposal = (res.proposal || []).slice().sort((x, y) =>
+    (hwChanged(y) || y.fleet_after !== y.fleet_before) - (hwChanged(x) || x.fleet_after !== x.fleet_before));
+  const changes = [];
+  proposal.forEach((p) => {
+    p.headways_after.forEach((hv, i) => {
+      const hb = hwRound(p.headways_before[i]);
+      if (hwRound(hv) !== hb) changes.push({ p: p, period: SHORT_PERIODS[i], hb: hb, hv: hwRound(hv) });
+    });
+  });
+  const summaryItems = changes.map((c) =>
+    "<li><b>" + esc(c.p.id) + " · " + esc(c.p.name) + "</b> — " + esc(c.period) + ": " +
+    fmt0(c.hb) + " dk → <span class=\"prop-change " + (c.hv < c.hb ? "down" : "up") + "\">" + fmt0(c.hv) + " dk</span>" +
+    " <span class=\"muted\">(" + (c.hv < c.hb ? "daha sık" : "daha seyrek") + ")</span></li>").join("");
+  const changedLines = proposal.filter(hwChanged).length;
+  const summary = changes.length
+    ? '<div class="card"><h3>Önerilen sefer aralığı değişiklikleri</h3>' +
+      '<div class="hint" style="margin-top:0">' + changedLines + " hatta " + changes.length + " dönemde sefer aralığı değişiyor.</div>" +
+      '<ul class="opt-changes">' + summaryItems + "</ul></div>"
+    : '<div class="card"><h3>Önerilen sefer aralığı değişiklikleri</h3><div class="hint" style="margin-top:0">Sefer aralıklarında değişiklik önerilmedi.</div></div>';
+  const propRows = proposal.map((p) => {
     const fChg = p.fleet_after - p.fleet_before;
     const fCls = fChg > 0 ? "up" : fChg < 0 ? "down" : "same";
     const hws = p.headways_after.map((hv, i) => {
-      const hb = p.headways_before[i];
-      const changed = hv !== hb;
-      return '<td class="num" style="' + (changed ? "font-weight:700;color:" + (hv < hb ? "var(--green)" : "var(--red)") : "color:var(--muted)") + '">' + fmt0(hv) + "</td>";
+      const hb = hwRound(p.headways_before[i]);
+      hv = hwRound(hv);
+      if (hv === hb) return '<td class="num" style="color:var(--muted)">' + fmt0(hv) + "</td>";
+      return '<td class="num" style="white-space:nowrap">' + fmt0(hb) + ' → <span class="prop-change ' + (hv < hb ? "down" : "up") + '">' + fmt0(hv) + "</span></td>";
     }).join("");
     return "<tr>" +
       "<td><span class=\"color-swatch\" style=\"background:" + esc((getLineById(p.id) || {}).color || "#888") + "\"></span> " + esc(p.id) + " · " + esc(p.name) + "</td>" +
@@ -1518,12 +1619,13 @@ function renderOptResult(res) {
     '<div class="card opt-compare"><h3>Önce / Sonra karşılaştırması</h3>' +
     '<div class="row head"><span>Gösterge</span><span class="num">Önce</span><span></span><span class="num">Sonra</span><span class="num">Değişim</span></div>' +
     cmpRows + "</div>" +
+    summary +
     '<div class="card"><h3>Öneri (hat bazında)</h3>' +
     '<table class="small"><thead><tr>' +
     "<th>Hat</th><th class=\"num\">Filo önce → sonra</th>" +
-    SHORT_PERIODS.map((p) => '<th class="num">' + p + "</th>").join("") +
+    SHORT_PERIODS.map((p) => '<th class="num">' + p + " (dk)</th>").join("") +
     "</tr></thead><tbody>" + propRows + "</tbody></table>" +
-    '<div class="hint">Yeşil: azalan sefer aralığı (daha sık sefer), kırmızı: artan sefer aralığı.</div></div>' +
+    '<div class="hint">Sefer aralıkları dakika cinsinden; değişen dönemler "önce → sonra" gösterilir. Yeşil: daha sık sefer, kırmızı: daha seyrek sefer. Değişen hatlar üstte.</div></div>' +
     '<div class="btn-row">' +
     '<button class="btn btn-success" id="opt-apply">Öneriyi uygula</button>' +
     '<button class="btn btn-ghost" id="opt-discard">Yoksay</button>' +
@@ -1879,6 +1981,76 @@ function initEvents() {
   $("#btnSelectNone") && $("#btnSelectNone").addEventListener("click", () => setAllActive(false));
   $("#closeStopDetail").addEventListener("click", closeStopDetail);
   $("#observation-compare").addEventListener("click", compareObservations);
+  initSidebarResize();
+}
+
+const SIDEBAR_MIN_W = 300;
+const SIDEBAR_KEY = "sidebarWidth";
+let mapResizeRaf = 0;
+
+function scheduleMapResize() {
+  if (!map || mapResizeRaf) return;
+  mapResizeRaf = requestAnimationFrame(() => {
+    mapResizeRaf = 0;
+    if (map) map.invalidateSize();
+  });
+}
+
+function setSidebarWidth(px, save) {
+  const max = Math.max(SIDEBAR_MIN_W, window.innerWidth - 320);
+  const w = Math.round(Math.min(max, Math.max(SIDEBAR_MIN_W, px)));
+  document.documentElement.style.setProperty("--sidebar-w", w + "px");
+  if (save) {
+    try { localStorage.setItem(SIDEBAR_KEY, String(w)); } catch (e) { /* depolama kapalı */ }
+  }
+  scheduleMapResize();
+}
+
+function initSidebarResize() {
+  const handle = $("#sidebarResizer");
+  const sidebar = $("#sidebar");
+  let saved = null;
+  try { saved = parseInt(localStorage.getItem(SIDEBAR_KEY), 10); } catch (e) { /* depolama kapalı */ }
+  if (Number.isFinite(saved)) setSidebarWidth(saved, false);
+
+  handle.addEventListener("pointerdown", (e) => {
+    e.preventDefault();
+    handle.setPointerCapture(e.pointerId);
+    handle.classList.add("dragging");
+    document.body.classList.add("resizing");
+    const left = sidebar.getBoundingClientRect().left;
+    const move = (ev) => setSidebarWidth(ev.clientX - left, false);
+    const up = () => {
+      handle.removeEventListener("pointermove", move);
+      handle.removeEventListener("pointerup", up);
+      handle.removeEventListener("pointercancel", up);
+      handle.classList.remove("dragging");
+      document.body.classList.remove("resizing");
+      setSidebarWidth(sidebar.getBoundingClientRect().width, true);
+    };
+    handle.addEventListener("pointermove", move);
+    handle.addEventListener("pointerup", up);
+    handle.addEventListener("pointercancel", up);
+  });
+  handle.addEventListener("dblclick", () => {
+    document.documentElement.style.removeProperty("--sidebar-w");
+    try { localStorage.removeItem(SIDEBAR_KEY); } catch (e) { /* depolama kapalı */ }
+    scheduleMapResize();
+  });
+  handle.addEventListener("keydown", (e) => {
+    const step = e.shiftKey ? 80 : 20;
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    e.preventDefault();
+    setSidebarWidth(sidebar.getBoundingClientRect().width + (e.key === "ArrowRight" ? step : -step), true);
+  });
+  let winResizeRaf = 0;
+  window.addEventListener("resize", () => {
+    if (winResizeRaf) return;
+    winResizeRaf = requestAnimationFrame(() => {
+      winResizeRaf = 0;
+      setSidebarWidth(sidebar.getBoundingClientRect().width, false);
+    });
+  });
 }
 
 window.addEventListener("DOMContentLoaded", () => {

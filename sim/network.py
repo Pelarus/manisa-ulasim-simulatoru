@@ -1,5 +1,4 @@
 import json
-import math
 
 from . import geo, geometry
 
@@ -141,9 +140,6 @@ class RoutingIndex:
         for ri, r in enumerate(self.routes):
             for sid in set(r["ids"]):
                 self._by_stop.setdefault(sid, []).append(ri)
-        self._names = {}
-        for sid, s in stops.items():
-            self._names.setdefault(s["name"], []).append(sid)
         grid = geo.SpatialGrid()
         for sid in sorted(self.served):
             grid.add(stops[sid]["lat"], stops[sid]["lon"], sid)
@@ -160,6 +156,7 @@ class RoutingIndex:
                     )
                     if v != sid
                 ]
+        self._sibs = {}
         self._reach = {}
         self._dcache = {}
         self._icache = {}
@@ -188,10 +185,13 @@ class RoutingIndex:
         return None
 
     def _siblings(self, sid):
-        out = {sid: 0.0}
-        for s, dist in self._near.get(sid, []):
-            if s not in out or dist < out[s]:
-                out[s] = dist
+        out = self._sibs.get(sid)
+        if out is None:
+            out = {sid: 0.0}
+            for s, dist in self._near.get(sid, []):
+                if s not in out or dist < out[s]:
+                    out[s] = dist
+            self._sibs[sid] = out
         return out
 
     def _reach_to(self, d):
@@ -243,17 +243,22 @@ class RoutingIndex:
             return self._icache[(o, d)]
         res = None
         if o in self._by_stop and d in self._by_stop:
-            dks = self.direct_keys(o, d)
-            if dks:
-                best = None
-                best_ivt = None
-                for r in self.routes:
-                    if r["key"] not in dks:
-                        continue
-                    ivt = self._ivt(r, o, d)
-                    if ivt is not None and (best is None or ivt < best_ivt):
-                        best = r["key"]
-                        best_ivt = ivt
+            best = None
+            best_ivt = None
+            for ri in self._by_stop[o]:
+                r = self.routes[ri]
+                pd = r["pos"].get(d)
+                if pd is None:
+                    continue
+                fo = r["pos"][o][0]
+                for i in pd:
+                    if i > fo:
+                        ivt = r["cum"][i] - r["cum"][fo]
+                        if best is None or ivt < best_ivt:
+                            best = r["key"]
+                            best_ivt = ivt
+                        break
+            if best is not None:
                 res = [(o, d, frozenset([best]))]
             else:
                 res = self._best_transfer(o, d)

@@ -4,16 +4,28 @@ import json
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parents[1] / "data"
+_CONFIG_CACHE = (None, None)
+_CONTEXT_CACHE = (None, None)
 
 
 def config():
-    with (DATA / "model_assumptions.json").open(encoding="utf-8") as f:
-        return json.load(f)
+    global _CONFIG_CACHE
+    path = DATA / "model_assumptions.json"
+    mtime = path.stat().st_mtime_ns
+    if _CONFIG_CACHE[0] != mtime:
+        with path.open(encoding="utf-8") as f:
+            _CONFIG_CACHE = (mtime, json.load(f))
+    return copy.deepcopy(_CONFIG_CACHE[1])
 
 
 def context():
-    with (DATA / "demand_context.json").open(encoding="utf-8") as f:
-        return json.load(f)
+    global _CONTEXT_CACHE
+    path = DATA / "demand_context.json"
+    mtime = path.stat().st_mtime_ns
+    if _CONTEXT_CACHE[0] != mtime:
+        with path.open(encoding="utf-8") as f:
+            _CONTEXT_CACHE = (mtime, json.load(f))
+    return _CONTEXT_CACHE[1]
 
 
 def resolved(params):

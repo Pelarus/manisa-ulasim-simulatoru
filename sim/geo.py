@@ -8,7 +8,7 @@ def haversine(lat1, lon1, lat2, lon2):
     dp = math.radians(lat2 - lat1)
     dl = math.radians(lon2 - lon1)
     a = math.sin(dp / 2.0) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2.0) ** 2
-    return 2.0 * r * math.asin(math.sqrt(a))
+    return 2.0 * r * math.asin(math.sqrt(min(1.0, a)))
 
 
 class SpatialGrid:
@@ -37,8 +37,9 @@ class SpatialGrid:
         for v, lat2, lon2 in self._candidates(lat, lon, radius):
             if values is not None and v not in values:
                 continue
-            if haversine(lat, lon, lat2, lon2) <= radius:
-                yield v, haversine(lat, lon, lat2, lon2)
+            d = haversine(lat, lon, lat2, lon2)
+            if d <= radius:
+                yield v, d
 
     def nearest(self, lat, lon, radius, values=None):
         best = None

@@ -84,13 +84,17 @@ def generate(stops, served_stop_ids, params, rng, routable=None):
         return nearest[sid]
     trips, unserved = [], {}
     market_counts = {m: 0 for m in markets}
+    market_dist = cdf(markets, shares)
+    hours = tuple(range(6, 24))
+    hour_dists = {m: cdf(hours, settings["hourly_profiles"][m][calendar]) for m in markets}
+    stop_coords = [(sid, stops[sid]["lat"], stops[sid]["lon"]) for sid in stop_ids]
+    stop_coord_map = {sid: (lat, lon) for sid, lat, lon in stop_coords}
     for _ in range(daily):
-        market = choose(markets, shares, rng)
+        market = sample(market_dist)
         if market is None:
             break
         market_counts[market] += 1
-        profile = settings["hourly_profiles"][market][calendar]
-        hour = choose(list(range(6,24)), profile, rng)
+        hour = sample(hour_dists[market])
         minute = rng.randrange(hour*60, min((hour+1)*60, 1410))
         regime = 0 if hour < 10 else 1 if 16 <= hour < 20 else 2
         key = (market, regime)
@@ -103,8 +107,8 @@ def generate(stops, served_stop_ids, params, rng, routable=None):
             unserved[origin] = unserved.get(origin, 0)+1
             continue
         if origin not in distance_cache:
-            a = stops[origin]
-            distance_cache[origin] = [(sid, geo.haversine(a["lat"], a["lon"], stops[sid]["lat"], stops[sid]["lon"])/1000) for sid in stop_ids if sid != origin]
+            olat, olon = stop_coord_map[origin]
+            distance_cache[origin] = [(sid, geo.haversine(olat, olon, slat, slon)/1000) for sid, slat, slon in stop_coords if sid != origin]
         key = (market, regime, origin)
         if key not in dest_cdf:
             decay = settings["distance_decay_km"][market]

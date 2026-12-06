@@ -59,7 +59,7 @@ def simulate(stops, lines, params=None, progress=None):
             continue
         p = {
             "id": pid,
-            "legs": [(lb, la, set(keys)) for lb, la, keys in legs],
+            "legs": legs,
             "leg_idx": 0,
             "arr": minute,
             "state": "waiting",
@@ -77,7 +77,11 @@ def simulate(stops, lines, params=None, progress=None):
     pools = {}
     scheds = {}
     pending = {}
+    route_pos = {}
     buses = []
+    dwell_base_min = float(params.get("dwell_base_min", .25))
+    dwell_per_pax_min = float(params.get("dwell_per_passenger_sec", 2)) / 60.0
+    served_sorted = sorted(routing.served)
 
     for line in active:
         lid = line["id"]
@@ -132,6 +136,10 @@ def simulate(stops, lines, params=None, progress=None):
             rec["dep_planned"] += len(sch)
             scheds[(lid, di)] = sch
             pending[(lid, di)] = []
+            pos = {}
+            for idx_s, s_id in enumerate(ids):
+                pos.setdefault(s_id, []).append(idx_s)
+            route_pos[(lid, di)] = pos
         n_g = int(math.ceil(fleet / 2.0))
         for i in range(fleet):
             if not d or i < n_g:
@@ -285,7 +293,7 @@ def simulate(stops, lines, params=None, progress=None):
 
     def dispatch(bus, di, entry, t, delay):
         rec = line_recs[bus["line_id"]]
-        ids = list(rec["line"]["directions"][di])
+        ids = rec["line"]["directions"][di]
         entry["made"] = True
         rec["dep_made"] += 1
         rec["dep_delay"] += delay
@@ -294,6 +302,7 @@ def simulate(stops, lines, params=None, progress=None):
         bus["dir"] = di
         bus["rkey"] = (bus["line_id"], di)
         bus["ids"] = ids
+        bus["pos"] = route_pos[(bus["line_id"], di)]
         bus["idx"] = 0
         bus["prev_i"] = 0
         bus["load"] = 0
@@ -316,7 +325,6 @@ def simulate(stops, lines, params=None, progress=None):
         alights = 0
         new_onboard = []
         for p in bus["onboard"]:
-            leg = p["legs"][p["leg_idx"]]
             if p["alight_idx"] == bus["idx"]:
                 sr["alightings"] += 1
                 rec["alightings"] += 1
@@ -345,6 +353,8 @@ def simulate(stops, lines, params=None, progress=None):
         keep = []
         capacity = rec["capacity"]
         rkey = bus["rkey"]
+        bidx = bus["idx"]
+        bpos = bus["pos"]
         for p in waiting[sid]:
             if t - p["wait_start"] > max_wait:
                 p["state"] = "abandoned"
@@ -352,27 +362,36 @@ def simulate(stops, lines, params=None, progress=None):
                 abandoned_total = abandoned_total + 1
                 continue
             leg = p["legs"][p["leg_idx"]]
-            downstream = next((i for i in range(bus["idx"] + 1, len(bus["ids"])) if bus["ids"][i] == leg[1]), None)
-            if rkey in leg[2] and downstream is not None:
-                if bus["load"] < capacity:
-                    bus["load"] += 1
-                    board += 1
-                    w = t - p["wait_start"]
-                    boarding_wait += w
-                    p["state"] = "onboard"
-                    p["alight_idx"] = downstream
-                    bus["onboard"].append(p)
-                    sr["wait_sum"] += w
-                    sr["wait_n"] += 1
-                    record_wait(w, t)
-                    hour = int(t // 60)
-                    if hour <= 23:
-                        hourly[hour]["boardings"] += 1
+            if rkey in leg[2]:
+                positions = bpos.get(leg[1])
+                downstream = None
+                if positions is not None:
+                    for idx_pos in positions:
+                        if idx_pos > bidx:
+                            downstream = idx_pos
+                            break
+                if downstream is not None:
+                    if bus["load"] < capacity:
+                        bus["load"] += 1
+                        board += 1
+                        w = t - p["wait_start"]
+                        boarding_wait += w
+                        p["state"] = "onboard"
+                        p["alight_idx"] = downstream
+                        bus["onboard"].append(p)
+                        sr["wait_sum"] += w
+                        sr["wait_n"] += 1
+                        record_wait(w, t)
+                        hour = int(t // 60)
+                        if hour <= 23:
+                            hourly[hour]["boardings"] += 1
+                    else:
+                        left += 1
+                        sr["left_behind"] += 1
+                        sr["denied_ids"].add(p["id"])
+                        denied_ids.add(p["id"])
+                        keep.append(p)
                 else:
-                    left += 1
-                    sr["left_behind"] += 1
-                    sr["denied_ids"].add(p["id"])
-                    denied_ids.add(p["id"])
                     keep.append(p)
             else:
                 keep.append(p)
@@ -382,7 +401,7 @@ def simulate(stops, lines, params=None, progress=None):
                   wait_sum=boarding_wait)
         left_behind_total = left_behind_total + left
         note_queue(sid, t)
-        dwell = float(params.get("dwell_base_min", .25)) + (board + alights) * float(params.get("dwell_per_passenger_sec", 2)) / 60.0
+        dwell = dwell_base_min + (board + alights) * dwell_per_pax_min
         period = network.period_index(t)
         rec["period_boardings"][period] += board
         rec["boardings"] += board
@@ -443,9 +462,9 @@ def simulate(stops, lines, params=None, progress=None):
         pend = pending.get((lid, tid))
         if pend:
             entry = pend.pop(0)
-            for e in list(pend):
+            for e in pend:
                 e["skipped"] = True
-            pending[(lid, tid)] = [e for e in pend if not e["skipped"]]
+            pend.clear()
             for e in scheds[(lid, tid)]:
                 if not e["made"] and not e["skipped"] and entry["t"] < e["t"] <= t:
                     e["skipped"] = True
@@ -461,23 +480,22 @@ def simulate(stops, lines, params=None, progress=None):
         for b in buses:
             if b["idle"]:
                 continue
-            if True:
-                span = b["arrive_t"] - b["depart_t"]
-                frac = (t - b["depart_t"]) / span if span > 0 else 0.0
-                frac = max(0.0, min(1.0, frac))
-                snap.append(
-                    {
-                        "line": b["line_id"],
-                        "vehicle_id": str(b["line_id"]) + ":" + str(b["uniq"]),
-                        "lat": round(b["prev_lat"] + (b["next_lat"] - b["prev_lat"]) * frac, 6),
-                        "lon": round(b["prev_lon"] + (b["next_lon"] - b["prev_lon"]) * frac, 6),
-                        "load": b["load"],
-                    }
-                )
+            span = b["arrive_t"] - b["depart_t"]
+            frac = (t - b["depart_t"]) / span if span > 0 else 0.0
+            frac = max(0.0, min(1.0, frac))
+            snap.append(
+                {
+                    "line": b["line_id"],
+                    "vehicle_id": str(b["line_id"]) + ":" + str(b["uniq"]),
+                    "lat": round(b["prev_lat"] + (b["next_lat"] - b["prev_lat"]) * frac, 6),
+                    "lon": round(b["prev_lon"] + (b["next_lon"] - b["prev_lon"]) * frac, 6),
+                    "load": b["load"],
+                }
+            )
         buses_snapshot.append(snap)
         qsum = 0
         hour = int(math.floor(t / 60.0))
-        for sid in sorted(routing.served):
+        for sid in served_sorted:
             q = refresh(sid, t)
             sr = srec(sid)
             sr["queue"].append(q)

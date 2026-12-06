@@ -38,7 +38,6 @@ directions_source[G|D]: "verified" (an independent directed source agrees),
 """
 
 import json
-import math
 import os
 import sys
 import xml.etree.ElementTree as ET

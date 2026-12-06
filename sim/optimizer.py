@@ -19,23 +19,6 @@ def _largest_remainder(weights, total):
     return out
 
 
-def _fix_sum(out, total):
-    n = len(out)
-    guard = 0
-    while sum(out) > total and guard < n * 4:
-        guard += 1
-        j = max(range(n), key=lambda i: out[i] if out[i] > 1 else -1)
-        if out[j] <= 1:
-            break
-        out[j] -= 1
-    guard = 0
-    while sum(out) < total and guard < n * 4:
-        guard += 1
-        j = min(range(n), key=lambda i: out[i])
-        out[j] += 1
-    return out
-
-
 def _allocate(weights, total, mins):
     n = len(weights)
     if n == 0:
@@ -215,17 +198,18 @@ def optimize(stops, lines, params=None, mode="global", max_change=2):
     final_lines, final_result, final_ids, final_n, final_head = best[1], best[2], best[3], best[4], best[5]
 
     proposal = []
+    final_n_by_id = dict(zip(final_ids, final_n)) if final_ids is not None else {}
     for l in active:
         lid = l["id"]
         before_hw = list(l.get("headways") or [15] * 5)
-        if final_ids is None or lid not in final_ids:
+        if lid not in final_n_by_id:
             continue
         proposal.append(
             {
                 "id": lid,
                 "name": l.get("name", lid),
                 "fleet_before": int(l.get("fleet", 1)),
-                "fleet_after": final_n[final_ids.index(lid)],
+                "fleet_after": final_n_by_id[lid],
                 "headways_before": before_hw,
                 "headways_after": final_head.get(lid, before_hw),
             }

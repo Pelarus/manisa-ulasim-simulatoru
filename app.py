@@ -30,6 +30,15 @@ SAFE_RE = re.compile(r"^[A-Za-z0-9_\-ğüşıöçĞÜŞİÖÇ]+$")
 
 _stops_cache = None
 _stops_mtime = None
+_lines_cache = None
+_lines_mtime = None
+
+
+def _write_json_atomic(path, payload, indent=1):
+    tmp = f"{path}.{os.getpid()}.{threading.get_ident()}.tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=indent)
+    os.replace(tmp, path)
 
 
 def get_stops():
@@ -43,7 +52,12 @@ def get_stops():
 
 
 def get_lines():
-    return network.load_lines(LINES_PATH)
+    global _lines_cache, _lines_mtime
+    mtime = os.stat(LINES_PATH).st_mtime_ns
+    if _lines_cache is None or _lines_mtime != mtime:
+        _lines_cache = network.load_lines(LINES_PATH)
+        _lines_mtime = mtime
+    return _lines_cache
 
 
 def merge_params(data):
@@ -187,8 +201,7 @@ def api_scenarios_post():
     params = merge_params(body.get("params"))
     validation.validate(lines, get_stops(), params)
     payload = {"name": safe, "lines": lines, "params": params, "schema_version": 2}
-    with open(os.path.join(SCEN_DIR, safe + ".json"), "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=1)
+    _write_json_atomic(os.path.join(SCEN_DIR, safe + ".json"), payload, indent=1)
     return jsonify({"ok": True})
 
 
@@ -236,7 +249,8 @@ def api_job_status(job_id):
         job = JOBS.get(job_id)
         if job is None:
             return jsonify({"error": "İş bulunamadı veya bellekteki eski sonuç temizlendi"}), 404
-        return jsonify(job)
+        snap = dict(job)
+    return jsonify(snap)
 
 
 @app.route("/api/observations/template.csv")
@@ -268,8 +282,7 @@ def observation_compare():
         # Only matched/used dates are registered, not skipped observations.
         for row in comparison["rows"]:
             registry[row["date"]] = row["use"]
-        with open(registry_path, "w", encoding="utf-8") as f:
-            json.dump(registry, f, ensure_ascii=False, indent=2)
+        _write_json_atomic(registry_path, registry, indent=2)
     comparison["day_registry"] = registry
     return jsonify(comparison)
 

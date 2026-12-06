@@ -65,9 +65,9 @@ function renderModelData() {
   const report = state.report, m = report.manulas, model = report.model_v2, context = report.context;
   $('#dataPanel').innerHTML = `<div class="notice"><b>Gerçek veri, türetilmiş veri ve varsayım</b><p>Bu model işletme doğruluğu yüzdesi vermez. Sonuçlar saha ölçümleriyle henüz doğrulanmadı.</p></div>
     <div class="card"><h3>Korunan MANULAŞ ağı</h3><p>${m.route_count} hat · ${m.stop_count} durak · ${m.routes_without_enough_stops.length} hat yetersiz durak nedeniyle pasif.</p><p>Hat adları, sıralı duraklar, kimlikler, kaynak bağlantıları ve mevcut yol çizgileri korundu. Dönüş yönü uydurulmadı.</p></div>
-    ${Object.entries(model.classification).map(([key,value]) => `<div class="card"><h3>${{real:'Kaynak verisi',derived:'Türetilmiş veri',assumption:'Varsayım'}[key]}</h3><p>${esc(value)}</p></div>`).join('')}
+    ${Object.entries(model.classification).map(([key,value]) => `<div class="card"><h3>${{real:'Kaynak verisi',derived:'Türetilmiş veri',assumption:'Varsayım'}[key] || esc(key)}</h3><p>${esc(value)}</p></div>`).join('')}
     <div class="card"><h3>Çevre verisi kapsamı</h3><p>${context.stops_with_features} / ${m.stop_count} durağa özellik eşleşti. Nüfus verisi aktarılmadı.</p><p>${esc(context.note)}</p><p class="hint">Yeniden üretim: scripts/build_context.py. Düzenlenebilir katsayılar: Simülasyon sekmesi; kalıcı temel ayarlar data/model_assumptions.json.</p></div>
-    ${model.sources.map(source => `<div class="card"><h3><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.name)}</a></h3><p>${esc(source.date)}</p><p><b>Kapsam:</b> ${esc(source.scope)}</p><p><b>Kullanım:</b> ${esc(source.use)}</p><p><b>Eksikler:</b> ${esc(source.gaps)}</p></div>`).join('')}
+    ${model.sources.map(source => `<div class="card"><h3><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.name)}</a></h3><p>${esc(source.date)}</p><p><b>Kapsam:</b> ${esc(source.scope)}</p><p><b>Kullanım:</b> ${esc(source.use)}</p><p><b>Eksikler:</b> ${esc(source.gaps)}</p></div>`).join('')}
     <div class="card"><h3>Sınırlar</h3><ul>${model.limitations.map(note => `<li>${esc(note)}</li>`).join('')}</ul></div>`;
 }
 
