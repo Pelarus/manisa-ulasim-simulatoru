@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 *.log
 *.pid
+.venv/
+.claude/settings.local.json
+.claude/worktrees/
